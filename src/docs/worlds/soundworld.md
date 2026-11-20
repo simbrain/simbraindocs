@@ -50,6 +50,8 @@ These couplings allow networks to generate audio feedback based on their activit
 
 - **Import from xml**: Import Sound World configuration from a `.xml` file
 - **Export to xml**: Export Sound World configuration to a `.xml` file
+- **Rename**: Rename the current Sound World window
+- **Close**: Close the current Sound World window
 
 ## Help Menu
 

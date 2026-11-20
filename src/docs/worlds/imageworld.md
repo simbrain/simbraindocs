@@ -233,8 +233,6 @@ The popup automatically closes when it loses focus, allowing you to quickly adju
 - **Load images...**: Load one or more image files. Multiple files can be selected and will be added to the image album.
 - **Save Current Image...**: Save the currently displayed image to a `.png` file
 - **Save all images...**: Save all images in the album to `.png` files in a selected folder with a specified prefix
-- **Copy**: Copy the current displayed image to the system clipboard
-- **Paste**: Paste an image from the system clipboard into the Image World as a new image
 - **Import from xml**: Import Image World data from a `.xml` file
 - **Export to xml**: Export Image World data to a `.xml` file
 - **Rename**: Rename the current Image World window
@@ -242,5 +240,7 @@ The popup automatically closes when it loses focus, allowing you to quickly adju
 
 ## Edit Menu
 
+- **Copy**: Copy the current displayed image to the system clipboard
+- **Paste**: Paste an image from the system clipboard into the Image World as a new image
 - **Reset canvas...**: Remove all images from the album and create a new blank canvas. You'll be prompted to specify the width and height for the new canvas.
 - **Create pipeline coupling**: Creates a coupling between the current pipeline and a neuron array or group. This allows the processed image data to be sent to a neural network.
