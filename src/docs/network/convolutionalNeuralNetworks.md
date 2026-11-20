@@ -18,13 +18,11 @@ You can inspect tensors slice by slice, scroll through filters in a convolution 
 
 ## Shape Notation
 
-The main shape-ordering difference to remember is this:
+Shapes are labeled channels first, as in PyTorch:
 
-- **Tensor layers** use `H x W x C`, meaning height, width, and channels. Example: `28x28x3`.
-- **Convolution kernels** use `O x I x H x W`, meaning output channels, input channels, kernel height, and kernel width. Example: `8x3x3x3`.
+- **Tensor layers** use `C x H x W`, meaning channels, height, and width. Example: `3x28x28`.
+- **Filter banks** use `O x I x H x W`, meaning output channels (filters), input channels, filter height, and filter width. Example: `8x3x3x3`.
 - **Pooling connectors** use `H x W` for the pooling window size. Example: `2x2`.
-
-So the main gotcha is that tensor layers use HWC, while convolution kernels use OIHW.
 
 ## Creating a CNN
 
@@ -32,11 +30,11 @@ There are two ways to build a CNN. The [Convolutional Neural Network subnetwork]
 
 You can also build a CNN outward from an initial tensor layer. Add a tensor layer, right-click it, and use `Add Conv Layer...`, `Add Pool Layer...`, or `Add Flatten Layer` to add the next compatible stage. After flattening to a NeuronArray, continue with outgoing neuron arrays and weight matrices. Neuron arrays can be added to the pipeline in the same way as tensor layers: right-click a tensor layer and use `Add Neuron Array` to append a dense layer directly. Once the pipeline reaches the desired output NeuronArray, select the input tensor as the source, select the output NeuronArray as the target, and use `Create convolutional neural network` to wrap the pipeline in a subnetwork.
 
-The tensor-layer list shows each stage and its resulting shape. Convolution and pooling stages let you set properties such as kernel or pool size, stride, padding, activation, and pooling type; see [Convolution Kernels](#convolution-kernels) and [Pooling](#pooling) below for the detailed parameter descriptions.
+The tensor-layer list shows each stage and its resulting shape. Convolution and pooling stages let you set properties such as filter or pool size, stride, padding, activation, and pooling type; see [Convolution Filters](#convolution-filters) and [Pooling](#pooling) below for the detailed parameter descriptions.
 
 ## Tensor Layers
 
-A TensorLayer stores activations in height, width, channel order. Tensor layers are displayed as image-like nodes, with one channel shown in the main view and optional thumbnails for the remaining channels.
+A TensorLayer holds a stack of channels, each a height by width grid. Tensor layers are displayed as image-like nodes, with one channel shown in the main view and optional thumbnails for the remaining channels.
 
 Tensor data can be hard to picture because it is organized as a stack of two-dimensional slices rather than as a single grid. Simbrain makes this easier to inspect by showing one channel at a time in the main view, with thumbnails and navigation controls to move through the other slices. Instead of treating a tensor as an abstract 3D block, you can examine it channel by channel as a set of image-like views.
 
@@ -50,7 +48,7 @@ When zoomed in, tensor layers can display numeric activation values as overlays 
 
 Tensor layers can also be coupled to external components. A single channel can be coupled as a two-dimensional array, and a three-channel tensor can be used as an RGB image source or target.
 
-Tensor-layer interaction boxes append the tensor's shape using `H x W x C` notation.
+When [shape captions](ui/networkPreferences#gui) are on, the tensor's shape is shown below it in `C x H x W` notation.
 
 ### Parameters
 
@@ -60,40 +58,40 @@ Tensor-layer interaction boxes append the tensor's shape using `H x W x C` notat
 - **Activations**: Current tensor values.
 - **Biases**: Per-element bias values.
 
-## Convolution Kernels
+## Convolution Filters
 
-A ConvolutionConnector connects one tensor layer to another using learned [kernels](https://en.wikipedia.org/wiki/Kernel_(image_processing)). Kernel weights are arranged by filter and input channel. The connector can show either a single kernel at a time or all kernels in a grid.
+A ConvolutionConnector connects one tensor layer to another using a bank of learned [filters](https://en.wikipedia.org/wiki/Kernel_(image_processing)). Each filter has one grid of weights for each input channel. The connector can show either one grid of weights at a time or all of them in a grid.
 
-Convolution is easiest to understand as a small window sliding across the source tensor. The kernel size sets the window size, and the stride sets how far that window moves each time it steps left to right and top to bottom. When stride is smaller than the window, neighboring patches overlap; when it equals the window, they just touch; when it is larger, there are gaps between sampled regions. In Simbrain, [receptive field tracing](#receptive-field-tracing) lets you move the cursor across activations and see exactly which source patch contributes to each downstream value.
+Convolution is easiest to understand as a small window sliding across the source tensor. The filter size sets the window size, and the stride sets how far that window moves each time it steps left to right and top to bottom. When stride is smaller than the window, neighboring patches overlap; when it equals the window, they just touch; when it is larger, there are gaps between sampled regions. In Simbrain, [receptive field tracing](#receptive-field-tracing) lets you move the cursor across activations and see exactly which source patch contributes to each downstream value.
 
-[Padding](https://en.wikipedia.org/wiki/Convolutional_neural_network#Padding) is mainly used so features near the edges are not underrepresented and so the kernel can still respond to patterns at border locations. Odd-sized kernels are the standard because they have a natural center cell, which makes symmetric padding straightforward. For odd kernels with `stride = 1`, `Same` padding adds about `(k - 1) / 2` cells on each side, so a `3x3` kernel adds `1`, a `5x5` kernel adds `2`, and a `7x7` kernel adds `3`. Even-sized kernels do not have a single center, so true "same" behavior usually requires different padding on opposite sides. Simbrain currently uses a symmetric approximation, so even kernels still work but can produce unexpected output sizes. 
+[Padding](https://en.wikipedia.org/wiki/Convolutional_neural_network#Padding) is mainly used so features near the edges are not underrepresented and so the filter can still respond to patterns at border locations. Odd-sized filters are the standard because they have a natural center cell, which makes symmetric padding straightforward. For odd filters with `stride = 1`, `Same` padding adds about `(k - 1) / 2` cells on each side, so a `3x3` filter adds `1`, a `5x5` filter adds `2`, and a `7x7` filter adds `3`. Even-sized filters do not have a single center, so true "same" behavior usually requires different padding on opposite sides. Simbrain currently uses a symmetric approximation, so even filters still work but can produce unexpected output sizes. 
 
 Forward tracing is especially useful here because the highlighted source region makes the effects of stride and padding visible immediately.
 
-The terminology is standard but not especially intuitive. `Same` is called "same" because when `stride = 1`, it is often used to preserve the same spatial size from input to output. More generally, it means that border padding is added so edge locations are still included. `Valid` means no padding is added, so only kernel positions that stay fully inside the original input are used.
+The terminology is standard but not especially intuitive. `Same` is called "same" because when `stride = 1`, it is often used to preserve the same spatial size from input to output. More generally, it means that border padding is added so edge locations are still included. `Valid` means no padding is added, so only filter positions that stay fully inside the original input are used.
 
 <div style="display:flex; align-items:flex-start; gap:24px; flex-wrap:wrap;">
-  <img src="/assets/images/cnn/kernelview_single.png" alt="Single convolution kernel view" style="width:250px;"/>
-  <img src="/assets/images/cnn/kernelview_all.png" alt="Convolution kernel grid view" style="width:300px;"/>
+  <img src="/assets/images/cnn/kernelview_single.png" alt="Single channel view" style="width:250px;"/>
+  <img src="/assets/images/cnn/kernelview_all.png" alt="Filter bank view" style="width:300px;"/>
 </div>
 
-The row labels in the grid correspond to filters, and the column labels correspond to input channels. In single-kernel mode, arrow controls move through filters and channels.
+The row labels in the grid correspond to filters, and the column labels correspond to input channels. In Single Channel View, arrow controls move through filters and channels.
 
-Convolution-connector interaction boxes use the full kernel tensor shape: `filters x inputChannels x kernelH x kernelW`.
+Convolution-connector interaction boxes use the full filter bank shape: `filters x inputChannels x filterH x filterW`.
 
-When zoomed in, convolution kernels can display their numeric weight values as overlays, just like tensor activations. This is controlled by the same [Show numeric overlays](ui/networkPreferences#gui) preference.
+When zoomed in, filters can display their numeric weight values as overlays, just like tensor activations. This is controlled by the same [Show numeric overlays](ui/networkPreferences#gui) preference.
 
-<img src="/assets/images/cnn/mnist_kernelzoomin.png" alt="Zoomed-in convolution kernel with numeric weight overlays visible" style="width:320px;"/>
+<img src="/assets/images/cnn/mnist_kernelzoomin.png" alt="Zoomed-in filter with numeric weight overlays visible" style="width:320px;"/>
 
 ### Parameters
 
-- **Kernel Size**: Spatial size of each kernel.
-- **Num Filters**: Number of output filters.
-- **Stride**: Step size used when applying the kernel.
+- **Filter size**: Spatial size of each filter.
+- **Num filters**: Number of output filters.
+- **Stride**: Step size used when applying the filter.
 - **Padding**: Valid (unpadded) or Same (padded).
-- **Increment amount**: Amount added or subtracted when changing kernel weights using keyboard controls.
-- **Kernel Grid**: Shows all kernels in a grid instead of one selected filter and channel.
-- **Kernels**: Editable kernel-weight tensor.
+- **Increment amount**: Amount added or subtracted when changing filter weights using keyboard controls.
+- **Filter bank grid**: Shows all filters in a grid instead of one selected filter and channel.
+- **Filters**: Editable filter bank tensor.
 
 ## Pooling
 
@@ -119,15 +117,17 @@ A FlattenConnector bridges the tensor pipeline to the array-based network system
 
 Flattening is the point where a CNN pipeline changes from spatial tensor processing to conventional array-based processing.
 
+The flattened vector goes row by row through the image, with all channels of each pixel adjacent. So the first entries are channel 0, 1, 2, ... of the top-left pixel. This differs from PyTorch, which flattens one whole channel at a time. The difference only matters when interpreting the weights of the first dense layer.
+
 ## Receptive Field Tracing
 
 Hovering over tensor activations shows how spatial operations map across layers. This is useful for understanding padding, stride, convolution windows, and pooling windows.
 
 <img src="/assets/images/cnn/forwardTracing.png" alt="Forward receptive field tracing through a convolution connector" style="width:650px;"/>
 
-Forward tracing shows the current kernel or pooling-window footprint and the activation it maps to in the next tensor layer. Backward tracing starts from a single activation and shows the source-region footprint that produced it, expanding the receptive field through earlier layers.
+Forward tracing shows the current filter or pooling-window footprint and the activation it maps to in the next tensor layer. Backward tracing starts from a single activation and shows the source-region footprint that produced it, expanding the receptive field through earlier layers.
 
-When [Thumbnail Strip](#tensor-layers) is enabled, clicking a thumbnail selects the tensor channel shown in the main panel. In [Kernel Grid View](#convolution-kernels), receptive-field tracing outlines the kernels corresponding to that selected channel. For a source tensor, it highlights a column because that input channel is processed by one kernel from every output filter. For a target tensor, it highlights a row because that output channel is produced by one filter containing one kernel for every input channel. These outlines are available only in Kernel Grid View, and their colors and navigation behavior are controlled by [network preferences](ui/networkPreferences).
+When [Thumbnail Strip](#tensor-layers) is enabled, clicking a thumbnail selects the tensor channel shown in the main panel. In [Filter Bank View](#convolution-filters), receptive-field tracing outlines the grid cells corresponding to that selected channel. For a source tensor, it highlights a column because that input channel is processed by one grid of weights from every filter. For a target tensor, it highlights a row because that output channel is produced by one filter, which has one grid of weights for every input channel. These outlines are available only in Filter Bank View, and their colors and navigation behavior are controlled by [network preferences](ui/networkPreferences).
 
 <img src="/assets/images/cnn/backwardTracing.png" alt="Backward receptive field tracing through a convolutional neural network" style="width:650px;"/>
 
@@ -141,7 +141,7 @@ The trace display uses these network preferences:
 
 Right-click the CNN interaction box and select `Train...` to open the CNN training dialog. The training dialog provides step, run, stop, randomize, trainer properties, loss display, optional testing metrics, and an error plot.
 
-CNN training uses a separate trainer implementation from Simbrain's main supervised-learning tools. It follows the same general training concepts described in [Supervised Learning](learning/supervisedLearning) and [Training Parameters](learning/trainingParameters), but updates convolution kernels, tensor biases, and dense weights in the CNN pipeline directly.
+CNN training uses a separate trainer implementation from Simbrain's main supervised-learning tools. It follows the same general training concepts described in [Supervised Learning](learning/supervisedLearning) and [Training Parameters](learning/trainingParameters), but updates filters, tensor biases, and dense weights in the CNN pipeline directly.
 
 - **Learning Rate**: Learning rate used by Adam updates.
 - **Beta1**: Exponential decay rate for first-moment estimates in Adam.

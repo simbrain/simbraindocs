@@ -14,7 +14,7 @@ This page highlights some of the most important additions and changes, with an e
 # Highlights
 
 * [Neuron arrays, weight matrices, and tensors](network/arraysMatrices) are now deeply integrated into the network system, bringing modern array-based computation into Simbrain's visual workflow.
-* [Convolutional neural networks](network/convolutionalNeuralNetworks) can now be built in the GUI, with tensor displays, kernel views, and receptive-field tracing that make convolutions easier to understand.
+* [Convolutional neural networks](network/convolutionalNeuralNetworks) can now be built in the GUI, with tensor displays, filter views, and receptive-field tracing that make convolutions easier to understand.
 * Language models were added, including a pretrained LFM2.5 model that can run locally and a small trainable model that can be inspected visually.
 * The [wand tool](network/wand/) adds a new way to interact with networks by painting activations, inducing spikes, pruning weights, or creating connectivity patterns directly on the canvas.
 * The [connection strategy](network/connections) framework now supports multiple reusable patterns for generating connectivity, including sparse, fixed-degree, distance-based, and one-to-one projections.

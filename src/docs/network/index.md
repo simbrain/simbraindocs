@@ -36,9 +36,9 @@ Neuron collections can be linked to neuron arrays with weight matrices or synaps
 
 ## Tensor Layers and Convolutional Neural Networks
 
-Tensor layers support image-like arrays with height, width, and channel dimensions. They can be connected by convolution, pooling, and flattening connectors to build convolutional neural networks. See [convolutional neural networks](convolutionalNeuralNetworks).
+Tensor layers support image-like arrays with channel, height, and width dimensions. They can be connected by convolution, pooling, and flattening connectors to build convolutional neural networks. See [convolutional neural networks](convolutionalNeuralNetworks).
 
-CNN shape labels use different conventions depending on the object: tensor layers use `H x W x C`, pooling connectors use pool-window size, and convolution connectors use full kernel-bank shape. See [Convolutional Neural Networks](convolutionalNeuralNetworks#shape-notation).
+CNN shape labels use different conventions depending on the object: tensor layers use `C x H x W`, pooling connectors use pool-window size, and convolution connectors use full filter bank shape. See [Convolutional Neural Networks](convolutionalNeuralNetworks#shape-notation).
 
 <img src="/assets/images/cnn/tensor.png" alt="tensor layer" style="width:250px;"/>
 
@@ -55,5 +55,5 @@ These are customized collections of network models (neurons, neuron arrays, tens
 - [Learning](learning/) - Training and learning approaches 
 - [Evolution](learning/evolution) - Evolving neural networks
 - [Language Models](languageModels) - Language-model simulations and their visual diagrams
-- [Convolutional Neural Networks](convolutionalNeuralNetworks) - Tensor layers, kernels, pooling, and tracing
+- [Convolutional Neural Networks](convolutionalNeuralNetworks) - Tensor layers, filters, pooling, and tracing
 - [Network Menu](ui/networkMenu) - Menu commands
