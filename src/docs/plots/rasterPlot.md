@@ -31,8 +31,8 @@ Although raster plots are typically used with spiking neurons, Simbrain allows y
 When there is a vertical cluster, that means many neurons spiked at the same time, suggesting oscillations. Bands give a sense of the frequency of oscillation.
 
 # Preferences
-- **Dot Size**: Size of the dots in the chart.
-- **Window Size**: How many time points can be contained in the window.
+- **Dot size**: Size of the dots in the chart.
+- **Window size**: How many time points can be contained in the window.
 - **<span id="fixed-width">Fixed Width</span>**: If true, the raster window never extends beyond the window size. If false, all data to date are plotted (which can start to consume quite a bit of memory).
 - **<span id="spike-threshold">Spike Threshold</span>**: Threshold used to determine spiking with non-spiking neurons. For non-spiking neurons, activation above this value is treated as a spike.
 

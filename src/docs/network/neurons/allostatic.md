@@ -43,6 +43,6 @@ This rule causes a neuron to maintain activity around its evolving target, modif
 ## Parameters
 
 - **Leak Rate**: Proportion of activation retained after each time step. A value of 0.75 implies a 25% decay in the absence of input.
-- **Learning Rate**: How quickly the target activation level adapts to current activity.
+- **Learning rate**: How quickly the target activation level adapts to current activity.
 
 For all other parameters, see [common neuron properties](/docs/network/neurons/index#common-neuron-properties)

@@ -28,7 +28,7 @@ Shapes are labeled channels first, as in PyTorch:
 
 There are two ways to build a CNN. The [Convolutional Neural Network subnetwork](subnetworks/convolutionalNeuralNetwork) creation dialog steps through the whole architecture in one place: input shape, convolution and pooling stages, dense layers, and output size.
 
-You can also build a CNN outward from an initial tensor layer. Add a tensor layer, right-click it, and use `Add Conv Layer...`, `Add Pool Layer...`, or `Add Flatten Layer` to add the next compatible stage. After flattening to a NeuronArray, continue with outgoing neuron arrays and weight matrices. Neuron arrays can be added to the pipeline in the same way as tensor layers: right-click a tensor layer and use `Add Neuron Array` to append a dense layer directly. Once the pipeline reaches the desired output NeuronArray, select the input tensor as the source, select the output NeuronArray as the target, and use `Create convolutional neural network` to wrap the pipeline in a subnetwork.
+You can also build a CNN outward from an initial tensor layer. Add a tensor layer, right-click it, and use `Add conv layer...`, `Add pool layer...`, or `Add flatten layer` to add the next compatible stage. After flattening to a NeuronArray, continue with outgoing neuron arrays and weight matrices. Neuron arrays can be added to the pipeline in the same way as tensor layers: right-click a tensor layer and use `Add Neuron Array` to append a dense layer directly. Once the pipeline reaches the desired output NeuronArray, select the input tensor as the source, select the output NeuronArray as the target, and use `Create convolutional neural network` to wrap the pipeline in a subnetwork.
 
 The tensor-layer list shows each stage and its resulting shape. Convolution and pooling stages let you set properties such as filter or pool size, stride, padding, activation, and pooling type; see [Convolution Filters](#convolution-filters) and [Pooling](#pooling) below for the detailed parameter descriptions.
 
@@ -52,9 +52,9 @@ When [shape captions](ui/networkPreferences#gui) are on, the tensor's shape is s
 
 ### Parameters
 
-- **Activation Function**: Element-wise function applied after input accumulation.
+- **Activation function**: Element-wise function applied after input accumulation.
 - **Clamped**: If selected, incoming inputs are ignored during update.
-- **Thumbnail Strip**: Shows all channels as thumbnails below the main channel image.
+- **Thumbnail strip**: Shows all channels as thumbnails below the main channel image.
 - **Activations**: Current tensor values.
 - **Biases**: Per-element bias values.
 
@@ -107,9 +107,9 @@ The pooling type can be changed dynamically on an existing pooling connector wit
 
 ### Parameters
 
-- **Pool Size**: Spatial size of the pooling window.
+- **Pool size**: Spatial size of the pooling window.
 - **Stride**: Step size used when moving the pooling window.
-- **Pooling Type**: Max selects the largest activation in the window. Average averages the window.
+- **Pooling type**: Max selects the largest activation in the window. Average averages the window.
 
 ## Flattening
 
@@ -143,7 +143,7 @@ Right-click the CNN interaction box and select `Train...` to open the CNN traini
 
 CNN training uses a separate trainer implementation from Simbrain's main supervised-learning tools. It follows the same general training concepts described in [Supervised Learning](learning/supervisedLearning) and [Training Parameters](learning/trainingParameters), but updates filters, tensor biases, and dense weights in the CNN pipeline directly.
 
-- **Learning Rate**: Learning rate used by Adam updates.
+- **Learning rate**: Learning rate used by Adam updates.
 - **Beta1**: Exponential decay rate for first-moment estimates in Adam.
 - **Beta2**: Exponential decay rate for second-moment estimates in Adam.
 - **Batch Size**: Mini-batch size used for each training iteration.

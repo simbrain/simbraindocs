@@ -53,7 +53,7 @@ The training dialog provides a step button to train once through the dataset. Un
 A common workflow for training a Hopfield network is to create a series of patterns and add them to the training dataset before training:
 
 1. Set the network to display a pattern (e.g., by setting neuron activations manually or loading a pattern)
-2. Right-click on the network and select `Add Current Pattern to Training Data` from the context menu
+2. Right-click on the network and select `Add current pattern to training data` from the context menu
 3. Repeat steps 1-2 for each pattern you want to store
 4. Once all patterns are added, open the training dialog (double-click the interaction box or use `Edit / Train Hopfield` from the context menu)
 5. In the training dialog, press the `Show Matrix Plot` button to visualize the correlation matrix of your training patterns
@@ -70,7 +70,7 @@ The learning rate can be set to `1/N` where `N` is the number of patterns to be 
 
 Common right-click items are described on the [subnetwork](.) page.
 
-- **Add Current Pattern to Training Data:** Add the current pattern to the training dataset.
+- **Add current pattern to training data:** Add the current pattern to the training dataset.
 - **Train on current pattern...:** Opens a dialog to train the network on the current pattern for a specified number of iterations.
 - **Train once on current pattern:** Train the Hopfield network using the Hebbian rule to learn the current pattern of activity for one iteration. Keyboard shortcut: `T`
 - **Edit / Train Hopfield:** Opens the training dialog to edit and train the Hopfield network.

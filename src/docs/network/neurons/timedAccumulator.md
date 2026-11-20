@@ -42,7 +42,7 @@ P(\text{spike}) = \frac{\kappa \cdot \text{PSR}}{\text{expSum}}
 $$
 
 Where:
-- **PSR** is the **Post-Synaptic Response** for the synapse,
+- **PSR** is the **Post-synaptic response** for the synapse,
 - **expSum** is the sum of the exponentiated synaptic weights.
 
 ## Parameters

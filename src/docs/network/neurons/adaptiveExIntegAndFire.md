@@ -45,7 +45,7 @@ Refractory period can be optionally enforced to avoid consecutive spiking too cl
 
 ## Parameters
 
-**Membrane Voltage**
+**Membrane voltage**
 - **Peak Voltage (mV)**: The maximum value used to detect a spike.
 - **Threshold Voltage (mV)**: The membrane voltage at which the exponential current starts growing sharply.
 - **Reset Voltage (mV)**: Voltage to which the neuron resets after spiking.
@@ -53,7 +53,7 @@ Refractory period can be optionally enforced to avoid consecutive spiking too cl
 - **Capacitance (μF)**: Controls how fast voltage integrates.
 - **Background Current (nA)**: Constant input current into the cell.
 
-**Input Currents**
+**Input currents**
 - **Leak Conductance (nS)**: Governs the rate of passive decay of voltage.
 - **Leak Reversal (mV)**: Voltage where leak current reverses.
 - **Max Ex. Conductance (nS)**: Maximum excitatory channel conductance.

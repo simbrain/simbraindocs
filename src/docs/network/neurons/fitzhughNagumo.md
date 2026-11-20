@@ -33,7 +33,7 @@ The rule models oscillatory behavior, rest states, and excitability, and is comm
 - **A (Recovery Rate)**: Controls how strongly the recovery variable responds to changes in voltage.
 - **B (Rec. Voltage Dependence)**: Scales how much voltage affects the recovery dynamics.
 - **C (Rec. Self Dependence)**: Determines how quickly the recovery variable returns to baseline.
-- **Spike Threshold**: If the voltage exceeds this value, the neuron is considered to have spiked.
+- **Spike threshold**: If the voltage exceeds this value, the neuron is considered to have spiked.
 - **Background Current**: Constant input current applied to the neuron.
 
 For all other parameters, see [common neuron properties](/docs/network/neurons/index#common-neuron-properties)

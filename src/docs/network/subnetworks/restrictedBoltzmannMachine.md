@@ -72,13 +72,13 @@ The training dialog provides a step button to train once through the dataset. Un
 A common workflow for training an RBM is to create a series of patterns and add them to the training dataset before training. Since the visible layer is a neuron array, you can use an [Image World](../../worlds/imageworld) to create and load patterns:
 
 1. Create the RBM network
-2. Right-click on the visible layer and select `Add image world` (this automatically creates and couples an Image World, and clamps the layer so it can display the image input).
+2. Right-click on the visible layer and select `Add Image World` (this automatically creates and couples an Image World, and clamps the layer so it can display the image input).
 
    **Note:** If you later remove the image world, you may need to unclamp the array. You can also create the coupling manually using [Add inputs](../../workspace/couplings#add-inputs-and-set-activation).
 3. Load or create patterns in the Image World (e.g., load images or draw patterns)
 4. For each pattern you want to train on:
    - Display the pattern in the Image World (it will automatically update the visible layer)
-   - Right-click on the RBM network and select `Add Current Pattern to Training Data` from the context menu
+   - Right-click on the RBM network and select `Add current pattern to training data` from the context menu
 5. Once all patterns are added, open the training dialog (double-click the interaction box or use `Edit / Train RBM` from the context menu)
 6. In the training dialog, press the `Show Matrix Plot` button to visualize the correlation matrix of your training patterns
 
@@ -121,7 +121,7 @@ By default, a random dataset is generated for initial training. You can replace 
 
 Common right-click items are described on the [subnetwork](.) page.
 
-- **Add Current Pattern to Training Data:** Add the current visible layer activations to the training dataset.
+- **Add current pattern to training data:** Add the current visible layer activations to the training dataset.
 - **Train on current pattern...:** Opens a dialog to train the RBM on the current visible layer activations for a specified number of iterations.
 - **Train once on current pattern:** Train the RBM on the current visible layer activations for one iteration. Keyboard shortcut: `T`
 - **Edit / Train RBM:** Opens the training dialog to edit and train the RBM.

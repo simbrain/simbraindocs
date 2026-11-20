@@ -21,6 +21,6 @@ All spike responders use the incoming synaptic strength as the jump height.
 
 - **Base-Line**: The post-synaptic response value when no spikes have occurred. Alternatively, the post-synaptic response to which the spike responder decays over time.
 
-- **Time Constant**: Time constant of decay (ms). Roughly the time it takes to decay to near-baseline. Larger time constants produce slower decay.
+- **Time constant**: Time constant of decay (ms). Roughly the time it takes to decay to near-baseline. Larger time constants produce slower decay.
 
-- **Use Convolution**: If true the current spike response adds the PSR from the previous iteration, which smoothes out the response.
+- **Use convolution**: If true the current spike response adds the PSR from the previous iteration, which smoothes out the response.

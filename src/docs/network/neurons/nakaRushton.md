@@ -62,7 +62,7 @@ See Hugh Wilson, *Spikes, Decisions, and Actions,* Oxford: Oxford University Pre
 
 - **Steepness**: Controls the sharpness of the sigmoidal activation curve.
 - **Semi-Saturation Constant**: The input value at which output reaches half of the upper bound.
-- **Time Constant**: How quickly activation moves toward its steady-state.
+- **Time constant**: How quickly activation moves toward its steady-state.
 - **Use Adaptation**: Enables spike-rate adaptation dynamics.
 - **Adaptation Parameter**: Scales the influence of current activation on adaptation.
 - **Adaptation Time Constant**: Controls how quickly adaptation returns to baseline.

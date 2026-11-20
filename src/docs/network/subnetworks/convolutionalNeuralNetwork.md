@@ -26,5 +26,5 @@ You can also create the same structure manually from the network canvas. Start w
 Common right-click items are described on the [subnetwork](.) page.
 
 - **Train...**: Opens the CNN training dialog.
-- **Add Current Data to Training Set**: Adds the current input tensor activations and output array activations to the CNN training set.
-- **Add Current Data to Testing Set**: Adds the current input tensor activations and output array activations to the CNN testing set.
+- **Add current data to training set**: Adds the current input tensor activations and output array activations to the CNN training set.
+- **Add current data to testing set**: Adds the current input tensor activations and output array activations to the CNN testing set.

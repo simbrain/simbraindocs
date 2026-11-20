@@ -21,10 +21,10 @@ The initial position for a layout corresponds to the last position clicked on sc
 
 Neurons are laid out in a grid pattern, beginning at an initial position and proceeding left-to-right, top-to-bottom.
 
-- **Horizontal Spacing**: Distance between neurons from left to right
-- **Vertical Spacing**: Distance between neurons from top to bottom
-- **Auto Columns**: If true, the number of columns is set automatically to create a square or nearly-square grid. If false, you can manually specify the number of columns
-- **Number of Columns**: Number of columns in the grid when Auto Columns is disabled
+- **Horizontal spacing**: Distance between neurons from left to right
+- **Vertical spacing**: Distance between neurons from top to bottom
+- **Auto columns**: If true, the number of columns is set automatically to create a square or nearly-square grid. If false, you can manually specify the number of columns
+- **Number of columns**: Number of columns in the grid when Auto Columns is disabled
 
 When Auto Columns is enabled with more than 3 neurons, the number of columns is automatically set to the square root of the total number of neurons. For 3 or fewer neurons, 2 columns are used for better visual appearance.
 
@@ -39,10 +39,10 @@ Neurons are laid out in a single line, either horizontal or vertical.
 
 Neurons are laid out in a hexagonal grid pattern, with alternating rows offset to create a honeycomb appearance. This layout is particularly useful for self-organizing maps and spatial topologies.
 
-- **Horizontal Spacing**: Distance between neurons from left to right
-- **Vertical Spacing**: Distance between neurons from top to bottom
-- **Auto Columns**: If true, the number of columns is set automatically to create a square or nearly-square grid. If false, you can manually specify the number of columns
-- **Number of Columns**: Number of columns in the grid when Auto Columns is disabled
+- **Horizontal spacing**: Distance between neurons from left to right
+- **Vertical spacing**: Distance between neurons from top to bottom
+- **Auto columns**: If true, the number of columns is set automatically to create a square or nearly-square grid. If false, you can manually specify the number of columns
+- **Number of columns**: Number of columns in the grid when Auto Columns is disabled
 
 In hexagonal layouts, alternating rows are offset by half the horizontal spacing to create the hexagonal pattern.
 

@@ -23,16 +23,16 @@ To get a feel for how this works, try `Simulations > Vision > 3D Navigation and 
 
 The 3D sensor exposes these user-editable parameters in the sensor dialog:
 
-- **Field of View:** Horizontal field of view in degrees
-- **View Distance:** Maximum render distance in pixels
+- **Field of view:** Horizontal field of view in degrees
+- **View distance:** Maximum render distance in pixels
 - **Width:** Output image width in pixels
 - **Height:** Output image height in pixels
-- **Horizon Position:** Vertical horizon location in the rendered image
-- **Camera Height:** Camera height above ground
-- **Wall Height:** Height of boundary walls relative to camera height
-- **Billboard Sprites:** If enabled, sprites always face the camera
-- **Sky Color:** Color of the sky or ceiling region
-- **Wall Color:** Base color used for boundary walls
+- **Horizon position:** Vertical horizon location in the rendered image
+- **Camera height:** Camera height above ground
+- **Wall height:** Height of boundary walls relative to camera height
+- **Billboard sprites:** If enabled, sprites always face the camera
+- **Sky color:** Color of the sky or ceiling region
+- **Wall color:** Base color used for boundary walls
 
 It also supports the common relative-location sensor properties from OdorWorld:
 

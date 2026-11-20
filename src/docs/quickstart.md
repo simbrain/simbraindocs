@@ -87,7 +87,7 @@ For more on how network updates work, see [Update Logic](network/updateLogic) an
 ### Plotting neuron activation over time
 
 1. Create a network and add some neurons
-2. Create a [time series plot](plots/timeSeries) from `Insert > New Plot > Time Series`
+2. Create a [time series plot](plots/timeSeries) from `Insert > New Plot > Time series`
 3. Right-click on a neuron and select `Send coupling to > TimeSeriesPlot1 > Series0`
 4. Run the network and watch the plot track the neuron's activation
 

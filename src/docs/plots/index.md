@@ -53,7 +53,7 @@ These are commands that are available by right-clicking in most Simbrain charts 
 - **Save As**: Save the current plot as a `.png` file.
 - **Print**: Print the current plot.
 - **Zoom In / Zoom Out**: Zoom in or out on just the domain or range axis, or both axes.
-- **Auto Range**: Automatically re-adjust the range of the domain or range axis, or both axes.
+- **Auto range**: Automatically re-adjust the range of the domain or range axis, or both axes.
 - **Properties**: Open the JFreeChart properties dialog.
 
 ### Title Tab

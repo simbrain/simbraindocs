@@ -25,9 +25,9 @@ Uses separate decay functions for each polarity combination (Excitatory→Excita
 
 ## Parameters
 
-- **Use Polarity Mode**: When enabled, uses separate decay functions for each polarity combination. When disabled, uses a single decay function for all connections.
+- **Use polarity mode**: When enabled, uses separate decay functions for each polarity combination. When disabled, uses a single decay function for all connections.
 
-- **Decay Function**: The [decay function](../../utilities/decayFunctions) used for all connections in standard mode. Available options include Gaussian, Linear, and Step decay functions. Each has its own parameters such as peak distance and dispersion.
+- **Decay function**: The [decay function](../../utilities/decayFunctions) used for all connections in standard mode. Available options include Gaussian, Linear, and Step decay functions. Each has its own parameters such as peak distance and dispersion.
 
 - **Exc → Exc**: Decay function for excitatory to excitatory connections (polarity mode only).
 
@@ -39,7 +39,7 @@ Uses separate decay functions for each polarity combination (Excitatory→Excita
 
 - **Non-polar**: Decay function for connections involving non-polar neurons (polarity mode only).
 
-- **Allow Self Connections**: Whether synapses from neurons to themselves are allowed.
+- **Allow self connections**: Whether synapses from neurons to themselves are allowed.
 
 ## Decay Functions
 

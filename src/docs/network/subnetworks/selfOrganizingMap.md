@@ -61,13 +61,13 @@ Input connections should be fully connected to the SOM layer. The synapses shoul
 
 When creating an SOM network, you specify:
 
-- **Number of som neurons:** Number of neurons in the SOM layer. These are laid out in a spatial grid.
+- **Number of SOM neurons:** Number of neurons in the SOM layer. These are laid out in a spatial grid.
 - **Number of inputs:** Number of input neurons that will be fully connected to the SOM layer.
 
 ## Parameters
 
 - **Initial learning rate:** The starting learning rate from which all future learning rates are derived. This decreases over time during training.
-- **Initial Neighborhood size:** The starting radius around the winning neuron within which learning takes place. This decreases over time during training.
+- **Initial neighborhood size:** The starting radius around the winning neuron within which learning takes place. This decreases over time during training.
 - **Learning decay rate:** The rate at which the learning rate decreases after each iteration.
 - **Neighborhood decay rate:** The amount that the neighborhood size decreases after each iteration.
 
@@ -81,7 +81,7 @@ The SOM learns by repeatedly finding the winning neuron (closest to each input) 
 
 Common right-click items are described on the [subnetwork](.) page.
 
-- **Add Current Pattern to Training Data:** Add the current input pattern to the training dataset.
+- **Add current pattern to training data:** Add the current input pattern to the training dataset.
 - **Train on current pattern...:** Opens a dialog to train the network on the current input pattern for a specified number of iterations.
 - **Train once on current pattern:** Train the network for one iteration on the current input pattern. Keyboard shortcut: `T`
 - **Edit / Train SOM:** Opens the training dialog to train the SOM network.

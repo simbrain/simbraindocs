@@ -29,7 +29,7 @@ A list of the [components](components) in the workspace. Each row corresponds to
 
 The Performance tab displays real-time metrics about workspace update cycles, which is helpful for identifying performance bottlenecks in complex simulations. The panel is organized into two sections:
 
-**Update Actions** - Shows timing statistics for each update action in the sequence so far:
+**Update actions** - Shows timing statistics for each update action in the sequence so far:
 - **min**: Fastest execution time (in seconds)
 - **avg**: Average execution time (in seconds)  
 - **max**: Slowest execution time (in seconds)

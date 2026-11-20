@@ -23,7 +23,7 @@ As with other plots, several simultaneous datasets (histograms) can be displayed
 
 - **Clear**: Clear all data from the histogram.
 - **Set bins**: Apply the number of bins specified in the adjacent text field. The number of bins determines how the data range is divided for counting values.
-- **# of Bins**: Text field where you can enter the desired number of bins for the histogram.
+- **# of bins**: Text field where you can enter the desired number of bins for the histogram.
 
 # Menus
 

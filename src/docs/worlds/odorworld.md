@@ -33,11 +33,11 @@ The Main tab of the entity dialog includes general settings for the selected ent
 - **Heading**: Direction the entity is facing.
 - **X**: Horizontal position in the world.
 - **Y**: Vertical position in the world.
-- **Enable Effectors**: Enables or disables the entity's effectors. See [Sensors and Effectors](#sensors-and-effectors).
-- **Enable Sensors**: Enables or disables the entity's sensors. See [Sensors and Effectors](#sensors-and-effectors).
-- **Show Sensors / Effectors**: Shows or hides the entity's sensor and effector nodes in the world view. 
-- **Show Trail**: Shows or hides the path the entity has traveled. Especially useful for braitenberg simulations to study meandering paths.
-- **Draw trail without running workspace**: Continues drawing the trail even when the workspace is not running. This field is enabled when **Show Trail** is on.
+- **Enable effectors**: Enables or disables the entity's effectors. See [Sensors and Effectors](#sensors-and-effectors).
+- **Enable sensors**: Enables or disables the entity's sensors. See [Sensors and Effectors](#sensors-and-effectors).
+- **Show sensors / effectors**: Shows or hides the entity's sensor and effector nodes in the world view. 
+- **Show trail**: Shows or hides the path the entity has traveled. Especially useful for braitenberg simulations to study meandering paths.
+- **Draw trail without running workspace**: Continues drawing the trail even when the workspace is not running. This field is enabled when **Show trail** is on.
 - **Distance per animation frame**: (This field is only shown for entity types that use animated sprites). Controls how far an animated sprite must move before advancing to the next animation frame. Lower values make the animation cycle more quickly as the entity moves, while higher values make the animation cycle more slowly. How this looks also depends on system performance and workspace update speed. On a fast system, an entity can move and animate quickly enough that frame changes are harder to see.
 
 ## Smell Sources and Stimulus Vectors
@@ -79,7 +79,7 @@ Odor world entities can be equipped with one or more sensors and effectors and i
 An agent in Odor World uses sensors to react to the environment, detect objects, where it is, what tile is it on, or another agent's speech. They are coupled to input neurons in a neural network, which activate when the relevant stimulus occurs. Effectors make the agent move and speak. Effectors are coupled with output neurons in neural networks. When neurons activate an agent's effectors, it performs the action associated with the effector, either moving, turning, or making an utterance. 
 
 Sensors and effectors do not come built-in to agents by default, but can be added using by
-opening the `Add Sensor` and `Add effector` windows.
+opening the `Add sensor` and `Add effector` windows.
 
 Double click on the agent to display the entity dialog and select the sensors or effectors tab.
 
@@ -138,11 +138,11 @@ A Hearing sensor is associated with a specific utterance. When a hearing sensor 
 
 - **Utterance:** The string or phrase associated with a hearing sensor which activates only in the presence of a speech effector using the same string or phrase.
 
-- **Output Amount:** Specifies the amount of activation sent to any neuron coupled to this sensor. This is usually set to 1 (0 for inactivation).
+- **Output amount:** Specifies the amount of activation sent to any neuron coupled to this sensor. This is usually set to 1 (0 for inactivation).
 
-- **Linger Time:** Anything heard will remain "heard" for this many iterations. Allows the agent to process a signal before it disappears. 
+- **Linger time:** Anything heard will remain "heard" for this many iterations. Allows the agent to process a signal before it disappears. 
 
-- **Characters per Row:** The maximum number of characters that can be displayed in one row of the hearing bubble. This only affects visual presentation/display and has no effect on activation parameters.
+- **Characters per row:** The maximum number of characters that can be displayed in one row of the hearing bubble. This only affects visual presentation/display and has no effect on activation parameters.
 
 
 ## Grid Sensor
@@ -156,12 +156,12 @@ To use grid sensors effectively, create a neuron array with dimensions that matc
 - **Activation Amount:** The activation value sent to a neuron when the agent is in the corresponding grid cell
 - **Start X:** X-coordinate for the location of the top-left corner of the grid sensor
 - **Start Y:** Y-coordinate for the location of the top-left corner of the grid sensor
-- **Num Columns:** Number of columns in the sensor grid
-- **Num Rows:** Number of rows in the sensor grid
-- **Cell Width:** Width (horizontal length) of each cell in the sensor grid (in pixels)
-- **Cell Height:** Height (vertical length) of each cell in the sensor grid (in pixels)
-- **Grid Visibility:** Whether to display the sensor grid overlay in the world view
-- **Highlighter Visibility:** Whether to highlight the currently active grid cell
+- **Num columns:** Number of columns in the sensor grid
+- **Num rows:** Number of rows in the sensor grid
+- **Cell width:** Width (horizontal length) of each cell in the sensor grid (in pixels)
+- **Cell height:** Height (vertical length) of each cell in the sensor grid (in pixels)
+- **Grid visibility:** Whether to display the sensor grid overlay in the world view
+- **Highlighter visibility:** Whether to highlight the currently active grid cell
 
 ## Object Sensor
 
@@ -173,16 +173,16 @@ graphically represented by a white dot.
 
 ### Parameters
 
-- **Object Type:** Determines the type of object a sensor responds to
+- **Object type:** Determines the type of object a sensor responds to
     (ex. Swiss, Candle, Fish).
 
-- **Show Label:** Determines whether or not to make the label visible
+- **Show label:** Determines whether or not to make the label visible
     on top of the sensor node. 'Yes' to show label, 'No' to hide label.
 
 - **Base Value:** Specifies the base value of the output before the
     decay function applies.
 
-- **Decay Function:** Specifies the type of decay function applied to
+- **Decay function:** Specifies the type of decay function applied to
     the sensor (Gaussian, Linear, Quadratic, Step).
 
 ## Bump Sensor
@@ -194,7 +194,7 @@ Agents can detect collisions with objects in OdorWorld (such as trees, tents, wa
 - **Sensor Angle:** Angle from the agent's center at which the sensor is positioned (degrees)
 - **Sensor Length:** Distance from the agent's center to the sensor
 - **Base Value:** Output value when the sensor detects a collision
-- **Show Label:** Whether to display the sensor's label in the world view
+- **Show label:** Whether to display the sensor's label in the world view
 
 ## Tile Sensor
 
@@ -206,7 +206,7 @@ Agents are able to sense specific tile types in a [tile map](#tile-map). The sen
 - **Sensor Angle:** Angle from the agent's center of perspective at which the sensor is placed (degrees)
 - **Sensor Length:** Distance from the agent's center to the sensor location
 - **Base Value:** Base activation value before decay is applied
-- **Decay Function:** Determines how the sensor's response diminishes with distance from matching tiles. Configured in a separate dispersion tab.
+- **Decay function:** Determines how the sensor's response diminishes with distance from matching tiles. Configured in a separate dispersion tab.
 
 ## 3D View Sensor
 
@@ -237,7 +237,7 @@ Agents in Simbrain can be prompted to move forward via straight movement effecto
 
 ### Parameters
 
-- **Base Movement Amount:** Determines the distance in pixels that the agent moves when this effector is activated. A positive value moves the agent straight forward, a negative value moves the agent straight backward.
+- **Base movement amount:** Determines the distance in pixels that the agent moves when this effector is activated. A positive value moves the agent straight forward, a negative value moves the agent straight backward.
 
 ## Turning Effector
 
@@ -245,9 +245,9 @@ Agents in Simbrain can be prompted to shift its direction to the left or right v
 
 ### Parameters
 
-- **Turning Direction and Weight:** Determines the direction and magnitude of an agent's turn. Direction - A positive value makes the agent turn left, a negative value makes the agent turn right. Weight - Any number besides 1 or -1 will scale the turn's magnitude. This is basically a scalar multiplied by the turning magnitude to determine the change in an agent's movement.
+- **Turning direction and weight:** Determines the direction and magnitude of an agent's turn. Direction - A positive value makes the agent turn left, a negative value makes the agent turn right. Weight - Any number besides 1 or -1 will scale the turn's magnitude. This is basically a scalar multiplied by the turning magnitude to determine the change in an agent's movement.
 
-- **Turning Amount:** Determines the magnitude of an agent's turn (in radians) with respect to the turning direction.
+- **Turning amount:** Determines the magnitude of an agent's turn (in radians) with respect to the turning direction.
 
 
 # Tile Map
@@ -267,7 +267,7 @@ double click again to set that tile.
 ## Editing Layers
 
 The tile map is also organized into layers. To edit the layers use the
-`Edit > Edit Layers` dialog. This allows you to specify some layers as
+`Edit > Edit layers` dialog. This allows you to specify some layers as
 blocking, which means agents won't be able to pass through nonempty
 tiles in that layer. This is the Yulin's World tile map. If you open
 Yulin's work and open this dialog and click on the visible checkboxes
@@ -293,7 +293,7 @@ Global preferences apply to all odor worlds in the workspace. Access them via `F
 
 ## World Properties
 
-Each odor world also has local properties that can be set via `File > World Properties` in the odor world menu. These include settings for map boundaries wrapping, object blocking behavior, and camera centering.
+Each odor world also has local properties that can be set via `File > World properties` in the odor world menu. These include settings for map boundaries wrapping, object blocking behavior, and camera centering.
 
 # Menu Commands
 
@@ -304,7 +304,7 @@ Each odor world also has local properties that can be set via `File > World Prop
 separated values).
 - **Load Tile Map**: Load premade tile maps
 - **Clear Tile Map**: Remove the current tile map
-- **World Properties**: Set local properties for this specific odor world (map boundaries wrapping, object blocking, camera centering)
+- **World properties**: Set local properties for this specific odor world (map boundaries wrapping, object blocking, camera centering)
 - **Rename**: rename world.
 - **Close**: Close the current Odor World.
 
@@ -314,7 +314,7 @@ separated values).
 - **Add agent**: Add an odor world entity pre-equipped with default sensors and effectors.
 - **Delete selected entities Backspace**: deletes whatever entity/object is
 currently selected
-- **Edit Layers**: allows you to edit tile layers to be visible and
+- **Edit layers**: allows you to edit tile layers to be visible and
 enable/disable blocking for each layer
 - **Turn on all trails**: When on, agents leave a trail where they move which allows behavior to be tracked
 - **Turn off all trails**: Stop tracking trails.

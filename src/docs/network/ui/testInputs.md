@@ -22,7 +22,7 @@ The input table window contains a spreadsheet-like matrix editor and toolbar:
 - **Insert Row** / **Delete Row**: Add or remove input patterns
 - **Apply Inputs**: Send the current row to target neurons
 - **Auto Advance**: Automatically advance to the next row after applying inputs
-- **Workspace Mode**: Trigger a complete workspace iteration after applying inputs
+- **Workspace mode**: Trigger a complete workspace iteration after applying inputs
 
 ## How Inputs Are Applied
 

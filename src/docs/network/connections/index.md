@@ -35,7 +35,7 @@ You can change this strategy in [Network Preferences](../ui/networkPreferences) 
 Connection strategies work in two integrated stages:
 
 1. **Connection Creation**: The strategy determines which neurons to connect based on its algorithm (all-to-all, distance-based, sparse, etc.)
-2. **Weight Initialization**: A weight initializer sets the initial strength values for the created connections
+2. **Weight initialization**: A weight initializer sets the initial strength values for the created connections
 
 This separation allows you to independently control the topology (which neurons connect) and the weight values (how strong those connections are).
 
@@ -47,17 +47,17 @@ After a connection strategy creates synapses, a weight initializer sets their st
 
 Sets all excitatory synapses to a fixed positive value and all inhibitory synapses to a fixed negative value. 
 
-- **Excitatory Strength**: The strength value for all excitatory synapses (default 1.0)
-- **Inhibitory Strength**: The strength value for all inhibitory synapses (default -1.0)
+- **Excitatory strength**: The strength value for all excitatory synapses (default 1.0)
+- **Inhibitory strength**: The strength value for all inhibitory synapses (default -1.0)
 
 ### Random
 
 Initializes synapse weights using probability distributions, allowing for variability in connection strengths.
 
-- **Randomize Excitatory**: Whether to randomize excitatory connection strengths. When disabled, uses the default excitatory strength (1.0)
-- **Randomize Inhibitory**: Whether to randomize inhibitory connection strengths. When disabled, uses the default inhibitory strength (-1.0)
-- **Excitatory Randomizer**: The [probability distribution](../../utilities/randomizers) used to generate excitatory weight values
-- **Inhibitory Randomizer**: The [probability distribution](../../utilities/randomizers) used to generate inhibitory weight values
+- **Randomize excitatory**: Whether to randomize excitatory connection strengths. When disabled, uses the default excitatory strength (1.0)
+- **Randomize inhibitory**: Whether to randomize inhibitory connection strengths. When disabled, uses the default inhibitory strength (-1.0)
+- **Excitatory randomizer**: The [probability distribution](../../utilities/randomizers) used to generate excitatory weight values
+- **Inhibitory randomizer**: The [probability distribution](../../utilities/randomizers) used to generate inhibitory weight values
 
 When using randomizers, excitatory/inhibitory polarity is enforced by taking the absolute value of each sampled value. Excitatory weights are set to \|x\| and inhibitory weights to -\|x\|, where x is the sampled value. This transformation means the observed distribution of weight strengths will differ from the configured distribution, often significantly. For example, a Normal(0, 1) distribution becomes a half-normal distribution. To get expected results, use distributions that naturally produce positive values (like Log-Normal) or adjust your distribution parameters to account for this transformation.
 
@@ -65,8 +65,8 @@ When using randomizers, excitatory/inhibitory polarity is enforced by taking the
 
 Scales synapse weights based on the spatial distance between source and target neurons. Closer neurons receive stronger connections.
 
-- **Decay Function**: The [decay function](../../utilities/decayFunctions) that determines how weight strength decreases with distance
-- **Base Strength**: The maximum weight strength at the peak distance (typically distance 0)
+- **Decay function**: The [decay function](../../utilities/decayFunctions) that determines how weight strength decreases with distance
+- **Base strength**: The maximum weight strength at the peak distance (typically distance 0)
 
 For each synapse, the final weight is calculated as: `weight = baseStrength × decayFunction(distance)`. Common decay functions include Gaussian (smooth drop-off), Linear (linear decrease), and Step (constant within radius). Use distance-based initialization when modeling spatially organized networks where nearby neurons should have stronger influence.
 

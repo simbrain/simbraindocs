@@ -38,5 +38,5 @@ The training dialog provides several controls:
 - **Iterations display**: Shows the current iteration count. Double-click on the iterations label to reset the counter to 0 without randomizing weights.
 - **Trainer properties button**: Opens a dialog to set a maximum number of iterations for `Run`. Shown only for SOM and competitive networks, which train iteratively. Learning rates are set in each network's own properties.
 
-A common way to train these networks is to create a pattern in the main network and train it directly using the context menu commands. You can use `Train once on current pattern` (keyboard shortcut: `T`) to train for one iteration, or `Train on current pattern...` to specify a number of iterations. You can also add patterns to the training dataset using `Add Current Pattern to Training Data` and then train on the full dataset.
+A common way to train these networks is to create a pattern in the main network and train it directly using the context menu commands. You can use `Train once on current pattern` (keyboard shortcut: `T`) to train for one iteration, or `Train on current pattern...` to specify a number of iterations. You can also add patterns to the training dataset using `Add current pattern to training data` and then train on the full dataset.
 

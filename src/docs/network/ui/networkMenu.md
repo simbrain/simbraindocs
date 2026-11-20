@@ -17,7 +17,7 @@ This page describes the menu items, keyboard shortcuts, and toolbar actions avai
 - **Export**: Export the network to a file
 - **Rename**: Rename this network component
 - **Edit Update Sequence**: Opens the dialog for editing the network update sequence
-- **Network Preferences**: Open network preferences (Cmd/Ctrl-,)
+- **Network preferences**: Open network preferences (Cmd/Ctrl-,)
 - **Close**: Close this network window
 
 ## Edit Menu
@@ -67,7 +67,7 @@ This page describes the menu items, keyboard shortcuts, and toolbar actions avai
   - Self-organizing map (SOM)
   - Simple recurrent network (SRN)
   - Restricted Boltzmann machine (RBM)
-- **Add Text**: Add a text annotation to the network (T)
+- **Add text**: Add a text annotation to the network (T)
 
 ## Actions Menu
 
@@ -79,7 +79,7 @@ The Actions menu contains special utility operations for networks:
 - **Fast 100**: Quickly create 100 neurons for testing
 - **Fast Grid**: Quickly create a grid of neurons
 - **Fast Sparse**: Create sparse connections between neurons
-- **Prune Weights**: Remove weights below a threshold
+- **Prune weights**: Remove weights below a threshold
 - **Randomize Polarity**: Randomize the polarity of selected neurons
 - **Show Network Debug Info**: Open a dialog with debug information about all network models in the current network. This is useful for inspection and for AI-assisted simulation iteration; see the longer workflow discussion in [Simulations and Scripting](../../simulations/).
 
@@ -117,11 +117,11 @@ When right-clicking on an empty area of the network panel:
 - **Add Tensor Layer**: Create a tensor layer (Shift-T)
 - **Add Classifier**: Create a classifier network
 - **Add Subnetwork**: Submenu with various subnetwork types
-- **Add Text**: Add a text annotation (T)
+- **Add text**: Add a text annotation (T)
 - **Cut, Copy, Paste, Duplicate**: Standard clipboard operations (only appear when applicable)
 - **Clear Source Neurons**: Deselect source neurons
 - **Set Source Neurons**: Set selected neurons as source neurons
-- **Network Preferences**: Opens network preferences dialog
+- **Network preferences**: Opens network preferences dialog
 
 ### Neuron Context Menu
 

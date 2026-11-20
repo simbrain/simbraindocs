@@ -26,7 +26,7 @@ The projection component shown below begins with no datapoints, then plots 54 po
 
 ## Couplings
 
-Data is fed to a projection component using [couplings](/docs/workspace/Couplings.html). The easiest way to create coupled projection component is to right click on the neuron array, neuron collection, or other model you want to plot and select `Plot > Projection Plot`
+Data is fed to a projection component using [couplings](/docs/workspace/Couplings.html). The easiest way to create coupled projection component is to right click on the neuron array, neuron collection, or other model you want to plot and select `Plot > Projection plot`
 
 ## Addition of New Points
 
@@ -98,7 +98,7 @@ t-SNE is particularly well-suited for datasets where you want to reveal cluster 
 t-SNE is iterable, and its behavior depends heavily on its hyperparameters. Press [play](#run-button) to run the algorithm and watch the data rearrange itself into a meaningful structure. Like the Sammon map, this can be a satisfying process to observe.
 
 - **Perplexity**: Effective number of neighbors to consider when computing pairwise similarities in the high-dimensional space. Low perplexity values (e.g., 5-30) emphasize very local structure, while higher values consider more global relationships. Perplexity must be tuned relative to the dataset size; too high or too low can produce noisy or distorted projections.
-- **Learning Rate**: Step size during the optimization process. If the learning rate is too high, the points may "explode" or diverge. If too low, the convergence will be very slow or may stall. A good default is often around 200, but this should be adjusted by trial and error. If you don't like the result, randomize the layout and try a new learning rate.
+- **Learning rate**: Step size during the optimization process. If the learning rate is too high, the points may "explode" or diverge. If too low, the convergence will be very slow or may stall. A good default is often around 200, but this should be adjusted by trial and error. If you don't like the result, randomize the layout and try a new learning rate.
 - **Iteration Per Update**: How many iterations of the algorithm are run each time the workspace is updated.
 
 # Menus and Toolbars

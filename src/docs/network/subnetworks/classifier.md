@@ -104,7 +104,7 @@ To see updated training data, new classifications of existing data, or updated c
 
 - **Number of inputs:** The dimensionality of the input data (i.e., the number of features per training example)
 - **Number of outputs:** The number of class labels (ignored for SVM, which only supports binary classification)
-- **Classifier Type:** Select between different supported algorithms
+- **Classifier type:** Select between different supported algorithms
 
 # Support Vector Machine (SVM)
 

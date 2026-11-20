@@ -43,7 +43,7 @@ To customize how the workspace updates, go to `File > Edit update sequence...`. 
 
 The Add button shows these predefined actions:
 
-- **Update All Components and Couplings**: The default buffered update action (described above)
+- **Update all components and couplings**: The default buffered update action (described above)
 - **Update Component**: Updates a single component. One action appears for each component in the workspace.
 - **Update Coupling (producer>consumer)**: Updates a single coupling. One action appears for each coupling in the workspace.
 

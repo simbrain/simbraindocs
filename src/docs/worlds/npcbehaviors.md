@@ -18,7 +18,7 @@ Behaviors are useful for background agents, moving targets, threats, comparison 
 ## Common Entity Settings
 
 - **Behavior**: Selects the behavior used by the entity. Options include None, Pursue, Evade, and Wander. None is the default.
-- **Show Steering Debug**: Draws the candidate headings, obstacle feeler hits, and behavior notes used by the steering behavior. This is useful for understanding why an entity chose a particular direction.
+- **Show steering debug**: Draws the candidate headings, obstacle feeler hits, and behavior notes used by the steering behavior. This is useful for understanding why an entity chose a particular direction.
 
 ## None
 
@@ -28,42 +28,42 @@ None is the default behavior. It does not change the entity's movement, so use i
 
 Pursue steers toward the nearest visible entities of a selected target type. It can predict where targets will be in the near future and can avoid walls or non-target entities while chasing.
 
-- **Target Type**: Entity type to chase.
-- **Max Speed**: Maximum forward movement speed.
-- **Vision Range**: Maximum distance at which targets are detected.
-- **Lead Ticks**: Number of ticks ahead to predict the target's position.
-- **Max Turn**: Maximum heading change per tick.
-- **Obstacle Feeler Length**: Distance ahead to probe for walls and other entities.
-- **Obstacle Avoidance Weight**: Strength of obstacle avoidance relative to target attraction.
-- **Num Rays**: Number of candidate headings sampled each tick. More rays can find narrower paths but cost more to compute.
+- **Target type**: Entity type to chase.
+- **Max speed**: Maximum forward movement speed.
+- **Vision range**: Maximum distance at which targets are detected.
+- **Lead ticks**: Number of ticks ahead to predict the target's position.
+- **Max turn**: Maximum heading change per tick.
+- **Obstacle feeler length**: Distance ahead to probe for walls and other entities.
+- **Obstacle avoidance weight**: Strength of obstacle avoidance relative to target attraction.
+- **Num rays**: Number of candidate headings sampled each tick. More rays can find narrower paths but cost more to compute.
 
 ## Evade
 
 Evade steers away from visible entities of a selected threat type while avoiding obstacles. It stops when no matching threat is within vision range.
 
-- **Threat Type**: Entity type to flee from.
-- **Max Speed**: Maximum forward movement speed.
-- **Vision Range**: Maximum distance at which threats are detected.
-- **Lead Ticks**: Number of ticks ahead to predict each threat's position.
-- **Max Turn**: Maximum heading change per tick.
-- **Obstacle Feeler Length**: Distance ahead to probe for walls and other entities.
-- **Obstacle Avoidance Weight**: Strength of obstacle avoidance.
-- **Threat Weight**: Strength of threat avoidance relative to obstacle avoidance.
-- **Num Rays**: Number of candidate headings sampled each tick.
+- **Threat type**: Entity type to flee from.
+- **Max speed**: Maximum forward movement speed.
+- **Vision range**: Maximum distance at which threats are detected.
+- **Lead ticks**: Number of ticks ahead to predict each threat's position.
+- **Max turn**: Maximum heading change per tick.
+- **Obstacle feeler length**: Distance ahead to probe for walls and other entities.
+- **Obstacle avoidance weight**: Strength of obstacle avoidance.
+- **Threat weight**: Strength of threat avoidance relative to obstacle avoidance.
+- **Num rays**: Number of candidate headings sampled each tick.
 
 ## Wander
 
 Wander produces coherent random motion. The entity maintains a desired heading that drifts over time, steers toward that heading, and avoids obstacles.
 
-- **Max Speed**: Maximum forward movement speed.
-- **Max Turn**: Maximum heading change per tick.
-- **Obstacle Feeler Length**: Distance ahead to probe for walls and other entities.
-- **Obstacle Avoidance Weight**: Strength of obstacle avoidance.
-- **Heading Drift**: Maximum random change of the desired heading per tick.
-- **Num Rays**: Number of candidate headings sampled each tick.
+- **Max speed**: Maximum forward movement speed.
+- **Max turn**: Maximum heading change per tick.
+- **Obstacle feeler length**: Distance ahead to probe for walls and other entities.
+- **Obstacle avoidance weight**: Strength of obstacle avoidance.
+- **Heading drift**: Maximum random change of the desired heading per tick.
+- **Num rays**: Number of candidate headings sampled each tick.
 
 ## Steering Debug
 
-When **Show Steering Debug** is enabled, Odor World draws the behavior's candidate directions and obstacle checks around the entity. This makes it easier to tune parameters such as vision range, feeler length, obstacle avoidance weight, and num rays.
+When **Show steering debug** is enabled, Odor World draws the behavior's candidate directions and obstacle checks around the entity. This makes it easier to tune parameters such as vision range, feeler length, obstacle avoidance weight, and num rays.
 
 If an entity gets stuck, the steering logic temporarily samples more candidate directions and adds a small angular offset to help it escape.

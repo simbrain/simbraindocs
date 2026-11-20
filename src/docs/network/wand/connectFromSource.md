@@ -18,8 +18,8 @@ The action uses a configurable [connection strategy](../connections/) to determi
 
 The connection strategy determines which synapses to create and how to initialize their weights. Common strategies include:
 
-- **All to All**: Creates connections from every source neuron to every touched neuron
-- **One to One**: Pairs up source neurons with touched neurons in sequence
+- **All to all**: Creates connections from every source neuron to every touched neuron
+- **One to one**: Pairs up source neurons with touched neurons in sequence
 - **Sparse**: Creates connections probabilistically based on connection density
 - **Fixed Degree**: Creates a fixed number of connections per source neuron
 

@@ -10,7 +10,7 @@ nav_order: 200
 
 Language models, which encompass [large language models (LLMs)](https://en.wikipedia.org/wiki/Large_language_model) like ChatGPT, use the modern [transformer architecture](https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)) to generate natural language. Simbrain includes two LLM [simulations](../simulations) that make a model's running computation visible on the network canvas.
 
-`Simulations > Language > Tiny Language Model` is a small GPT-style transformer for learning. It begins untrained, so you can choose your own text, train it, and run it to generate text and observe how it works.
+`Simulations > Language > Tiny language model` is a small GPT-style transformer for learning. It begins untrained, so you can choose your own text, train it, and run it to generate text and observe how it works.
 
 `Simulations > Language > (Beta) Pretrained Language Model (LFM2.5)` runs the pretrained [LFM2.5-230M](https://huggingface.co/LiquidAI/LFM2.5-230M) model locally with a [Text World](../worlds/textworld) context window. While the tiny language model is more or less a toy model that reproduces the text it is trained on, with limited generalization, LFM is a full working model, akin in performance to early versions of [GPT](https://en.wikipedia.org/wiki/Generative_pre-trained_transformer).
 

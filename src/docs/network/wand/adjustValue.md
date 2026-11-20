@@ -16,12 +16,12 @@ The most common wand action type. It can adjust either neuron activations or syn
 
 Determines the value to use when applying the action.
 
-- **Upper Bound**: Use the target's upper bound (e.g., for activating neurons to maximum)
-- **Lower Bound**: Use the target's lower bound (e.g., for inhibiting neurons to minimum)
+- **Upper bound**: Use the target's upper bound (e.g., for activating neurons to maximum)
+- **Lower bound**: Use the target's lower bound (e.g., for inhibiting neurons to minimum)
 - **Value**: Use a specific fixed value
   - **Value**: The fixed value to use
 - **Relative**: Use a value relative to bounds
-  - **Relative Value**: A value from -1 (lower bound) to 1 (upper bound), with 0 representing zero (clamped to bounds if outside range)
+  - **Relative value**: A value from -1 (lower bound) to 1 (upper bound), with 0 representing zero (clamped to bounds if outside range)
 - **Random**: Sample from a probability distribution
   - **Randomizer**: The probability distribution to sample from
 
@@ -36,8 +36,8 @@ How to apply the value to the current value.
 
 What property to adjust.
 
-- **Neuron Activation**: Affect neuron activations
-- **Synapse Strength**: Affect synapse strengths (weights)
+- **Neuron activation**: Affect neuron activations
+- **Synapse strength**: Affect synapse strengths (weights)
 
 ## Clamp to Bounds
 

@@ -26,14 +26,14 @@ The optimization algorithm for updating weights during training.
 
 Uses learning rate and [momentum](https://en.wikipedia.org/wiki/Stochastic_gradient_descent#Momentum) parameters.
 
-- **Learning Rate**: Controls the step size for weight updates
+- **Learning rate**: Controls the step size for weight updates
 - **Momentum**: Value between 0-1 that helps accelerate learning by considering previous weight updates
 
 ### Adam Optimizer
 
 [Adaptive moment estimation](https://en.wikipedia.org/wiki/Stochastic_gradient_descent#Adam) with adaptive learning rates.
 
-- **Learning Rate**: Initial learning rate
+- **Learning rate**: Initial learning rate
 - **Beta1**: Controls the exponential decay rate for first moment estimates
 - **Beta2**: Controls the exponential decay rate for second moment estimates
 
@@ -41,15 +41,15 @@ Uses learning rate and [momentum](https://en.wikipedia.org/wiki/Stochastic_gradi
 
 [Adam with decoupled weight decay](https://arxiv.org/abs/1711.05101) for better [regularization](https://en.wikipedia.org/wiki/Regularization_(mathematics)).
 
-- **Learning Rate**: Initial learning rate
+- **Learning rate**: Initial learning rate
 - **Beta1**: Controls the exponential decay rate for first moment estimates
 - **Beta2**: Controls the exponential decay rate for second moment estimates
-- **Weight Decay**: Regularization parameter that prevents overfitting
-- **Learning Rate Decay**: Gradually reduces learning rate during training
+- **Weight decay**: Regularization parameter that prevents overfitting
+- **Learning rate decay**: Gradually reduces learning rate during training
 
 ## Effective Step Size
 
-Training dialogs display **Effective Step Size**, the root mean square of the parameter changes applied during the most recent training iteration. It is computed after the optimizer has done its work, so effects of the learning rate, optimizer state, and current gradients are already included.
+Training dialogs display **Effective step size**, the root mean square of the parameter changes applied during the most recent training iteration. It is computed after the optimizer has done its work, so effects of the learning rate, optimizer state, and current gradients are already included.
 
 Very small values mean training is making only tiny changes to the network. Large or rapidly growing values can indicate unstable learning, especially if the error is also increasing.
 
@@ -58,7 +58,7 @@ Very small values mean training is making only tiny changes to the network. Larg
 Determines how training examples are presented and when weights are updated. The key distinction is between online methods (which apply weight updates immediately after each example) and batch methods (which accumulate gradients across multiple examples before updating weights).
 
 - **Stochastic**: Randomly selects one training example, computes gradients, and immediately updates weights. This is an online method (see [stochastic gradient descent](https://en.wikipedia.org/wiki/Stochastic_gradient_descent))
-- **Sequential Online**: Processes all training examples in sequential order, updating weights immediately after each one. This online approach is required for temporal sequence learning (e.g., SRN networks) where the order of examples matters
+- **Sequential online**: Processes all training examples in sequential order, updating weights immediately after each one. This online approach is required for temporal sequence learning (e.g., SRN networks) where the order of examples matters
 - **Epoch**: Accumulates gradients from all training examples processed in order, then applies the accumulated weight update once. This batch method provides more stable gradients
 - **Batch**: Accumulates gradients from a fixed-size randomly selected batch of examples, then applies the accumulated weight update. This batch method balances stability and computational efficiency (see [mini-batch gradient descent](https://en.wikipedia.org/wiki/Stochastic_gradient_descent#Iterative_method))
   - **Batch Size**: Number of examples to process together before updating weights (only visible when Batch is selected)

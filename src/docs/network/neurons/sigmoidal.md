@@ -14,8 +14,8 @@ This page covers two types of sigmoidal update rule, labeled "Sigmoidal (Discret
 
 This rule includes two variants:
 
-- **Sigmoidal (Discrete)**: Stateless update based on current input only.
-- **Sigmoidal (Continuous)**: Numerically integrates inputs over time with memory and internal dynamics.
+- **Sigmoidal (discrete)**: Stateless update based on current input only.
+- **Sigmoidal (continuous)**: Numerically integrates inputs over time with memory and internal dynamics.
 
 ---
 

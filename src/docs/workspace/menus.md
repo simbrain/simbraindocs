@@ -44,21 +44,21 @@ nav_order: 30
 
 - **Network**: Insert a new [Network](../network/) component into the workspace. Keyboard shortcut: Cmd/Ctrl-N.
 
-- **New plot > Bar Chart**: Insert a new [Bar Chart](../plots/barChart).
+- **New plot > Bar chart**: Insert a new [Bar Chart](../plots/barChart).
 
 - **New plot > Heat Map**: Insert a new [Heat Map](../plots/heatMap).
 
 - **New plot > Histogram**: Insert a new [Histogram](../plots/histogram).
 
-- **New plot > Pie Chart**: Insert a new [Pie Chart](../plots/pieChart).
+- **New plot > Pie chart**: Insert a new [Pie Chart](../plots/pieChart).
 
 - **New plot > Pixel Plot**: Insert a new [Pixel Plot](../plots/pixelPlot).
 
-- **New plot > Projection Plot**: Insert a new [Projection Plot](../plots/projectionPlot).
+- **New plot > Projection plot**: Insert a new [Projection Plot](../plots/projectionPlot).
 
-- **New plot > Raster Plot**: Insert a new [Raster Plot](../plots/rasterPlot).
+- **New plot > Raster plot**: Insert a new [Raster Plot](../plots/rasterPlot).
 
-- **New plot > Time Series**: Insert a new [Time Series](../plots/timeSeries).
+- **New plot > Time series**: Insert a new [Time Series](../plots/timeSeries).
 
 - **New world > Data World**: Insert a new [Data World](../worlds/dataworld.html).
 

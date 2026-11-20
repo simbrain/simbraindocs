@@ -31,7 +31,7 @@ All decay functions in Simbrain share the following parameters:
 
 - **Peak Distance**: The center of the decay function where it takes its maximal value. The function decays symmetrically on both sides of this point.
 
-- **Base Multiplier**: Scales the entire output of the decay function. A value of 1.0 means the peak reaches full strength, while lower values proportionally reduce all outputs. Can be interpreted as a base probability that is further modulated by distance.
+- **Base multiplier**: Scales the entire output of the decay function. A value of 1.0 means the peak reaches full strength, while lower values proportionally reduce all outputs. Can be interpreted as a base probability that is further modulated by distance.
 
 **Note on Parameterization**: All decay functions use dispersion as their primary parameter to provide a consistent interface. Behind the scenes, each function converts dispersion into its natural mathematical parameter (slope for linear, decay rate for exponential, standard deviation for Gaussian). The formulas for these conversions are provided in each function's description below. 
 

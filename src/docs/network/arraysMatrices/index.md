@@ -161,19 +161,19 @@ The PSR matrix can be processed by [spike responders](../spikeresponders.html) b
 
 - **Randomize Selection**: Randomize selected elements (r)
 
-- **Randomize Biases**: Randomize biases of this neuron array
+- **Randomize biases**: Randomize biases of this neuron array
 
 - **Edit components...**: Edit the entries of the activation array in a table
 
 - **Plot Activations** (or **Plot Activations/Spikes** for spiking neurons): Plot neuron activations across available graph types
 
-- **Plot Biases**: Plot neuron biases across available graph types
+- **Plot biases**: Plot neuron biases across available graph types
 
-- **Add image world**: Couples an image world to this neuron array and clamps the array so it can clearly display image input. Clamping can lead to unexpected behavior. **Note:** If you later remove the image world, you may need to unclamp the array. You can also create the coupling manually using [Add inputs](../../workspace/couplings#add-inputs-and-set-activation).
+- **Add Image World**: Couples an image world to this neuron array and clamps the array so it can clearly display image input. Clamping can lead to unexpected behavior. **Note:** If you later remove the image world, you may need to unclamp the array. You can also create the coupling manually using [Add inputs](../../workspace/couplings#add-inputs-and-set-activation).
 
-- **Record Activations**: Start recording activations to a data world
+- **Record activations**: Start recording activations to a data world
 
-- **Record Biases**: Start recording biases to a data world
+- **Record biases**: Start recording biases to a data world
 
 
 ## Weight Matrix Right Click Menu
@@ -198,7 +198,7 @@ The PSR matrix can be processed by [spike responders](../spikeresponders.html) b
 
 - **Show weight matrix histogram...**: Open the [weight matrix histogram dialog](#weight-matrix-histogram-dialog) to visualize weight distribution and apply initialization strategies
 
-- **Plot Weight Matrix**: Plot weight matrix across available graph types
+- **Plot weight matrix**: Plot weight matrix across available graph types
 
 - **Show eigenvalues...**: Show eigenvalues for this matrix (only enabled for square matrices)
 
@@ -222,7 +222,7 @@ The top section displays key statistics about the weight matrix:
 - **Excitatory**: Count of positive weights
 - **Median**: Middle value when all weights are sorted
 - **Inhibitory**: Count of negative weights
-- **Std. Dev**: Standard deviation of weight values
+- **Std. dev**: Standard deviation of weight values
 
 ### Histogram Display
 
@@ -232,7 +232,7 @@ The histogram shows the distribution of weight values from negative to positive.
 
 The bottom section allows you to apply different weight initialization strategies commonly used in machine learning. Select a strategy from the dropdown and click Apply to reinitialize the matrix:
 
-- **Random Initialization**: Apply any [probability distribution](../utilities/randomizers) to the weights. This is the most flexible option, allowing you to use Uniform, Normal, Poisson, or any other available distribution
+- **Random initialization**: Apply any [probability distribution](../utilities/randomizers) to the weights. This is the most flexible option, allowing you to use Uniform, Normal, Poisson, or any other available distribution
 
 - **[Xavier](https://proceedings.mlr.press/v9/glorot10a.html)**: Initializes weights using Xavier/Glorot initialization, which helps maintain activation variance across layers. Works well for sigmoid and tanh activations. Choose between Uniform or Normal distribution variants
 
@@ -257,7 +257,7 @@ To use these options:
 2. Select `Randomize selection` (or press R) for standard randomization
 3. Select `Randomize symmetric` for symmetric matrices (useful for recurrent networks)
 
-Both options use the same randomizer configured in `File > Network Preferences > Randomizers > Weight randomizer`.
+Both options use the same randomizer configured in `File > Network preferences > Randomizers > Weight randomizer`.
 
 ### Advanced Initialization
 
@@ -281,7 +281,7 @@ Synapse groups are more appropriate when you want to work with individual connec
 ### Properties Tab
 
 - **Label**: Optional string description for identification
-- **Update Priority**: Determines update order in network (lower numbers update first)
+- **Update priority**: Determines update order in network (lower numbers update first)
 - **Increment amount**: Amount to increment all weights when using keyboard shortcuts
 - **Clamped**: If checked, local learning rules won't be applied (weights can still be manually updated)
 - **Learning rule**: Specifies how weights change during training
@@ -303,23 +303,23 @@ The weight matrix viewer allows you to view and edit weight values in a tabular 
 
 - **Activations**: Current activation values for all neurons
 - **Label array**: Individual labels for each neuron in the array
-- **Bias Array**: Individual bias values for each neuron
-- **Use Layer Norm**: If checked, applies layer normalization after each update
+- **Bias array**: Individual bias values for each neuron
+- **Use layer norm**: If checked, applies layer normalization after each update
 - **Label**: Optional string description for identification
-- **Update Priority**: Determines update order in network (lower numbers update first)
+- **Update priority**: Determines update order in network (lower numbers update first)
 - **Clamped**: Prevents activation updates (see [clamping](../neurons#clamping))
 - **Increment**: Amount to increment all activations using keyboard shortcuts
 
 ### GUI Tab
 
-- **Grid Mode**: Show neurons in rectangular grid vs. single line
-- **Vertical Layout**: Orient array vertically instead of horizontally
-- **Circle Mode**: Display individual neuron circles instead of color-coded image
+- **Grid mode**: Show neurons in rectangular grid vs. single line
+- **Vertical layout**: Orient array vertically instead of horizontally
+- **Circle mode**: Display individual neuron circles instead of color-coded image
 - **Show Bias**: Show bias values as small indicators
 
 ### Update Rule Tab
 
-- **Update Rule**: Neuron update function (Linear, Sigmoidal, etc.)
+- **Update rule**: Neuron update function (Linear, Sigmoidal, etc.)
 - **State variables**: Rule-specific state variables (depends on selected update rule)
 
 Update rule parameters vary by rule type. For more information on specific update rules, see [neuron update rules](../neurons.html#update-rules).

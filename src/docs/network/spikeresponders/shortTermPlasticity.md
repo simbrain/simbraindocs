@@ -53,7 +53,7 @@ where $$ISI$$ is the inter-spike interval (time since last spike), $$U$$ is the 
 
 - **F**: Time constant in ms for short-term facilitation (STF). Higher values produce more STF. Facilitation models the accumulation of factors that enhance transmission with repeated spiking.
 
-- **Spike Responder**: The underlying spike responder whose jump height is modulated by STP. Currently only Jump and Decay is supported. The STP mechanism sets the maximum response of this responder.
+- **Spike responder**: The underlying spike responder whose jump height is modulated by STP. Currently only Jump and Decay is supported. The STP mechanism sets the maximum response of this responder.
 
 - **u**: Use/Facilitation variable. This state variable tracks the current facilitation level and is visible in the synapse property editor.
 

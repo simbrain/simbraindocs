@@ -109,8 +109,8 @@ Detects edges in images using various algorithms. Edges are identified where rap
   - **Roberts**: Uses 2×2 kernels for fast computation. Most sensitive to noise but computationally efficient.
   - **Canny**: Multi-stage algorithm (currently simplified implementation matching Sobel behavior)
 - **Threshold**: Threshold for edge detection from 0.0 to 1.0. Higher values detect only stronger edges.
-- **Enhance Edges**: Whether to enhance detected edges for better visibility. When enabled, edge strength is doubled for clearer visualization.
-- **Gaussian Blur Sigma**: Apply Gaussian blur before edge detection to reduce noise (0 = no blur). Higher values (e.g., 1.0-2.0) reduce noise but may blur fine details.
+- **Enhance edges**: Whether to enhance detected edges for better visibility. When enabled, edge strength is doubled for clearer visualization.
+- **Gaussian blur sigma**: Apply Gaussian blur before edge detection to reduce noise (0 = no blur). Higher values (e.g., 1.0-2.0) reduce noise but may blur fine details.
 
 The image is automatically converted to grayscale before edge detection. Applying a small amount of Gaussian blur (sigma ~1.0) can improve results on noisy images.
 
@@ -125,7 +125,7 @@ Applies Gabor filtering for detecting edges and textures at specific orientation
 - **Sigma X**: Standard deviation in X direction (minimum: 0.1). Controls the width of the Gaussian envelope.
 - **Sigma Y**: Standard deviation in Y direction (minimum: 0.1). Controls the height of the Gaussian envelope.
 - **Phase**: Phase offset of the sinusoidal component. Shifts the wave pattern.
-- **Kernel Size**: Size of the filter kernel in pixels (must be odd, minimum: 3). Larger kernels capture more spatial context but are slower to compute.
+- **Kernel size**: Size of the filter kernel in pixels (must be odd, minimum: 3). Larger kernels capture more spatial context but are slower to compute.
 
 Gabor filters are particularly useful for texture analysis and oriented edge detection. Different orientation values can detect edges at different angles. For detecting all orientations, multiple Gabor operations with different orientation values can be combined in separate pipelines.
 
@@ -173,7 +173,7 @@ You can manage these operations using the control buttons:
 - Operations are applied in the order shown (top to bottom)
 - Changing the order can significantly affect the final result (e.g., resizing before thresholding vs. after)
 - Disabled operations remain in the pipeline but don't affect the image
-- The **Clear All** button removes all operations from the pipeline (with confirmation)
+- The **Clear all** button removes all operations from the pipeline (with confirmation)
 - Changes are applied immediately and you can see the result in the Image World window
 
 
@@ -231,7 +231,7 @@ The popup automatically closes when it loses focus, allowing you to quickly adju
 ## File Menu
 
 - **Load images...**: Load one or more image files. Multiple files can be selected and will be added to the image album.
-- **Save Current Image...**: Save the currently displayed image to a `.png` file
+- **Save current image...**: Save the currently displayed image to a `.png` file
 - **Save all images...**: Save all images in the album to `.png` files in a selected folder with a specified prefix
 - **Import from xml**: Import Image World data from a `.xml` file
 - **Export to xml**: Export Image World data to a `.xml` file

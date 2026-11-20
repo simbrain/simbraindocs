@@ -13,6 +13,6 @@ The response rises gradually to a maximum value proportional to the synaptic str
 
 All spike responders use the incoming synaptic strength as the jump height.
 
-- **Time Constant**: Time constant for rising decay (ms). Roughly the time it takes to rise to max value then decay to near-baseline. Larger time constants produce slower changes.
+- **Time constant**: Time constant for rising decay (ms). Roughly the time it takes to rise to max value then decay to near-baseline. Larger time constants produce slower changes.
 
 - **Recovery**: Internal state variable that tracks the recovery of the response. This variable is visible in the synapse property editor and can be monitored to understand the current state of the response.
