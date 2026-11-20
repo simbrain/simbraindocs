@@ -104,7 +104,7 @@ These vectors can get huge! Tens of thousands of neuron activations! As with sca
 
 # Coupling Manager
 
-The most comprehensive graphical access to couplings in Simbrain is via the coupling manager. It can be used to view attributes and couplings, and to create couplings. To open the manager, press the coupling manager button coupling icon on the Simbrain [toolbars](toolbars.html) or use the menu Couplings > Coupling Manager. The coupling manager allows you to create and delete couplings, set attribute visibility, and view workspace attributes.
+The most comprehensive graphical access to couplings in Simbrain is via the coupling manager. It can be used to view attributes and couplings, and to create couplings. To open the manager, press the coupling manager button coupling icon on the Simbrain [toolbars](toolbars.html) or use View > Open coupling manager. The coupling manager allows you to create and delete couplings, set attribute visibility, and view workspace attributes.
 
 The coupling manager is organized in to three columns. Multiple items in each of these three columns can be selected by holding the shift key while selecting items or ranges of items.
 

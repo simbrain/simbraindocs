@@ -17,7 +17,7 @@ When you first launch Simbrain, you may see onboarding windows that introduce ba
 
 Many simulations include **sidebar info panels** that explain what the simulation demonstrates and how to interact with it. These panels appear on the side of the workspace and contain helpful documentation specific to each simulation. You can:
 - Toggle the info panel visibility using `View > Show/hide info panel` or the info panel button in the toolbar
-- Control whether info panels appear by default in `File > Workspace preferences > Show info dock by default`
+- Control whether info panels appear by default in `File > Preferences > Workspace preferences > Show info dock by default`
 
 You can keep these sidebar panels visible when exploring simulations; they provide useful context and instructions for understanding what you're seeing.
 
@@ -96,8 +96,8 @@ For better visualization, you can turn off auto-range in the time series prefere
 ### Visualizing network state in a bar chart
 
 1. Create a network with several neurons
-2. Create a [bar chart](plots/barChart) from `Insert > New Plot > Bar Chart`
-3. Open the [coupling manager](workspace/couplings) with `Couplings > Open Coupling Manager`
+2. Create a [bar chart](plots/barChart) from `Insert > New Plot > Bar chart`
+3. Open the [coupling manager](workspace/couplings) with `View > Open coupling manager`
 4. On the left, select your network and highlight the neurons
 5. On the right, select your bar chart and highlight the bars
 6. Click "Add Couplings"

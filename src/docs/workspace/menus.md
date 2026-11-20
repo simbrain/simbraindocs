@@ -20,15 +20,15 @@ nav_order: 30
 
 - **Edit update sequence...**: Open the Edit Update Sequence dialog; see [update](update).
 
-- **Workspace preferences...**: Open workspace [preferences](preferences) dialog.
-
-- **Network preferences...**: Set default properties that apply to all networks in the Simbrain workspace.
+- **Preferences**: Submenu for the global preference dialogs: workspace [preferences](preferences), and default properties for networks, odor worlds, and plots.
 
 - **Reset onboarding windows**: All onboarding windows will be reset to appear again.
 
 - **Quit Simbrain**: Exit the application. Keyboard shortcut: Cmd/Ctrl-Q.
 
 ## View
+
+- **Open coupling manager...**: Open the [Coupling Manager](couplings.html) to create and manage couplings between components. Also available from the toolbar.
 
 - **Bottom dock**: Show/hide bottom panels including Components, Terminal, and Performance tabs. See [Property Tabs](propertyTabs) for details.
 
@@ -75,12 +75,6 @@ nav_order: 30
 ## Simulations
 
 The Simulations menu is automatically populated with available simulations from the simulation framework. These are organized simulations that demonstrate various neural network concepts and can be invoked by selecting them from the menu. See [simulations](../simulations) for more information on creating and using simulations.
-
-## Couplings
-
-- **Open coupling manager...**: Open [Coupling Manager](couplings.html) to create and manage couplings between components.
-
-- **Open coupling list...**: Open [Coupling List](couplings.html) to view all current couplings in the workspace.
 
 ## Help
 

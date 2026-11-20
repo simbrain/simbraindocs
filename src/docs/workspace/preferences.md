@@ -8,7 +8,7 @@ nav_order: 40
 
 # Simbrain Preferences
 
-Workspace preferences can be accessed from File > Workspace preferences... These preferences control default behaviors and settings for the Simbrain workspace.
+Workspace preferences can be accessed from File > Preferences > Workspace preferences... These preferences control default behaviors and settings for the Simbrain workspace.
 
 ## Workspace Preferences
 
@@ -34,4 +34,4 @@ These preferences are accessible through the workspace preferences dialog:
 
 ## Network Preferences
 
-Network-specific preferences (such as display colors, default neuron types, etc.) can be accessed from File > Network preferences... See the [Network documentation](../network/) for details.
+Network-specific preferences (such as display colors, default neuron types, etc.) can be accessed from File > Preferences > Network preferences... See the [Network documentation](../network/) for details.

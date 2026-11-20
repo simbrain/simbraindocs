@@ -287,7 +287,7 @@ Odor World has both global preferences and per-world properties.
 
 ## Global Preferences
 
-Global preferences apply to all odor worlds in the workspace. Access them via `File > Odor world preferences...` in the main Simbrain menu.
+Global preferences apply to all odor worlds in the workspace. Access them via `File > Preferences > Odor World preferences...` in the main Simbrain menu.
 
 - **Tile map directory**: Default directory for loading tile maps
 
