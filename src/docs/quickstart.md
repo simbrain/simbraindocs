@@ -11,9 +11,9 @@ The fastest way to see Simbrain in action is to run pre-built [simulations](simu
 
 If you are going to invest time in learning one thing, we suggest the [keyboard shortcuts](shortcuts). They are extremely useful and a preferred way to do things in Simbrain.
 
-## Info Panels and Onboarding
+## Info Panels and Hints
 
-When you first launch Simbrain, you may see onboarding windows that introduce basic features. These are self-explanatory and can be dismissed. If you want to see them again, use `File > Reset onboarding windows` (this resets all of them, but there arent many).
+When you first launch Simbrain, hints suggest where to start, such as running a simulation and following the Activities section of its guide. Check Do not show again to hide it for good. To see hidden hints again, use `File > Reset hints`.
 
 Many simulations include **sidebar info panels** that explain what the simulation demonstrates and how to interact with it. These panels appear on the side of the workspace and contain helpful documentation specific to each simulation. You can:
 - Toggle the info panel visibility using `View > Show/hide info panel` or the info panel button in the toolbar

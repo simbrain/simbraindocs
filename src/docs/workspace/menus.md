@@ -22,7 +22,7 @@ nav_order: 30
 
 - **Preferences**: Submenu for the global preference dialogs: workspace [preferences](preferences), and default properties for networks, odor worlds, and plots.
 
-- **Reset onboarding windows**: All onboarding windows will be reset to appear again.
+- **Reset hints**: Hints hidden with Do not show again will appear again.
 
 - **Quit Simbrain**: Exit the application. Keyboard shortcut: Cmd/Ctrl-Q.
 
