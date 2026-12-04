@@ -16,7 +16,7 @@ The Simbrain odor world consists of a [tilemap](#tile-map), and one or more enti
 
 # Agents and Objects
 
-Objects that appears in the Odor World window are `odor world entities` with properties that can be set in the entity dialog (which appears when you double click on the object, or right click on it and select `Edit Entity`). That dialog gives a sense of what is possible with Odor World objects. Objects can be dragged around. They have velocity properties which can also be set so that they can be made to translate (move along straight line paths) at every iteration. Since the world wraps around by default, these objects will continually move through the world. 
+Objects that appears in the Odor World window are `odor world entities` with properties that can be set in the entity dialog (which appears when you double click on the object, or right click on it and select `Edit entity...`). That dialog gives a sense of what is possible with Odor World objects. Objects can be dragged around. They have velocity properties which can also be set so that they can be made to translate (move along straight line paths) at every iteration. Since the world wraps around by default, these objects will continually move through the world. 
 
 Odor world entities can be coupled to other Simbrain components, in particular neural networks. Some are more like agents (like mice, people, etc.), some are more like objects, but they can all be edited in the same way.
 
@@ -42,7 +42,7 @@ The Main tab of the entity dialog includes general settings for the selected ent
 
 ## Smell Sources and Stimulus Vectors
 
-All non-agent entities in Simbrain are smell sources. Agents are not smell sources by default, but by right clicking on them and selecting Set Smell Sources they can be designated as smell sources.
+All non-agent entities in Simbrain are smell sources. Agents are not smell sources by default.
 
 Smell sources "emit" a smell that can be sensed by smell sensors on other agents. Smell sources are basically vectors of values or "stimulus vectors" that are used to set the values on an agent's sensors. The impact of a stimulus vector on a smell sensor is scaled by a decay function associated with that particular object. Thus an object's stimulus vector is like the profile of activation it will produce on a sensor when the sensor is right on top of the object. The stimulus vector, its decay function, and other features (like random noise) are all set in the Entity Dialog.
 
@@ -252,7 +252,7 @@ Agents in Simbrain can be prompted to shift its direction to the left or right v
 
 # Tile Map
 
-Each world is associated with a tilemap, a grid of tiles created using the [Tiled](https://www.mapeditor.org/) map editor. Often this map is simply empty and so nothing is visible. To see a map use `File > Load Tile Map...` and choose one. This will give you a sense of how maps work. 
+Each world is associated with a tilemap, a grid of tiles created using the [Tiled](https://www.mapeditor.org/) map editor. Often this map is simply empty and so nothing is visible. To see a map use `File > Load tile map...` and choose one. This will give you a sense of how maps work. 
 
 The concept of a tile map comes from [tile-based video games](https://en.wikipedia.org/wiki/Tile-based_video_game). Tiles are arranged into layers and can be associated with properties like blocking agents or not. Tiles can also be associated with tile sensors, e.g. water tiles can be sensed by a tile sensor. Each tile is associated with one member of a "tile set" (Simbrain currently just has one that it uses from a dungeon game), and the tiles can also be associated with types like `water` so that tile sensors can sense them.
 
@@ -293,29 +293,54 @@ Global preferences apply to all odor worlds in the workspace. Access them via `F
 
 ## World Properties
 
-Each odor world also has local properties that can be set via `File > World properties` in the odor world menu. These include settings for map boundaries wrapping, object blocking behavior, and camera centering.
+Each odor world also has local properties that can be set via `File > Properties...` in the odor world menu. These include settings for map boundaries wrapping, object blocking behavior, and camera centering.
 
 # Menu Commands
 
 ## File Menu
 
-- **Import from xml**: Import data from a .csv file (comma separated values).
-- **Export from xml**: Export (.csv) : Export data to a .csv file (comma
-separated values).
-- **Load Tile Map**: Load premade tile maps
-- **Clear Tile Map**: Remove the current tile map
-- **World properties**: Set local properties for this specific odor world (map boundaries wrapping, object blocking, camera centering)
-- **Rename**: rename world.
-- **Close**: Close the current Odor World.
+- **Import from xml**: Import an odor world from a file
+- **Export to xml**: Export this odor world to a file
+- **Rename**: Rename this world
+- **Load tile map**: Replace the current tile map with one loaded from a Tiled (.tmx) file
+- **Properties**: Set [world properties](#world-properties) for this odor world (Cmd/Ctrl-,)
+- **Close**: Close this odor world
 
 ## Edit Menu
 
-- **Add Entity**: Add an odor world entity. This default cheese.
-- **Add agent**: Add an odor world entity pre-equipped with default sensors and effectors.
-- **Delete selected entities Backspace**: deletes whatever entity/object is
-currently selected
-- **Edit layers**: allows you to edit tile layers to be visible and
-enable/disable blocking for each layer
-- **Turn on all trails**: When on, agents leave a trail where they move which allows behavior to be tracked
-- **Turn off all trails**: Stop tracking trails.
-- **Clear all trails**: Remove all visible trails
+- **Select all**: Select all entities (Cmd/Ctrl-A)
+- **Delete selected entities**: Delete the selected entities (Backspace or Delete)
+- **Edit entity**: Edit the first selected entity (Cmd/Ctrl-E)
+- **Add tile**: Set the tile at the last clicked position on the selected layer
+- **Fill layer**: Fill every cell of the selected layer with one tile
+- **Choose layer**: Submenu for choosing the layer that tile edits apply to
+- **Edit layers**: Add, remove, rename, and reorder tile map layers, and set which are visible and blocking. See [editing layers](#editing-layers).
+- **Clear tile map**: Replace the tile map with an empty one of a given size in tiles
+- **Clear maze**: Remove maze walls, leaving the rest of the tile map as it is
+- **Clear all trails**: Erase the trail behind every entity
+
+## Insert Menu
+
+- **Add agent**: Add an entity with default sensors and effectors, a mouse by default (Cmd/Ctrl-P)
+- **Add entity**: Add an entity, cheese by default (P)
+- **Add maze**: Lay a new maze over the world, resizing the tile map to fit
+
+## View Menu
+
+- **Zoom in** (Cmd/Ctrl-Plus) and **Zoom out** (Cmd/Ctrl-Minus)
+- **Reset zoom**: Show entities at their original size in pixels (Cmd/Ctrl-0)
+- **Auto-zoom**: Keep the whole world in view (Cmd/Ctrl-Shift-0)
+- **Show trails**: Show or hide the trail behind every entity (T)
+- **Toolbar**: Show or hide the toolbar
+
+## Context Menus
+
+Right-clicking an empty part of the world shows Add agent, Add entity, the tile and layer items from the Edit menu, and Properties.
+
+Right-clicking an entity shows:
+
+- **Edit entity** and **Delete selected entities**
+- **Show trail**: Show the trail behind this entity
+- **Record locations**: Record the entity's location in a coupled [Data World](dataworld)
+- **Show first person view**: Open a window showing what the entity sees
+- **Create couplings**: Couple this entity to other components. See [couplings](../workspace/couplings).

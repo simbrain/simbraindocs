@@ -13,7 +13,7 @@ A coupling is a one-way informational link between two objects in a Simbrain sim
 ## Quick Coupling via Context Menus
 
 The easiest way to create couplings is through context menu shortcuts:
-- **Right-click on a neuron collection** and select `plot activation > bar chart` to couple a neuron collection to a bar chart
+- **Right-click on a neuron collection** and select `Plot > Bar chart of ...` to couple a neuron collection to a bar chart
 - **Right-click on components** to see available coupling options in the context menu
 - **Select coupling targets** directly from popup menus without needing to understand attribute details
 

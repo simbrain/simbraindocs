@@ -53,7 +53,7 @@ Training and testing data are displayed in interactive tables:
 
 - Input Data: Feature vectors shown as rows in the input table
 - Target Data: Class labels displayed with appropriate randomizers
-- Class Naming: Uses integer coding internally. Output neurons are labeled "Class 1", "Class 2", etc. by default. To use meaningful class names, edit the labels of the output neurons directly (right-click on a neuron and select `Edit > Set label`). These custom labels will appear in the visualization plot legend.
+- Class Naming: Uses integer coding internally. Output neurons are labeled "Class 1", "Class 2", etc. by default. To use meaningful class names, edit the labels of the output neurons directly (right-click on a neuron, select `Edit 1 neuron...`, and set its label). These custom labels will appear in the visualization plot legend.
 - Data Editing: Tables support adding, removing, and modifying training examples
 
 ## Training Process

@@ -14,7 +14,7 @@ A heat map records a vector of continuous values at each workspace update and di
 
 Like a [raster plot](rasterPlot), a heat map shows how a population changes over time. Raster plots mark discrete spikes or threshold crossings, while heat maps retain and display continuous values. This makes steady activity immediately visible: in this example AIZ stays near zero, AIY remains weakly positive, and AIB stays more strongly positive. The changing color bands also make periodicity and phase relationships easy to compare. Here the CPG repeats about every eight time steps, while VMN and DMN repeat about every ten, so the CPG oscillates about 25 percent faster.
 
-Use `Insert > New Plot > Heat Map` to create an empty heat map. You can also use the plot action offered by compatible network objects to create and couple one directly. Coupling a vector producer appends one column of values at each update. When the source provides component names, they are shown as row labels.
+Use `Insert > New plot > Heat map` to create an empty heat map. You can also use the plot action offered by compatible network objects to create and couple one directly. Coupling a vector producer appends one column of values at each update. When the source provides component names, they are shown as row labels.
 
 ## Preferences
 

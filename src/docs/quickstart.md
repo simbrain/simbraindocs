@@ -87,16 +87,15 @@ For more on how network updates work, see [Update Logic](network/updateLogic) an
 ### Plotting neuron activation over time
 
 1. Create a network and add some neurons
-2. Create a [time series plot](plots/timeSeries) from `Insert > New Plot > Time series`
-3. Right-click on a neuron and select `Send coupling to > TimeSeriesPlot1 > Series0`
-4. Run the network and watch the plot track the neuron's activation
+2. Select the neurons, right-click one, and select `Time series plot of ...`. This creates a [time series plot](plots/timeSeries) coupled to the neurons.
+3. Run the network and watch the plot track the neuron's activation
 
 For better visualization, you can turn off auto-range in the time series preferences and manually set bounds.
 
 ### Visualizing network state in a bar chart
 
 1. Create a network with several neurons
-2. Create a [bar chart](plots/barChart) from `Insert > New Plot > Bar chart`
+2. Create a [bar chart](plots/barChart) from `Insert > New plot > Bar chart`
 3. Open the [coupling manager](workspace/couplings) with `View > Open coupling manager`
 4. On the left, select your network and highlight the neurons
 5. On the right, select your bar chart and highlight the bars
@@ -107,7 +106,7 @@ For better visualization, you can turn off auto-range in the time series prefere
 
 [Projection plots](plots/projectionPlot) visualize high-dimensional network state in 2D or 3D. To set one up:
 
-1. Create a projection plot from `Insert > New Plot > Projection`
+1. Create a projection plot from `Insert > New plot > Projection plot`
 2. Open the coupling manager
 3. Select neurons on the left and dimensions on the right
 4. Click "Add Couplings"

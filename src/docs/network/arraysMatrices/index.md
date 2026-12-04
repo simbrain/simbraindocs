@@ -98,7 +98,7 @@ For square matrices, additional operations are available:
 
 An array can be inserted into a network window through two methods:
 
-1. `Insert > Add Neuron Array`
+1. `Insert > Add neuron array...`
 2. Pressing the keyboard shortcut `Y`
 
 Weight matrices can be added by connecting any two neuron arrays or neuron collections. The simplest way to connect two objects is using the [1-2 trick](../buildingBasics.html#quick-connect-1-2-and-1-3-tricks).
@@ -257,7 +257,7 @@ To use these options:
 2. Select `Randomize selection` (or press R) for standard randomization
 3. Select `Randomize symmetric` for symmetric matrices (useful for recurrent networks)
 
-Both options use the same randomizer configured in `File > Network preferences > Randomizers > Weight randomizer`.
+Both options use the same randomizer configured in the weight randomizer in [network preferences](../ui/networkPreferences#randomizers).
 
 ### Advanced Initialization
 

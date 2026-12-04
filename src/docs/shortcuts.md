@@ -55,6 +55,8 @@ These shortcuts work for any component when it has focus:
 - **w:** Select all [weights](network/synapses/)
 - **a:** Select all objects (neurons and weights)
 - **Cmd/Ctrl-A:** Select all objects (alternative)
+- **Cmd/Ctrl-Shift-E:** Select all excitatory synapses
+- **Cmd/Ctrl-Shift-I:** Select all inhibitory synapses
 - **Escape:** Clear selection and remove source neuron designations
 - **s:** Selection mode (default mode)
 - **d:** [Wand mode](network/wand/) (paint activation patterns for testing). Press repeatedly to cycle through wand actions. S and D are adjacent, making it easy to switch between selection and wand modes
@@ -85,8 +87,6 @@ These shortcuts work for any component when it has focus:
 - **2:** Connect source neurons to selected target neurons (all-to-all)
 - **Shift-2:** Same as 2 but allows self-connections
 - **3:** Open custom [connection](network/connections/) dialog
-- **6:** Select incoming weights of selected neurons
-- **7:** Select outgoing weights of selected neurons
 
 ### Modifying Values
 

@@ -20,15 +20,15 @@ To see Text World in use, try `Simulations > Language > Tiny language model` or 
 
 To create a new Text World component:
 
-- `Insert > New World > Text World` from the menu
-- Right click on the desktop and select `Insert > New World > Text World`
+- `Insert > New world > Text World` from the menu
+- Right click on the desktop and select `New world > Text World`
 - Click on the world icon and select `Text World`
 
 # Token Embeddings
 
 Text World uses token embeddings to associate string tokens (words, characters, or subwords) with vector representations. The token embedding is a bidirectional mapping: it converts tokens to vectors (for sending to networks) and also converts vectors back to tokens (by finding the nearest token to a given vector). This allows networks to both consume and produce text.
 
-Each token maps to a vector of numbers that can be consumed by neural networks. The token embedding can be viewed and edited via `View > Word embedding editor...`
+Each token maps to a vector of numbers that can be consumed by neural networks. The token embedding can be viewed and edited via `View > Token embedding editor...`
 
 All tokens are normalized to lowercase internally, which may affect the handling of special characters and emojis.
 
@@ -125,7 +125,7 @@ Text World provides several configurable options via `Edit > Preferences`:
 
 Text World supports both producing and consuming data:
 
-- **Producing vectors**: The current token's vector representation can be sent to neurons or neuron collections. Use `Edit > Create TextWorld Coupling` to create producer couplings. The `currentVector` producer sends the embedding vector for the currently selected token.
+- **Producing vectors**: The current token's vector representation can be sent to neurons or neuron collections. Use `Edit > Create TextWorld coupling` to create producer couplings. The `currentVector` producer sends the embedding vector for the currently selected token.
 
   **Unrecognized tokens**: If the current token was not present in the training document used to build the embedding, a zero vector (all zeros) of the appropriate dimension is produced. This allows the simulation to continue even when encountering unknown tokens.
 
@@ -137,7 +137,7 @@ Text World supports both producing and consuming data:
 
 - **Record embeddings**: Text World can send its vector sequence to a Data World for recording. Use `Edit > Record token embeddings` to create this coupling automatically.
 
-- **Couple plots**: Token vectors can be sent directly to plot components for visualization. Use `Edit > Couple Plots` to create plot couplings (e.g., projection plots to visualize word vector spaces).
+- **Couple plots**: Token vectors can be sent directly to plot components for visualization. Use `Edit > Couple plots` to create plot couplings (e.g., projection plots to visualize word vector spaces).
 
 # Menu Commands
 

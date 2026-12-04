@@ -46,13 +46,13 @@ nav_order: 30
 
 - **New plot > Bar chart**: Insert a new [Bar Chart](../plots/barChart).
 
-- **New plot > Heat Map**: Insert a new [Heat Map](../plots/heatMap).
+- **New plot > Heat map**: Insert a new [Heat Map](../plots/heatMap).
 
 - **New plot > Histogram**: Insert a new [Histogram](../plots/histogram).
 
 - **New plot > Pie chart**: Insert a new [Pie Chart](../plots/pieChart).
 
-- **New plot > Pixel Plot**: Insert a new [Pixel Plot](../plots/pixelPlot).
+- **New plot > Pixel plot**: Insert a new [Pixel Plot](../plots/pixelPlot).
 
 - **New plot > Projection plot**: Insert a new [Projection Plot](../plots/projectionPlot).
 

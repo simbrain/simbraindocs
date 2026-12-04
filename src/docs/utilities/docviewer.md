@@ -9,7 +9,7 @@ has_children: false
 
 A simple component for including documentation, descriptions, and instructions to be saved as part of a simulation, usually as part of a workspace file. Most of the default workspaces in the workspace folder have document viewers.
 
-To add a Document Viewer to a workspace, use `Insert > New Doc Viewer`.
+To add a Document Viewer to a workspace, use `Insert > Document viewer`.
 
 ## Tabs
 

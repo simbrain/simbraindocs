@@ -24,11 +24,11 @@ Most items are created using the `Insert`  menu in the menu bar or in the right-
  
 - **Creating specific types of neurons**: By default, new nodes are linear. To change one or a group just double click on them to edit them. 
  
-- **Add neurons dialog**: To create many nodes at once one can go to `Insert > Add Neurons` (keyboard shortcut `N`) and instantly create an arbitrary number of neurons specified in the Add Neurons window. You can determine what type of neurons will be created (this part of the dialog is the same as the neuron dialog) and how they will be laid out (see [layouts](ui/layouts)).
+- **Add neurons dialog**: To create many nodes at once one can go to `Insert > Add neurons...` (keyboard shortcut `N`) and instantly create an arbitrary number of neurons specified in the Add Neurons window. You can determine what type of neurons will be created (this part of the dialog is the same as the neuron dialog) and how they will be laid out (see [layouts](ui/layouts)).
  
 - **Copy / Paste / Duplicate**: Create a node, set its type (as specified above), and then copy and paste or duplicate (Cmd/Ctrl-D) repeatedly.
  
-- **Creating subnetworks or collections**: Subnetworks are created using `Insert > Add Subnetwork`. Subnetworks and small groups of neurons can be created, copied, and repeatedly pasted to quickly create many sets of similar elements. Neuron collections can be created using the `g` command; existing free neurons can be added to a neuron collection with `Cmd/Ctrl-G`.
+- **Creating subnetworks or collections**: Subnetworks are created using `Insert > Add subnetwork`. Subnetworks and small groups of neurons can be created, copied, and repeatedly pasted to quickly create many sets of similar elements. Neuron collections can be created using the `g` command; existing free neurons can be added to a neuron collection with `Cmd/Ctrl-G`.
  
 - **Creating synapses or synapse groups**: See [connecting items together](#connect-items).
 
@@ -37,7 +37,7 @@ Most items are created using the `Insert`  menu in the menu bar or in the right-
 
 - **Nudging**: For fine tuning a selection, users can also use the arrow keys (with Shift held down) to nudge selected items. The nudge amount in pixels can be set in the network preferences dialog.
 
-- **Zooming**: To zoom use the mouse-wheel or the pinch-to-zoom gesture on trackpads, toolbar buttons, or the `View > Zoom` menu. `Reset Zoom` sets a fixed 100% scale (1:1). `Auto-zoom` is different: it continuously fits the full network in the window and can be toggled from the toolbar or `View > Zoom > Auto-zoom`. When [Show numeric overlays](ui/networkPreferences#gui) is enabled, zooming in far enough also reveals numeric values on neuron arrays, weight matrices, tensors, and related connectors.
+- **Zooming**: To zoom use the mouse-wheel or the pinch-to-zoom gesture on trackpads, toolbar buttons, or the `View > Zoom` menu. `Reset zoom` sets a fixed 100% scale (1:1). `Auto-zoom` is different: it continuously fits the full network in the window and can be toggled from the toolbar or `View > Zoom > Auto-zoom`. When [Show numeric overlays](ui/networkPreferences#gui) is enabled, zooming in far enough also reveals numeric values on neuron arrays, weight matrices, tensors, and related connectors.
 
 - **Panning**: To pan press the Cmd/Ctrl key while left-clicking and dragging. Note that by default auto-zoom is turned on; if you plan to zoom in and pan a lot, turn it off using either the auto-zoom toolbar toggle or `View > Zoom > Auto-zoom`.
 
@@ -74,7 +74,7 @@ This technique is used in connecting neurons, neuron collections, and neuron arr
 
 Generally there are three things to do, which we call the "1-2 and 1-3 tricks"
 
-1. To designate objects as source select them and press the `1` key. They will be surrounded by a red border. You can also use menu commands like right click and select `Set Source Neurons`.
+1. To designate objects as source select them and press the `1` key. They will be surrounded by a red border. You can also use menu commands like right click and select `Connect > Set source neurons`.
 
 2. To designate objects as target select them as usual.
 
@@ -139,7 +139,7 @@ Use the 1-3 trick when you want more control over connection patterns (e.g., spa
 
 ## Menu Commands
 
-To use menu commands: Select your desired source neuron(s), designate them as source by right-clicking on one of the selected neurons and selecting `Set Source Neurons`. Then select target neurons and right-click to select `Connect Neurons`. This will open up a window that gives you the option of customizing your connection preferences.
+To use menu commands: Select your desired source neuron(s), designate them as source by right-clicking on one of the selected neurons and selecting `Connect > Set source neurons`. Then select target neurons, right-click, and choose a connection strategy from `Connect > Connect neurons`. This opens a dialog for customizing the connection.
 
 ## Connection Strategies and Custom Scripts
 
@@ -155,8 +155,8 @@ Several dialogs exist for setting and polarizing weights according to our built-
 Many properties are set using a [property dialog](../utilities/propertyEditor.html). For most items you can select in one of these ways:
 
 1. Double-click on of the selected items
-2. Right-click and select `set properties` in the popup menu
-3. Clicking command-E or selecting `network > edit > set neurons or network > edit > set weights`
+2. Right-click and select the edit item in the popup menu, such as `Edit 3 neurons...`
+3. Press Cmd/Ctrl-E or select `Edit > Edit selected models`
 
 This works for single or in some cases multiple objects of the same type. 
 

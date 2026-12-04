@@ -13,136 +13,141 @@ This page describes the menu items, keyboard shortcuts, and toolbar actions avai
 
 ## File Menu
 
-- **Import**: Import a network file
-- **Export**: Export the network to a file
+- **Import from xml**: Import a network file
+- **Export to xml**: Export the network to a file
 - **Rename**: Rename this network component
-- **Edit Update Sequence**: Opens the dialog for editing the network update sequence
-- **Network preferences**: Open network preferences (Cmd/Ctrl-,)
+- **Edit update sequence**: Open the dialog for editing the network [update sequence](../updateLogic)
+- **[Network name] properties**: Edit properties that apply only to this network
 - **Close**: Close this network window
 
 ## Edit Menu
 
-- **Undo**: Undo last [structural change](../buildingBasics#undoredo-capabilities) (Cmd/Ctrl-Z)
-- **Redo**: Redo last undone action (Cmd/Ctrl-Y or Cmd/Ctrl-Shift-Z)
-- **Undo History**: Show undo history dialog with all undo and redo operations, allowing you to jump to any previous state
+- **Undo**: Undo the last [structural change](../buildingBasics#undoredo-capabilities) (Cmd/Ctrl-Z)
+- **Redo**: Redo the last undone action (Cmd/Ctrl-Y or Cmd/Ctrl-Shift-Z)
+- **Undo history**: Show all undo and redo operations, allowing you to jump to any previous state
 - **Cut**: Cut selected network elements (Cmd/Ctrl-X)
 - **Copy**: Copy selected network elements (Cmd/Ctrl-C)
-- **Paste**: Paste network elements from buffer (Cmd/Ctrl-V)
+- **Paste**: Paste network elements from the clipboard (Cmd/Ctrl-V)
 - **Duplicate**: Duplicate selected elements (Cmd/Ctrl-D)
 - **Delete**: Delete selected elements (Backspace or Delete)
-- **Clear Source Neurons**: Deselect neurons that are set as source neurons
-- **Set Source Neurons**: Set the selected neurons as source neurons (1)
-- **Connect Neurons**: Submenu with various connection options (2 to connect, 3 for custom connection dialog, Shift-2 to allow self-connections)
-- **Randomize Selection**: Assign random values to selected elements  
-- **Show Synapse Adjustment Panel**: Show the synapse adjustment dialog for free synapses (Cmd/Ctrl-R)
-- **Connect with Weight Matrix**: Connect selected source and target neurons with a weight matrix
-- **Connect with Synapse Group**: Connect selected source and target neurons with a synapse group
-- **Layout**: Apply a layout to selected neurons (see [layouts](layouts))
-- **Create Supervised Model**: Create a supervised learning model from selected network elements
-- **Add neurons to collection**: Add selected neurons to a neuron collection (Cmd/Ctrl-G)
-- **Align**: Submenu with horizontal and vertical alignment options
-- **Space**: Submenu for horizontal and vertical spacing options
-- **Edit Selected Models**: Edit properties of selected models (Cmd/Ctrl-E)
-- **Select**: Submenu with various selection options
+- **Edit selected models**: Edit properties of the current selection (Cmd/Ctrl-E). The menu is named for what is selected. Its submenu has **All**, which edits everything selected at once, followed by one item per type of selected object, such as 5 neurons or 2 weight matrices.
+- **Select**: Submenu with selection options
   - Select all (A or Cmd/Ctrl-A)
-  - Select all neurons (N)
   - Select all weights (W)
-  - Select incoming weights (6)
-  - Select outgoing weights (7)
+  - Select all excitatory synapses (Cmd/Ctrl-Shift-E): Select synapses with positive strength
+  - Select all inhibitory synapses (Cmd/Ctrl-Shift-I): Select synapses with negative strength
+  - Select all neurons (N)
+  - Select incoming weights
+  - Select outgoing weights
 
 ## Insert Menu
 
-- **Add Neuron**: Add a single neuron to the network (P)
-- **Add Neurons**: Add multiple neurons with configurable layout and update rule (N)
-- **Add Neuron Collection**: Add a neuron collection to the network (G)
-- **Add Neuron Array**: Add a neuron array to the network (Y)
-- **Add Tensor Layer**: Add a tensor layer to the network (Shift-T)
-- **Add Classifier**: Add a classifier network
-- **Add Subnetwork**: Submenu with various subnetwork types including:
-  - Backprop network
+- **Add neuron**: Add a single neuron to the network (P)
+- **Add neurons**: Add multiple neurons with configurable layout and update rule
+- **Add neuron collection**: Add a [neuron collection](../neuroncollections) (G)
+- **Add neuron array**: Add a [neuron array](../arraysMatrices) (Y)
+- **Add tensor layer**: Add a tensor layer (Shift-T)
+- **Add classifier**: Add a [classifier](../subnetworks/classifier)
+- **Add activation sequence**: Add an activation sequence
+- **Add language model**: Add a pretrained [language model](../languageModels) (Shift-L)
+- **Add tiny language model**: Add a small trainable [language model](../languageModels) (Shift-M)
+- **Add subnetwork**: Submenu of [subnetwork](../subnetworks) types
+  - Backprop
+  - BPTT (backprop through time)
   - Competitive network
   - Convolutional neural network
-  - Feed-forward network
-  - Hopfield network
-  - Self-organizing map (SOM)
-  - Simple recurrent network (SRN)
-  - Restricted Boltzmann machine (RBM)
-- **Add text**: Add a text annotation to the network (T)
+  - Feed forward network
+  - Hopfield
+  - Restricted Boltzmann machine
+  - SOM network
+  - SRN (simple recurrent network)
+- **Add text**: Add a text annotation (T)
+
+The last section builds models from the current selection. These items stay disabled until the needed objects are selected.
+
+- **Create neuron collection from selection**: Group the selected neurons into a new [neuron collection](../neuroncollections) (Cmd/Ctrl-G)
+- **Create supervised model**: Create a [supervised model](../learning/supervisedModels) from a source layer to a selected target layer (Cmd/Ctrl-M)
+- **Create convolutional neural network**: Create a [convolutional neural network](../convolutionalNeuralNetworks) from a source tensor layer to a selected neuron array
+
+## Connect Menu
+
+Connections go from source neurons to target neurons. Mark the source neurons first, then select the targets and choose how to connect them. See [building basics](../buildingBasics#quick-connect-1-2-and-1-3-tricks).
+
+- **Set source neurons**: Mark the selected neurons as sources (1)
+- **Clear source neurons**: Remove all source neurons
+- **Connect neurons**: Submenu that connects source to target neurons using a [connection strategy](../connections): All to all, Distance based, One to one, Fixed degree, or Sparse. Shortcuts are 2 to connect with the default strategy, Shift-2 to also allow self-connections, and 3 to choose a strategy in a dialog.
+- **Connect selected objects with weight matrix**: Connect source and target neuron arrays with a [weight matrix](../arraysMatrices)
+- **Connect selected neuron groups with synapse group**: Connect source and target neuron collections with a [synapse group](../synapsegroups)
+- **Connect selected neurons with gap junction**: Create a bidirectional electrical coupling between two selected neurons
+
+## Arrange Menu
+
+- **Layout neurons**: Apply a [layout](layouts) to the selected neurons
+- **Align**: Align selected nodes horizontally or vertically
+- **Space**: Space selected nodes evenly, horizontally or vertically
 
 ## Actions Menu
 
-The Actions menu contains special utility operations for networks:
-
-- **Create Layered Free Neurons**: Create layers of free neurons with specified parameters
-- **Decay Weights**: Decay all weight values in the network
-- **Export Simbrain Web Format**: Export the network to web format
-- **Fast 100**: Quickly create 100 neurons for testing
-- **Fast Grid**: Quickly create a grid of neurons
-- **Fast Sparse**: Create sparse connections between neurons
-- **Prune weights**: Remove weights below a threshold
-- **Randomize Polarity**: Randomize the polarity of selected neurons
-- **Show Network Debug Info**: Open a dialog with debug information about all network models in the current network. This is useful for inspection and for AI-assisted simulation iteration; see the longer workflow discussion in [Simulations and Scripting](../../simulations/).
+- **Randomize selection**: Randomize selected elements (R)
+- **Weight randomization dialog**: Open the [synapse adjustment](../synapses/synapseAdjustment) dialog for the selected weights (Cmd/Ctrl-R)
+- **Add 100 nodes**: Quickly add 100 neurons
+- **Add layered free neurons**: Add layers of free neurons, given the number of neurons in each layer
+- **Apply grid layout to selected nodes**: Lay out selected neurons in a grid
+- **Create sparse connection**: Connect source to target neurons sparsely, given a sparsity
+- **Decay selected weights based on axon length**: Weaken selected weights according to the distance between their neurons, using a [decay function](../../utilities/decayFunctions)
+- **Prune selected weights**: Remove selected weights whose absolute strength is below a threshold
+- **Randomize polarity of selected neurons**: Randomly make selected neurons excitatory or inhibitory
+- **Export Simbrain web format**: Export the network to a JSON file
+- **Show network debug info**: Open a dialog with debug information about all network models in the current network. This is useful for inspection and for AI-assisted simulation iteration; see the longer workflow discussion in [Simulations and Scripting](../../simulations/).
 
 ## View Menu
 
 - **Zoom**: Submenu for zoom controls
-  - Zoom In
-  - Zoom Out
-  - Reset Zoom (Cmd/Ctrl-0): Set zoom scale to 100% (1:1) without fitting content
+  - Zoom in (Cmd/Ctrl-Plus)
+  - Zoom out (Cmd/Ctrl-Minus)
+  - Reset zoom (Cmd/Ctrl-0): Set zoom scale to 100% without fitting content
   - Auto-zoom: Continuously fit the network to the window as objects are added, moved, or removed
-- **Toolbars**: Submenu to toggle toolbar visibility
-  - Main Toolbar
-  - Edit Toolbar
-- **Free Weights Visible**: Toggle visibility of free weights (synapses not in synapse groups) (5)
-- **<span id="only-show-synapses-when-spiking">Only show synapses when spiking</span>**: When enabled, synapses are hidden by default and only appear when their source neuron fires. Synapses briefly appear with a highlight color when spiking, making it easy to see which connections are actively transmitting signals. This is useful for visualizing large spiking networks where showing all connections would clutter the display. This feature is enabled by default in the spiking network simulation (`Simulations > Neuroscience > Spiking Network`).
-- **Show Weight Matrix**: Display the weight matrix viewer
-- **Show Priority Table**: Display the priority table showing neuron update order
+- **Toolbars**: Submenu to toggle the main toolbar and edit toolbar
+- **Toggle weight visibility**: Show or hide free weights, those not in synapse groups (5)
+- **<span id="only-show-synapses-when-spiking">Only show synapses when spiking</span>**: When enabled, synapses are hidden by default and only appear when their source neuron fires. Synapses briefly appear with a highlight color when spiking, making it easy to see which connections are actively transmitting signals. This is useful for visualizing large spiking networks where showing all connections would clutter the display. This feature is enabled by default in the spiking network simulation (`Simulations > Neuroscience > Spiking network`).
+- **Show shape captions**: Show shapes under tensors, filter banks, and weight matrices
+- **Display/edit matrix for free weights**: Show a weight matrix for the free weights connecting source neurons to selected target neurons
+- **Show priority table**: Display a table of all network models and their update priorities
 
 ## Help Menu
 
-- **Network Help**: Open network documentation at https://docs.simbrain.net/docs/network/
+Opens the network documentation at https://docs.simbrain.net/docs/network/.
 
 ## Context Menus
 
-The network panel provides context-sensitive menus that appear when right-clicking on different elements.
+Right-clicking in the network panel opens a menu that depends on what was clicked.
 
 ### Empty Canvas Context Menu
 
-When right-clicking on an empty area of the network panel:
-
-- **Add Neuron**: Create a new neuron at clicked location (P)
-- **Add Neurons**: Create multiple neurons (N)
-- **Add Neuron Collection**: Create a neuron collection (G)
-- **Add Neuron Array**: Create a neuron array (Y)
-- **Add Tensor Layer**: Create a tensor layer (Shift-T)
-- **Add Classifier**: Create a classifier network
-- **Add Subnetwork**: Submenu with various subnetwork types
-- **Add text**: Add a text annotation (T)
-- **Cut, Copy, Paste, Duplicate**: Standard clipboard operations (only appear when applicable)
-- **Clear Source Neurons**: Deselect source neurons
-- **Set Source Neurons**: Set selected neurons as source neurons
-- **Network preferences**: Opens network preferences dialog
+- The items from the [Insert menu](#insert-menu)
+- Cut, Copy, Paste, Duplicate
+- The [Connect](#connect-menu) and [Arrange](#arrange-menu) submenus
+- **[Network name] properties**: Edit properties that apply only to this network
 
 ### Neuron Context Menu
 
-When right-clicking on selected neurons:
-
-- Standard editing operations (Cut, Copy, Paste, Duplicate, Delete)
-- **Clear Source Neurons** / **Set Source Neurons**: Manage source neurons for connections
-- **Connect Neurons**: Submenu with connection options
-- **Layout**: Apply a layout to selected neurons
-- **Align** and **Space**: Alignment and spacing options (when multiple neurons are selected)
-- **Neuron Properties**: Edit properties of selected neurons (Cmd/Ctrl-E)
-- **Select**: Submenu to select incoming or outgoing weights
-- **Create input table**: Create an [input table](testInputs) for selected neurons
-- **Show Weight Matrix**: Display weight matrix viewer
+- Cut, Copy, Paste, Duplicate, Delete
+- **Edit neurons**: Edit properties of the selected neurons, labeled with how many are selected (Cmd/Ctrl-E)
+- The [Connect](#connect-menu) and [Arrange](#arrange-menu) submenus
+- **Create neuron collection from selection**: Group the selected neurons into a new neuron collection
+- **Select**: Select incoming or outgoing weights
+- **Time series plot**: Create a time series plot coupled to the selected neurons' activations
+- **Create input table**: Create an [input table](testInputs) for the selected neurons
+- **Display/edit matrix for free weights**: Show the weight matrix for free weights from source neurons to the selected neurons
+- **Create Neuron coupling**: Couple this neuron to other components (shown when one neuron is selected). See [couplings](../../workspace/couplings).
+- **[Network name] properties**: Edit properties that apply only to this network
 
 ### Synapse Context Menu
 
-When right-clicking on selected synapses:
-
-- Standard editing operations (Cut, Copy, Paste, Duplicate, Delete)
-- **Synapse Properties**: Edit properties of selected synapses (Cmd/Ctrl-E)
+- Cut, Copy, Paste, Duplicate, Delete
+- **Edit synapses**: Edit properties of the selected synapses, labeled with how many are selected (Cmd/Ctrl-E)
+- **Time series plot**: Create a time series plot coupled to the selected synapses' strengths
+- **Create Synapse coupling**: Couple this synapse to other components (shown when one synapse is selected)
 
 ## Toolbars
 
@@ -150,32 +155,31 @@ Toolbars can be toggled on and off using the `View > Toolbars` menu.
 
 ### Main Toolbar
 
-The Main Toolbar controls the edit mode and zoom level:
+The main toolbar controls the edit mode and zoom level:
 
-- **Selection Mode**: Select nodes and weights by clicking or lassoing (default mode)
-- **Wand Mode**: Paint activation patterns on neurons and synapses for testing (D). Press repeatedly to cycle through wand actions. See [wand tool](../wand/)
-- **Pan Mode**: Pan the view by clicking and dragging
-- **Zoom In**: Zoom in on the network view
-- **Zoom Out**: Zoom out from the network view
-- **Auto-zoom**: Toggle continuous fit-to-window behavior. This is different from Reset Zoom, which sets a fixed 100% scale (also available from `View > Zoom > Auto-zoom`)
+- **Select**: Select nodes and weights by clicking or lassoing (S). This is the default mode.
+- **Pan**: Pan the view by clicking and dragging (H)
+- **Wand palette**: Choose a [wand](../wand/) action. Press D to enter wand mode; press D again to cycle through wand actions.
+- **Zoom in** and **Zoom out**
+- **Auto-zoom**: Toggle continuous fit-to-window behavior. This is different from Reset zoom, which sets a fixed 100% scale. Also available from `View > Zoom > Auto-zoom`.
 
 ### Edit Toolbar
 
-The Edit Toolbar provides quick access to common editing operations:
+The edit toolbar provides quick access to common editing operations:
 
 - **Undo**: Undo the last [structural change](../buildingBasics#undoredo-capabilities) (Cmd/Ctrl-Z)
 - **Redo**: Redo the last undone action (Cmd/Ctrl-Y or Cmd/Ctrl-Shift-Z)
-- **Add Neuron**: Create a neuron at the last clicked position (P)
+- **Add neuron**: Create a neuron at the last clicked position (P)
 - **Delete**: Delete currently selected items (Backspace or Delete)
 - **Clear**: Set all selected object activations to 0 (C). Works on neurons, neuron collections, and subnetworks. For weights, use Shift-C
-- **Randomize**: Randomize selected objects (R). Works on neurons, weights, neuron collections, and subnetworks. Some subnetworks (like Hopfield, Restricted Boltzmann Machine) use their own built-in randomizers; others use the default randomizers from [network preferences](networkPreferences#randomizers)
+- **Randomize**: Randomize selected objects (R). Works on neurons, weights, neuron collections, and subnetworks. Some subnetworks (like Hopfield and restricted Boltzmann machine) use their own built-in randomizers; others use the default randomizers from [network preferences](networkPreferences#randomizers)
 
 ## Additional Keyboard Shortcuts
 
 Beyond the shortcuts listed above, the following keyboard shortcuts are available:
 
-- **Arrow Keys (Up/Down/Right/Left)**: Increment or decrement selected neuron activations
-- **Shift + Arrow Keys**: Nudge selected objects in the arrow direction
+- **Arrow keys**: Increment or decrement selected neuron activations
+- **Shift-arrow keys**: Nudge selected objects in the arrow direction
 - **Escape**: Clear all selections and clear source neurons
 - **Shift-F**: Toggle clamping on selected neurons
 - **Alt-R**: Toggle vertical/horizontal layout for selected neuron arrays

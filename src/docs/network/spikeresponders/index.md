@@ -19,7 +19,7 @@ All spike responders use the incoming weight as a "jump height".
 To get a feel for how spike responders work try these simulations
 
 - `Neuroscience > Spike responders` 
-- `Neuroscience > Spike Responders [array]`
+- `Neuroscience > Spike responders (array)`
 
 ## How to access a spike responder
 
