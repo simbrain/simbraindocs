@@ -30,10 +30,10 @@ This rule allows for a ternary decision model useful in systems requiring an exp
 ## Parameters
 
 - **Bias**: A constant value added to the input before threshold comparisons.
-- **Lower Threshold**: If the input plus bias is less than this value, the activation is set to the lower value.
-- **Upper Threshold**: If the input plus bias is greater than this value, the activation is set to the upper value.
-- **Lower Value**: The activation value when input is below the lower threshold.
-- **Middle Value**: The activation value when input falls between the two thresholds.
-- **Upper Value**: The activation value when input exceeds the upper threshold.
+- **Lower threshold**: If the input plus bias is less than this value, the activation is set to the lower value.
+- **Upper threshold**: If the input plus bias is greater than this value, the activation is set to the upper value.
+- **Lower value**: The activation value when input is below the lower threshold.
+- **Middle value**: The activation value when input falls between the two thresholds.
+- **Upper value**: The activation value when input exceeds the upper threshold.
 
 For all other parameters, see [common neuron properties](/docs/network/neurons/index#common-neuron-properties)

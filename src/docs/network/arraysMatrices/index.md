@@ -64,7 +64,7 @@ Neuron arrays support several operations:
 
 Activation sequences represent sequences of activation vectors, stored as matrices where each row is an activation vector at a particular position in the sequence. Unlike neuron arrays which represent a single vector of activations, activation sequences maintain a temporal or positional dimension.
 
-Activation sequences are not directly accessible from the GUI menu system, but they appear in the network view when used in custom simulations like the Tiny Language Model simulation. When visible, they support standard visualization and editing capabilities.
+To add one, use `Insert > Add activation sequence...`. They also appear in simulations such as `Simulations > Language > Tiny language model`. They support standard visualization and editing capabilities.
 
 The key difference from neuron arrays is that activation sequences store multiple activation vectors arranged in sequence (a matrix), enabling parallel processing of sequences at different positions, while neuron arrays represent a single vector of activations suitable for standard feedforward and recurrent layers.
 
@@ -84,7 +84,7 @@ Weight matrices support numerous operations:
 - **Diagonalize**: Create an identity-like matrix
 - **Randomize**: Fill with random values using the [default weight randomizer](#randomization-and-initialization)
 - **Randomize symmetric**: Create symmetric random matrices using the [default weight randomizer](#randomization-and-initialization)
-- **Show weight matrix histogram**: Open a dialog to visualize weight distribution and apply [weight initialization strategies](#weight-matrix-histogram-dialog)
+- **Histogram and custom randomization**: Open a dialog to visualize weight distribution and apply [weight initialization strategies](#weight-matrix-histogram-dialog)
 - **Zero diagonal**: Remove self-connections
 - **Clear**: Set all weights to zero
 
@@ -131,87 +131,48 @@ The PSR matrix can be processed by [spike responders](../spikeresponders.html) b
 
 ## Neuron Array Right Click Menu
 
-- **Cut**: Cut selected array (Cmd/Ctrl-X)
-
-- **Copy**: Copy selected array (Cmd/Ctrl-C)
-
-- **Paste**: Paste copied array (Cmd/Ctrl-V)
-
-- **Duplicate**: Duplicate selected array (Cmd/Ctrl-D)
-
-- **Edit...**: Open properties dialog
-
-- **Delete**: Delete selected array (Backspace or Delete)
-
-- **Connect Selected Objects...**: Creates weight matrix or synapse group between selected source and target entities
-
+- **Cut**, **Copy**, **Paste**, **Duplicate**, **Delete**: Standard clipboard and delete operations
+- **Edit neuron arrays**: Open the properties dialog, labeled with how many arrays are selected
+- **Connect selected objects...**: Creates weight matrix or synapse group between selected source and target entities
 - **Toggle line / grid**: Toggle line / grid style (G)
-
 - **Toggle horizontal / vertical layout**: Toggle horizontal / vertical layout (L or Alt-R)
-
-- **Toggle circle mode**: Toggle activation rendering mode between circle and image (Cmd/Ctrl+Shift+C)
-
+- **Toggle circle mode**: Toggle activation rendering mode between circle and image (O)
 - **Toggle bias visibility**: Toggle whether biases are visible (B)
-
 - **Create supervised model**: Create supervised model using the current activation as target for immediate training
-
-- **Input Data...**: Opens a dialog that can be used to send inputs to this layer
-
+- **Create convolutional neural network**: Create a [convolutional neural network](../convolutionalNeuralNetworks) from a source tensor layer to this array
+- **Add outgoing neuron array...**: Add a new neuron array connected to this one by a weight matrix
+- **Input data...**: Opens a dialog that can be used to send inputs to this layer
 - **Add current pattern to input data**: Add the current activation of this layer to the input data table
-
-- **Randomize Selection**: Randomize selected elements (r)
-
+- **Randomize selection**: Randomize selected elements (R)
 - **Randomize biases**: Randomize biases of this neuron array
-
 - **Edit components...**: Edit the entries of the activation array in a table
-
-- **Plot Activations** (or **Plot Activations/Spikes** for spiking neurons): Plot neuron activations across available graph types
-
+- **Plot activations** (or **Plot activations/spikes** for spiking neurons): Plot neuron activations across available graph types
 - **Plot biases**: Plot neuron biases across available graph types
-
 - **Add Image World**: Couples an image world to this neuron array and clamps the array so it can clearly display image input. Clamping can lead to unexpected behavior. **Note:** If you later remove the image world, you may need to unclamp the array. You can also create the coupling manually using [Add inputs](../../workspace/couplings#add-inputs-and-set-activation).
-
 - **Record activations**: Start recording activations to a data world
-
 - **Record biases**: Start recording biases to a data world
-
+- **Align** and **Space**: Align or space selected objects horizontally or vertically
+- **Create NeuronArray coupling**: Couple this array to other components. See [couplings](../../workspace/couplings).
 
 ## Weight Matrix Right Click Menu
 
-- **Cut**: Cut selected weight matrix (Cmd/Ctrl-X)
-
-- **Copy**: Copy selected weight matrix (Cmd/Ctrl-C)
-
-- **Paste**: Paste copied weight matrix (Cmd/Ctrl-V)
-
-- **Duplicate**: Duplicate selected weight matrix (Cmd/Ctrl-D)
-
-- **Edit...**: Open properties dialog
-
-- **Delete**: Delete selected weight matrix (Backspace or Delete)
-
+- **Cut**, **Copy**, **Paste**, **Duplicate**, **Delete**: Standard clipboard and delete operations
+- **Edit weight matrices**: Open the properties dialog, labeled with how many matrices are selected
 - **Diagonalize**: Create an identity-like diagonal matrix
-
 - **Randomize selection**: Randomize weights using the [default weight randomizer](../ui/networkPreferences#randomizers) (R)
-
 - **Randomize symmetric**: Randomize the matrix symmetrically using the [default weight randomizer](../ui/networkPreferences#randomizers), ensuring the matrix remains symmetric
-
-- **Show weight matrix histogram...**: Open the [weight matrix histogram dialog](#weight-matrix-histogram-dialog) to visualize weight distribution and apply initialization strategies
-
+- **Histogram and custom randomization...**: Open the [weight matrix histogram dialog](#weight-matrix-histogram-dialog) to visualize weight distribution and apply initialization strategies
 - **Plot weight matrix**: Plot weight matrix across available graph types
-
 - **Show eigenvalues...**: Show eigenvalues for this matrix (only enabled for square matrices)
-
 - **Set spectral radius...**: Rescale matrix so that max eigenvalue is the specified value. The [spectral radius](https://en.wikipedia.org/wiki/Spectral_radius) operation scales all weights proportionally by multiplying the matrix by the ratio of the desired spectral radius to the current maximum eigenvalue. Values less than 0.9 cause decay; 0.9 churns; greater than 1 explodes
-
 - **Zero diagonal**: Effectively removes self-connections (in the recurrent case)
-
+- **Create WeightMatrix coupling**: Couple this matrix to other components
 
 ## Weight Matrix Histogram Dialog
 
 <img src="/assets/images/weightMatrixHistogram.png" alt="Weight Matrix Histogram Dialog" style="width:500px;"/>
 
-The weight matrix histogram dialog provides visualization and initialization tools for weight matrices. Access it by right-clicking a weight matrix and selecting `Show weight matrix histogram...`.
+The weight matrix histogram dialog provides visualization and initialization tools for weight matrices. Access it by right-clicking a weight matrix and selecting `Histogram and custom randomization...`.
 
 ### Statistics Panel
 

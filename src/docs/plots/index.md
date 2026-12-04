@@ -39,8 +39,8 @@ The basic ways to couple to plots is similar across cases.
 
 ## File
 
-- **Import from XML**: Load a previously saved plot from a stored `.xml` file.
-- **Export to XML**: Save the current plot to a `.xml` file.
+- **Import from xml**: Load a previously saved plot from a stored `.xml` file.
+- **Export to xml**: Save the current plot to a `.xml` file.
 - **Rename**: Rename the current plot window.
 - **Close**: Close the current plot window.
 

@@ -20,8 +20,8 @@ Use the plot by [coupling](../workspace/couplings.html) to `setBrightness`, `set
 
 ## File
 
-- **Import from XML**: Load a previously saved pixel plot.
-- **Export to XML**: Save the current pixel plot.
+- **Import from xml**: Load a previously saved pixel plot.
+- **Export to xml**: Save the current pixel plot.
 - **Rename**: Rename the pixel plot window.
 - **Close**: Close the pixel plot window.
 
@@ -31,7 +31,7 @@ Use the plot by [coupling](../workspace/couplings.html) to `setBrightness`, `set
 
 # Preferences
 
-- **Invert Brightness**: By default, (0,0,0) in RGB space maps to black and (1,1,1) to white. When checked, zeros are mapped to white and ones to black, which is more natural when representing neural activations. Only applies to the brightness channel.
+- **Invert brightness**: By default, (0,0,0) in RGB space maps to black and (1,1,1) to white. When checked, zeros are mapped to white and ones to black, which is more natural when representing neural activations. Only applies to the brightness channel.
 
 ## Help
 

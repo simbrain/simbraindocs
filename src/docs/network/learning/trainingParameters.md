@@ -61,7 +61,7 @@ Determines how training examples are presented and when weights are updated. The
 - **Sequential online**: Processes all training examples in sequential order, updating weights immediately after each one. This online approach is required for temporal sequence learning (e.g., SRN networks) where the order of examples matters
 - **Epoch**: Accumulates gradients from all training examples processed in order, then applies the accumulated weight update once. This batch method provides more stable gradients
 - **Batch**: Accumulates gradients from a fixed-size randomly selected batch of examples, then applies the accumulated weight update. This batch method balances stability and computational efficiency (see [mini-batch gradient descent](https://en.wikipedia.org/wiki/Stochastic_gradient_descent#Iterative_method))
-  - **Batch Size**: Number of examples to process together before updating weights (only visible when Batch is selected)
+  - **Batch size**: Number of examples to process together before updating weights (only visible when Batch is selected)
 
 ## Weight Initialization Strategy
 

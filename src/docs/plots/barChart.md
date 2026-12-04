@@ -27,8 +27,8 @@ When auto range is enabled, the y-axis continuously adjusts to fit the current d
 # Menus
 
 ## File 
-- **Import from XML**: Load a previously saved bar chart.
-- **Export to XML**: Save the current bar chart.
+- **Import from xml**: Load a previously saved bar chart.
+- **Export to xml**: Save the current bar chart.
 - **Rename**: Rename the bar chart window.
 - **Close**: Close the plot window.
 

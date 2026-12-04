@@ -80,7 +80,7 @@ Generally there are three things to do, which we call the "1-2 and 1-3 tricks"
 
 3. Followup actions use number keys `2` or `3` to connect things (see below for the difference).
 
-4. To deselect source objects click on an empty space in the network and press `Esc` or `1`. You can also use menu commands like right click and select `Clear Source Neurons`.
+4. To deselect source objects click on an empty space in the network and press `Esc` or `1`. You can also use menu commands like right click and select `Connect > Clear source neurons`.
 
 # Interaction Boxes
 

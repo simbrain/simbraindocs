@@ -28,7 +28,7 @@ If a neuron has no incoming connections, its activation is set to zero. Optional
 
 ## Parameters
 
-- **Use Weights**: If enabled, activation is computed using weighted inputs (or post-synaptic responses for spiking neurons). If disabled, raw activations are multiplied.
+- **Use weights**: If enabled, activation is computed using weighted inputs (or post-synaptic responses for spiking neurons). If disabled, raw activations are multiplied.
 
 For all other parameters, see [common neuron properties](/docs/network/neurons/index#common-neuron-properties)
 

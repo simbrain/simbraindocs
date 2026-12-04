@@ -27,7 +27,7 @@ Right-click on a subnetwork's interaction box to access these common menu items.
 - **Cut:** Copy the subnetwork and delete it.
 - **Copy:** Copy the subnetwork to buffer so it can be pasted.
 - **Rename:** Rename the subnetwork.
-- **Remove:** Delete the subnetwork.
+- **Remove network:** Delete the subnetwork.
 - **Edit:** Open the editor dialog for the subnetwork.
 
 

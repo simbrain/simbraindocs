@@ -33,4 +33,4 @@ Connect a clamped input node to an unclamped target node with an Oja synapse and
 
 # Parameters
 - **Learning rate**: The learning rate $$\epsilon$$.
-- **Normalization Factor**: The normalization factor $$N$$ for the sum of squared incoming weights
+- **Normalization factor**: The normalization factor $$N$$ for the sum of squared incoming weights

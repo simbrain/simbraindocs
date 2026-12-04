@@ -49,8 +49,8 @@ For [common properties](.#common-properties) like Letter, Color, and Radius, see
 
 While you can create custom combinations, here are some commonly useful configurations:
 
-- **Activate**: Amount = Upper Bound, Operation = Set, Target = Neuron Activation
-- **Inhibit**: Amount = Lower Bound, Operation = Set, Target = Neuron Activation
+- **Activate**: Amount = upper bound, Operation = Set, Target = Neuron Activation
+- **Inhibit**: Amount = lower bound, Operation = Set, Target = Neuron Activation
 - **Set to Zero**: Amount = Value (0.0), Operation = Set, Target = Neuron Activation
 - **Randomize**: Amount = Random, Operation = Set, Target = Neuron Activation
 - **Increment**: Amount = Value (0.1), Operation = Add, Target = Neuron Activation
@@ -62,8 +62,8 @@ While you can create custom combinations, here are some commonly useful configur
 ## Setting Activation Levels
 
 Use Set operation with different Amount types to directly set neuron activations:
-- Upper Bound for fully active neurons
-- Lower Bound for fully inactive neurons
+- Upper bound for fully active neurons
+- Lower bound for fully inactive neurons
 - Value for specific activation levels
 - Relative for proportional activation (e.g., 0.5 for half-maximum)
 

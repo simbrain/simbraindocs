@@ -15,9 +15,9 @@ Of course it could also be used just to study the machine learning stuff on its 
 
 The classifier object is a Simbrain front end to a machine learning library, [Smile](https://haifengl.github.io/classification.html) that allows standard [machine learning](https://en.wikipedia.org/wiki/Machine_learning) tools to be interfaced with other Simbrain components. It uses ideas and concepts from the Simbrain GUI to make it easy to use these components. However, these are not neural network implementations.
 
-To get a feel for classifiers see the simulations in `simulations > machine learning`
+To get a feel for classifiers see the simulations in `Simulations > Machine learning`
 
-Three types of classifier are supported: Support Vector Machines, Logistic Regression, and K Nearest Neighbors.
+Three types of classifier are supported: support vector machine, logistic regression, and K nearest neighbors.
 
 Each classifier is trained on a set of input-target pairs, where the inputs are feature vectors and targets are sets of class labels. The classifier can then be used to assign class labels to new input patterns. Each class label is associated with one of the output neurons. Usually only one output is active for any input (one-hot, winner-take-all).
 
@@ -76,7 +76,7 @@ The classifier can also be tested on new data simply by passing data to the inpu
 
 # Visualizing the Classifier
 
-Right clicking on the interaction box and selecting `Visualize Classifier` opens a projection plot that provides visual insight into classifier behavior.
+Right clicking on the interaction box and selecting `Plot decision regions...` (for classifiers with two inputs) or `Plot data...` (otherwise) opens a projection plot that provides visual insight into classifier behavior.
 
 ## Visualization Plot Features
 
@@ -98,7 +98,7 @@ The visualization plot has specific update characteristics:
 - **After retraining**: If you retrain the classifier with different data or modify training examples, the existing points in the plot will not update to reflect the new model
 - **After changing class names**: If you change the labels of output neurons, the legend in the existing plot will not update
 
-To see updated training data, new classifications of existing data, or updated class names in the visualization, close the current plot window and select `Visualize Classifier` again from the right-click menu.
+To see updated training data, new classifications of existing data, or updated class names in the visualization, close the current plot window and select the plot item again from the right-click menu.
 
 # Creation Parameters
 
@@ -116,7 +116,7 @@ SVM only supports two output classes. Internally, class labels are encoded using
 
 ## Parameters
 
-- **Polynomial Kernel Degree:** The degree of the polynomial kernel used to separate the two classes. When the degree is 1, the surface is linear. Higher degrees allow the model to capture more complex, nonlinear relationships between features, but also risk overfitting.
+- **Polynomial kernel degree:** The degree of the polynomial kernel used to separate the two classes. When the degree is 1, the surface is linear. Higher degrees allow the model to capture more complex, nonlinear relationships between features, but also risk overfitting.
 - **Soft margin penalty parameter:** A regularization parameter that controls the trade-off between maximizing the margin and correctly classifying training points. Larger values prioritize correct classification (resulting in a smaller margin and potential overfitting), while smaller values allow more misclassifications in order to achieve a larger margin and better generalization.
 - **Tolerance of convergence test:** The stopping criterion for the optimization algorithm. Smaller values lead to more precise convergence but longer training times. Larger values result in faster training but less precise solutions.
 
@@ -151,6 +151,7 @@ Note that the classifier does not need to be trained, it simply finds nearby poi
 
 Common right-click items are described on the [subnetwork](.) page.
 
-- **Edit / Train Classifier:** Opens the training dialog to configure and train the classifier.
-- **Visualize Classifier:** Opens a projection plot showing training data points and classification boundaries.
+- **Edit:** Edit the classifier's properties.
+- **Train:** Open the training dialog to configure and train the classifier.
+- **Plot decision regions** or **Plot data:** Open a projection plot showing training data points and classification boundaries. Plot decision regions appears when the classifier has two inputs.
 

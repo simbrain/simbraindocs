@@ -110,16 +110,16 @@ Here are some generic properties of multiple sensor types
 
 - **Label:** Shows up in coupling menu and can be used to identify the sensor. Should indicate what the sensor does.
 
-- **Sensor Angle:** Determines the angle from the agent's center of perspective at which the sensor will be placed. An angle of 0 places a sensor directly in front of the agent, a positive angle places a sensor to the left of the agent, and a negative angle places a sensor to the right of the agent.
+- **Sensor angle:** Determines the angle from the agent's center of perspective at which the sensor will be placed. An angle of 0 places a sensor directly in front of the agent, a positive angle places a sensor to the left of the agent, and a negative angle places a sensor to the right of the agent.
 
-- **Sensor Length:** Determines the distance from the agent's center to which the sensor will be added. A sensor length of 0 places a sensor at the very center of the agent, which makes the sensor angle irrelevant.
+- **Sensor length:** Determines the distance from the agent's center to which the sensor will be added. A sensor length of 0 places a sensor at the very center of the agent, which makes the sensor angle irrelevant.
 
 
 ## Smell Sensor
 
 Objects in Odor World can emit smells that smell sensors can detect. See the objects and smell sources page for more details on how smell vectors and sensor vectors work, and how they can be used in couplings.
 
-By default agents have three smell sensors: a left whisker, a central sensor, and a right whisker. The left and right whiskers shoot off symmetrically from the center perspective of the agent at an angle determined by the parameter `Sensor Angle`, denoted by theta in the image below, which is in degrees.
+By default agents have three smell sensors: a left whisker, a central sensor, and a right whisker. The left and right whiskers shoot off symmetrically from the center perspective of the agent at an angle determined by the parameter `Sensor angle`, denoted by theta in the image below, which is in degrees.
 
 ![Odor World](/assets/images/agentSensors.gif)
 
@@ -153,7 +153,7 @@ To use grid sensors effectively, create a neuron array with dimensions that matc
 
 ### Parameters
 
-- **Activation Amount:** The activation value sent to a neuron when the agent is in the corresponding grid cell
+- **Activation amount:** The activation value sent to a neuron when the agent is in the corresponding grid cell
 - **Start X:** X-coordinate for the location of the top-left corner of the grid sensor
 - **Start Y:** Y-coordinate for the location of the top-left corner of the grid sensor
 - **Num columns:** Number of columns in the sensor grid
@@ -191,8 +191,8 @@ Agents can detect collisions with objects in OdorWorld (such as trees, tents, wa
 
 ### Parameters
 
-- **Sensor Angle:** Angle from the agent's center at which the sensor is positioned (degrees)
-- **Sensor Length:** Distance from the agent's center to the sensor
+- **Sensor angle:** Angle from the agent's center at which the sensor is positioned (degrees)
+- **Sensor length:** Distance from the agent's center to the sensor
 - **Base Value:** Output value when the sensor detects a collision
 - **Show label:** Whether to display the sensor's label in the world view
 
@@ -202,9 +202,9 @@ Agents are able to sense specific tile types in a [tile map](#tile-map). The sen
 
 ### Parameters
 
-- **Tile Type:** The type of tile this sensor responds to (e.g., "water", "grass")
-- **Sensor Angle:** Angle from the agent's center of perspective at which the sensor is placed (degrees)
-- **Sensor Length:** Distance from the agent's center to the sensor location
+- **Tile type:** The type of tile this sensor responds to (e.g., "water", "grass")
+- **Sensor angle:** Angle from the agent's center of perspective at which the sensor is placed (degrees)
+- **Sensor length:** Distance from the agent's center to the sensor location
 - **Base Value:** Base activation value before decay is applied
 - **Decay function:** Determines how the sensor's response diminishes with distance from matching tiles. Configured in a separate dispersion tab.
 

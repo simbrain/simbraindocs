@@ -29,8 +29,8 @@ As with other plots, several simultaneous datasets (histograms) can be displayed
 
 ## File
 
-- **Import from XML**: Load a previously saved histogram.
-- **Export to XML**: Save the current histogram.
+- **Import from xml**: Load a previously saved histogram.
+- **Export to xml**: Save the current histogram.
 - **Rename**: Rename the histogram window.
 - **Close**: Close the histogram window.
 

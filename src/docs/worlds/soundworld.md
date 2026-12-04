@@ -30,7 +30,7 @@ The Beeper generates simple sine wave tones (beeps) with configurable properties
 The following properties can be configured by opening the Sound World preferences or editing the Beeper directly:
 
 - **Duration**: Length of each beep in seconds
-- **Max Duration**: Maximum allowed duration for safety (prevents excessively long beeps)
+- **Max duration**: Maximum allowed duration for safety (prevents excessively long beeps)
 - **Frequency**: Frequency of the sine wave tone in Hz (higher values = higher pitch)
 - **Volume**: Volume level from 0.0 (silent) to 1.0 (maximum)
 

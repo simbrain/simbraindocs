@@ -36,11 +36,11 @@ Noise can optionally be added to the synaptic current.
 ## Parameters
 
 - **Threshold (mV)**: Membrane voltage at which the neuron fires a spike.
-- **Reset Potential (mV)**: Voltage to which the neuron resets immediately after spiking.
-- **Resting Potential (mV)**: Voltage that the neuron decays toward in the absence of input.
+- **Reset potential (mV)**: Voltage to which the neuron resets immediately after spiking.
+- **Resting potential (mV)**: Voltage that the neuron decays toward in the absence of input.
 - **Resistance (MΩ)**: Scales how strongly current inputs affect the voltage.
-- **Background Current (nA)**: Constant injected current that shifts baseline activity.
-- **Time Constant (ms)**: Determines how quickly the voltage returns toward rest.
-- **Refractory Period (ms)**: Minimum time after a spike before the neuron can spike again.
+- **Background current (nA)**: Constant injected current that shifts baseline activity.
+- **Time constant (ms)**: Determines how quickly the voltage returns toward rest.
+- **Refractory period (ms)**: Minimum time after a spike before the neuron can spike again.
 
 For all other parameters, see [common neuron properties](/docs/network/neurons/index#common-neuron-properties)

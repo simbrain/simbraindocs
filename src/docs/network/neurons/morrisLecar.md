@@ -43,18 +43,18 @@ A spike is recorded if the membrane potential exceeds a fixed **threshold**.
 ## Parameters
 
 **Ion properties**
-- **Ca²⁺ Conductance (µS/cm²)**: Maximal calcium conductance.
+- **Ca²⁺ conductance (µS/cm²)**: Maximal calcium conductance.
 - **K⁺ conductance (µS/cm²)**: Maximal potassium conductance.
-- **Leak Conductance (µS/cm²)**: Maximal leak conductance.
-- **Ca²⁺ Equilibrium (mV)**: Reversal potential for calcium current.
+- **Leak conductance (µS/cm²)**: Maximal leak conductance.
+- **Ca²⁺ equilibrium (mV)**: Reversal potential for calcium current.
 - **K⁺ equilibrium (mV)**: Reversal potential for potassium current.
-- **Leak Equilibrium (mV)**: Reversal potential for leak current.
+- **Leak equilibrium (mV)**: Reversal potential for leak current.
 
 **Membrane properties**
 - **Capacitance (µF/cm²)**: Affects the rate of membrane voltage change.
 - **Voltage Const. 1, 2**: Shape the voltage dependence of calcium activation.
 - **Threshold (mV)**: Spike occurs when voltage exceeds this threshold.
-- **Background Current (nA)**: Constant applied input current.
+- **Background current (nA)**: Constant applied input current.
 
 **Potassium Constants**
 - **K⁺ Const. 1, 2**: Shape the voltage dependence of potassium gating.

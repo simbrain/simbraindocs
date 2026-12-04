@@ -62,7 +62,7 @@ When creating a competitive network, you specify:
 - **Lose value:** The activation value for all losing neurons.
 - **Normalize inputs:** If enabled, inputs are normalized prior to being used in weight updates.
 - **Use leaky learning:** If enabled, all weights learn on each time step, not just the weights attaching to the winning unit.
-- **Leaky learning rate:** The learning rate for losing neurons when leaky learning is enabled. Only visible when Use Leaky learning is checked.
+- **Leaky learning rate:** The learning rate for losing neurons when leaky learning is enabled. Only visible when Use leaky learning is checked.
 - **Decay percent:** Amount to decay incoming synapses at every iteration. Only used with the Alvarez-Squire update method. Only visible when Alvarez-Squire is selected.
 
 ## Training
@@ -76,7 +76,7 @@ Common right-click items are described on the [subnetwork](.) page.
 - **Add current pattern to training data:** Add the current input pattern to the training dataset.
 - **Train on current pattern...:** Opens a dialog to train the network on the current input pattern for a specified number of iterations.
 - **Train once on current pattern:** Train the network for one iteration on the current input pattern. Keyboard shortcut: `T`
-- **Edit / Train Competitive:** Opens the training dialog to edit and train the competitive network.
+- **Train...:** Opens the training dialog to edit and train the competitive network.
 - **Randomize:** Randomize synapses connected to the competitive layer. Keyboard shortcut: `R`
 
 ## References

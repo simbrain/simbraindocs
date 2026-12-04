@@ -31,4 +31,4 @@ Once the network is trained to perform a particular input-output mapping, it can
 
 Common right-click items are described on the [subnetwork](.) page.
 
-- **Edit / Train Backprop:** Opens the training dialog to edit and train the backprop network.
+- **Train...:** Opens the training dialog to edit and train the backprop network.

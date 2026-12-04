@@ -28,10 +28,10 @@ The value $$\Delta a$$ is added or subtracted as needed to bring activation clos
 
 ## Parameters
 
-- **Update Type**: Selects between relative and absolute decay behavior.
-- **Decay Amount**: The fixed amount subtracted from the activation each step if absolute decay is used.
-- **Decay Fraction**: The proportion of the distance to the baseline used for each decay step if relative decay is used.
-- **Base Line**: The value the neuron decays toward.
+- **Update type**: Selects between relative and absolute decay behavior.
+- **Decay amount**: The fixed amount subtracted from the activation each step if absolute decay is used.
+- **Decay fraction**: The proportion of the distance to the baseline used for each decay step if relative decay is used.
+- **Base line**: The value the neuron decays toward.
 
 For all other parameters, see [common neuron properties](/docs/network/neurons/index#common-neuron-properties)
 

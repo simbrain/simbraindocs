@@ -66,11 +66,11 @@ The synapse group dialog contains four tabs, each of which links to another comp
 
 - **Show weight matrix...**: Shows the weight matrix viewer for this group of synapses
 
-- **Clamp / Unclamp synapses**: Clamps or unclamps all synapses in this group. When clamped, learning will cease.
+- **Clamp synapses / Unclamp synapses**: Clamps or unclamps all synapses in this group. When clamped, learning will cease.
 
-- **Enable / Disable synapses**: Enables or disables all synapses in this group. When disabled, they stop passing information along (functionally equivalent to temporarily removing the group).
+- **Disable synapses / Enable synapses**: Enables or disables all synapses in this group. When disabled, they stop passing information along (functionally equivalent to temporarily removing the group).
 
-- **Toggle synapse visibility**: Toggles whether individual synapses in the group are visible
+- **Toggle visibility of selected synapse groups**: Toggles whether individual synapses in the group are visible (Cmd/Ctrl-T)
 
-- **Couplings**: Create couplings to send or receive data from other Simbrain components (see [couplings](../../workspace/couplings.html))
+- **Create SynapseGroup coupling**: Create couplings to send or receive data from other Simbrain components (see [couplings](../../workspace/couplings.html))
 

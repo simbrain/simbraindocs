@@ -24,8 +24,8 @@ A [time series plot](https://en.wikipedia.org/wiki/Time_series) allows you to tr
 
 When auto range is enabled, the y-axis continuously adjusts to fit the current data range. This can create a misleading impression that values are changing more dramatically than they actually are. For example, when tracking training error, auto-range can make it appear that error is improving significantly when in fact the scale is simply adjusting to show smaller values more prominently. This same issue can occur in [bar charts](barChart) where relative values can appear misleadingly large or small. To address this, you can use the auto range bounds settings below to constrain how much the range can adjust, or turn off auto range entirely and set fixed bounds using Range Lower Bound and Range Upper Bound.
 
-- **Range Lower Bound**: Minimum value of the y-axis (when auto range is off).
-- **Range Upper Bound**: Maximum value of the y-axis (when auto range is off).
+- **Range lower bound**: Minimum value of the y-axis (when auto range is off).
+- **Range upper bound**: Maximum value of the y-axis (when auto range is off).
 - **Auto range minimum upper bound**: When auto range is on and this option is enabled, if the computed maximum value is less than this bound, the range will be set to this value. This prevents the range from becoming too small and helps maintain a consistent scale for better comparison over time.
 - **Auto range maximum lower bound**: When auto range is on and this option is enabled, if the computed minimum value is greater than this bound, the range will be set to this value. This prevents the range from shifting upward too much and helps maintain a consistent scale.
 - **Fixed width**: When selected, maintains a fixed amount of time points displayed in the plot.
@@ -35,14 +35,18 @@ When auto range is enabled, the y-axis continuously adjusts to fit the current d
 
 ## File
 
-- **Open**: Load a previously saved time series.
-- **Save**: Save the current time series.
-- **Save As**: Save the current time series with a new name.
+- **Import from xml**: Load a previously saved time series.
+- **Export to xml**: Save the current time series.
+- **Rename**: Rename the time series window.
 - **Close**: Close the time series window.
 
 ## Edit
 
-- **Preferences**: See [preferences](#preferences).
+- **Plot properties**: See [preferences](#preferences).
+
+## View
+
+Choose what the window shows: **Time series only**, **Time series and recurrence**, or **Recurrence only**.
 
 ## Help
 

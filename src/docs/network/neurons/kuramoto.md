@@ -32,7 +32,7 @@ This rule models synchronization phenomena and can be used to simulate coupled o
 
 ## Parameters
 
-- **Natural Frequency**: The constant intrinsic rotation speed $$\omega$$ of the oscillator.
+- **Natural frequency**: The constant intrinsic rotation speed $$\omega$$ of the oscillator.
 
 For all other parameters, see [common neuron properties](/docs/network/neurons/index#common-neuron-properties)
 

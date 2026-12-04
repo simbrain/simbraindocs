@@ -61,11 +61,11 @@ See Hugh Wilson, *Spikes, Decisions, and Actions,* Oxford: Oxford University Pre
 ## Parameters
 
 - **Steepness**: Controls the sharpness of the sigmoidal activation curve.
-- **Semi-Saturation Constant**: The input value at which output reaches half of the upper bound.
+- **Semi-saturation constant**: The input value at which output reaches half of the upper bound.
 - **Time constant**: How quickly activation moves toward its steady-state.
-- **Use Adaptation**: Enables spike-rate adaptation dynamics.
-- **Adaptation Parameter**: Scales the influence of current activation on adaptation.
-- **Adaptation Time Constant**: Controls how quickly adaptation returns to baseline.
+- **Use adaptation**: Enables spike-rate adaptation dynamics.
+- **Adaptation parameter**: Scales the influence of current activation on adaptation.
+- **Adaptation time constant**: Controls how quickly adaptation returns to baseline.
 
 For all other parameters, see [common neuron properties](/docs/network/neurons/index#common-neuron-properties)
 

@@ -12,7 +12,7 @@ Language models, which encompass [large language models (LLMs)](https://en.wikip
 
 `Simulations > Language > Tiny language model` is a small GPT-style transformer for learning. It begins untrained, so you can choose your own text, train it, and run it to generate text and observe how it works.
 
-`Simulations > Language > (Beta) Pretrained Language Model (LFM2.5)` runs the pretrained [LFM2.5-230M](https://huggingface.co/LiquidAI/LFM2.5-230M) model locally with a [Text World](../worlds/textworld) context window. While the tiny language model is more or less a toy model that reproduces the text it is trained on, with limited generalization, LFM is a full working model, akin in performance to early versions of [GPT](https://en.wikipedia.org/wiki/Generative_pre-trained_transformer).
+`Simulations > Language > (Beta) Pretrained language model (LFM2.5)` runs the pretrained [LFM2.5-230M](https://huggingface.co/LiquidAI/LFM2.5-230M) model locally with a [Text World](../worlds/textworld) context window. While the tiny language model is more or less a toy model that reproduces the text it is trained on, with limited generalization, LFM is a full working model, akin in performance to early versions of [GPT](https://en.wikipedia.org/wiki/Generative_pre-trained_transformer).
 
 **Note:** This documentation page is still being developed. If you have corrections or comments, please contact us.
 
@@ -108,11 +108,13 @@ Right-click a language model's header to open its context menu. Both models prov
   - **Diagram scale**: Changes the size and spacing of tensor tiles without changing the size of labels and operation glyphs.
   - **Sampling strategy**: Chooses how the next token is selected. Greedy always selects the most likely token, Top K samples from the *k* most likely tokens, and Top P samples from the smallest group of tokens whose combined probability reaches *p*.
 - **Train...**: Opens the training dialog. `Train` runs repeated training iterations, `Stop` ends a running training session, and `Step` runs one iteration. The dialog also shows the iteration count, loss, accuracy when available, the number of training windows, and a loss plot.
+- **Reset weights**: Replaces the trained weights with new random ones so training starts over.
 - **Step forward pass one op**: Runs one operation in the current forward pass. The active glyph glows and tiles not yet computed are dimmed. Shortcut: `F`.
 - **Step training one op**: Walks one complete training step one operation at a time, first forward and then backward through the gradients. Shortcut: `B`.
 - **Finish current step walk**: Completes the remainder of an operation-by-operation forward or training walk. Shortcut: `Shift-B`.
 - **Clear context window**: Clears the model's current token context. Also clear the coupled Text Inputs document for a full reset, because its text is supplied again on the next workspace step.
 - **Show last training gradients**: Replaces tiles with the gradients written during the most recent training step where available. It becomes available after a training step has calculated gradients.
+- **Clear trace**: Removes the [data-flow trace](#interior-tile-menu). Appears only while a trace is showing.
 
 ### Pretrained LFM2 Language Model
 
@@ -125,6 +127,8 @@ Right-click a language model's header to open its context menu. Both models prov
   - **Stop at end of text**: Ends generation when the model produces its end-of-text token. Chat mode always stops at this token.
   - **Pause workspace when the run ends**: Pauses the workspace when generation stops because of an end-of-text token, a full context window, or the token limit, so the Context Window can be edited.
 - **Clear context window**: Clears the model's token context. Also clear the coupled Context Window document for a full reset, because its text is supplied again on the next workspace step.
+- **Restore original weights**: Re-reads every edited weight matrix from the weights file. Appears after weights have been edited.
+- **Clear trace**: Removes the [data-flow trace](#interior-tile-menu). Appears only while a trace is showing.
 - **Logit lens**: Shows or hides the predicted-token readout at each residual-stream depth. Turning it off avoids an extra vocabulary-sized projection for each readout and can speed the display.
 - **Token history**: Controls the display record of earlier token activations.
   - **Show**: Records and displays every token's activations.
@@ -136,3 +140,16 @@ Right-click a language model's header to open its context menu. Both models prov
 - **Layer depth**: Controls depth cards behind stacked tensor tiles.
   - **Show cards**: Shows the layered-card cue behind each tensor stack.
   - **Current layer only**: Hides the cards and shows only the selected layer.
+- **Locate weights...**: Points Simbrain at a folder holding `model.safetensors` and `tokenizer.json`.
+- **Download weights...**: Downloads the model weights (about 460 MB) from Hugging Face and caches them locally.
+
+### Interior Tile Menu
+
+Right-click a tile inside either model to open its menu. Double-clicking a tile opens its dialog.
+
+- **Clear**, **Randomize**, **Increase**, **Decrease** weights: Edit the weights of a weight tile, or of all selected weight tiles. The same edits are available from the keyboard with Shift-C, R, and the up and down arrows.
+- **Restore original weights**: Re-reads edited weights from the weights file (pretrained model only).
+- **Plot**: Submenu for plotting the tile's values in a coupled plot. The label names the tile and the layer it reads from. Where the logit lens has a reading, the submenu also has **Projection plot labeled by logit lens**, which labels each point with the token the lens predicts.
+- **Record**: Records the tile's values in a coupled [Data World](../worlds/dataworld).
+- **Trace data flow**: Highlights every path data takes into and out of this tile.
+- **Edit tile**: Renames the tile and shows or edits its values.

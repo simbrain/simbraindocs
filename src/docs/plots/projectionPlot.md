@@ -71,7 +71,7 @@ When new points are added to this dataset, the first three points use coordinate
 
 By default, the PCA algorithm is refit each time a new point is added to the plot. This means the principal components are recalculated using all existing points plus the new point, and all points are re-projected. While this ensures the projection always uses the optimal axes for the current dataset, it has two drawbacks: it's computationally expensive (especially with many points), and the entire projection can shift as the principal components change, causing all the dots to move around.
 
-- **Freeze Space**: If true, project to existing components each update. If false, refit PCA components each update. When freeze is enabled, a toolbar button (clamp icon) indicates the frozen state.
+- **Freeze space**: If true, project to existing components each update. If false, refit PCA components each update. When freeze is enabled, a toolbar button (clamp icon) indicates the frozen state.
 
 Freezing the PCA space is highly useful in practice. When freeze is enabled, the principal components are computed once and then held fixed. New points are simply projected onto these fixed axes without refitting. This makes the projection faster and stabilizes the visualization so that existing points stay in place. This is particularly valuable when you want to observe how new incoming data relates to an established structure, without the distraction of the entire plot shifting around. 
 
@@ -99,7 +99,7 @@ t-SNE is iterable, and its behavior depends heavily on its hyperparameters. Pres
 
 - **Perplexity**: Effective number of neighbors to consider when computing pairwise similarities in the high-dimensional space. Low perplexity values (e.g., 5-30) emphasize very local structure, while higher values consider more global relationships. Perplexity must be tuned relative to the dataset size; too high or too low can produce noisy or distorted projections.
 - **Learning rate**: Step size during the optimization process. If the learning rate is too high, the points may "explode" or diverge. If too low, the convergence will be very slow or may stall. A good default is often around 200, but this should be adjusted by trial and error. If you don't like the result, randomize the layout and try a new learning rate.
-- **Iteration Per Update**: How many iterations of the algorithm are run each time the workspace is updated.
+- **Iteration per update**: How many iterations of the algorithm are run each time the workspace is updated.
 
 # Menus and Toolbars
 
@@ -115,9 +115,8 @@ t-SNE is iterable, and its behavior depends heavily on its hyperparameters. Pres
 
 ## File
 
-- **Open**: Load projection component files as `.xml` with underlying data and all associated preferences and information.
-- **Save/Save As**: Save projection components using XML encoding. The XML files store plot data as well as related preferences and information.
-- **Export / Import**: Export or import the data as human-readable `.csv` (comma separated values) files. High dimensional data can be imported, which is the main way of using the projection component as a free-standing tool to analyze existing data. Data can also be exported to `.csv` for viewing or analysis in other programs like R or Matlab.
+- **Import from xml**: Load a projection plot saved as `.xml`, with its data and preferences.
+- **Export to xml**: Save the projection plot as `.xml`, including its data and preferences.
 - **Rename**: Rename the projection plot window.
 - **Close**: Close the projection plot window.
 
@@ -132,12 +131,12 @@ t-SNE is iterable, and its behavior depends heavily on its hyperparameters. Pres
 # Preferences
 
 - **Tolerance**: Only add new points if they are more than this distance from any existing point. Points below this distance are treated as being equivalent to an existing point.
-- **Connect Points**: Draw lines between points in the plot.
-- **<span id="hot-color">Hot Color</span>**: Color to use for the current state being represented in the plot.
-- **<span id="base-color">Base Color</span>**: Color to use for all other data represented in the plot (past states).
-- **Show Labels**: If true, show text labels associated with points. Labels can be set up using [custom simulations](../simulations).
-- **Use Hot Point**: If true, the current point is rendered using the hot point color.
-- **Projection Method**: The dimensionality reduction technique to use (Coordinate, PCA, Sammon, Triangulate, or TSNE).
+- **Connect points**: Draw lines between points in the plot.
+- **<span id="hot-color">Hot color</span>**: Color to use for the current state being represented in the plot.
+- **<span id="base-color">Base color</span>**: Color to use for all other data represented in the plot (past states).
+- **Show labels**: If true, show text labels associated with points. Labels can be set up using [custom simulations](../simulations).
+- **Use hot point**: If true, the current point is rendered using the hot point color.
+- **Projection method**: The dimensionality reduction technique to use (Coordinate, PCA, Sammon, Triangulate, or TSNE).
 - **Coloring Manager**: Determines how points are colored (see [Coloring Manager](#coloring-manager) section).
 
 Preferences associated with specific projection methods are discussed in the corresponding sections above.
@@ -160,13 +159,13 @@ When a point is activated, it instantly appears in the [hot color](#hot-color), 
 
 Colors points based on how often they have been visited. Points visited more frequently are colored closer to the high frequency color, while less frequently visited points remain closer to the [base color](#base-color). This provides a visual representation of which states the system visits most often.
 
-- **High Frequency Color**: The color that more frequently visited states move towards.
+- **High frequency color**: The color that more frequently visited states move towards.
 
 ### Markov
 
 Builds a [Markov process](https://en.wikipedia.org/wiki/Markov_chain) by tracking transitions between states. As the system moves from state to state, this coloring manager records which transitions occur and how often. When viewing the current state, it colors other points based on how likely they are to be visited next, creating a predictive visualization. Points that the current state frequently transitions to are colored closer to the high probability color, while points rarely or never reached from the current state remain at the [base color](#base-color). This gives immediate visual feedback about which states are probable successors.
 
-- **High Probability Color**: The color used for points that are likely successors of the current state (i.e., states with high transition probabilities from the current point).
+- **High probability color**: The color used for points that are likely successors of the current state (i.e., states with high transition probabilities from the current point).
 
 ### Halo
 

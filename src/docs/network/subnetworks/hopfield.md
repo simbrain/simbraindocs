@@ -15,7 +15,7 @@ A discrete [Hopfield network](http://www.scholarpedia.org/article/Hopfield_netwo
 
 Example Hopfield network showing the neuron grid and weight matrix. The interaction box displays the current energy value of the network.
 
-To get a feel for how Hopfield networks work, try the `Hopfield patterns` simulation in the simulations folder (`Simulations > Hopfield and Boltzmann > Hopfield patterns`).
+To get a feel for how Hopfield networks work, try the `Hopfield patterns` simulation in the simulations folder (`Simulations > Associative memory > Hopfield patterns`).
 
 ## Structure
 
@@ -56,7 +56,7 @@ A common workflow for training a Hopfield network is to create a series of patte
 2. Right-click on the network and select `Add current pattern to training data` from the context menu
 3. Repeat steps 1-2 for each pattern you want to store
 4. Once all patterns are added, open the training dialog (double-click the interaction box or use `Edit / Train Hopfield` from the context menu)
-5. In the training dialog, press the `Show Matrix Plot` button to visualize the correlation matrix of your training patterns
+5. In the training dialog, press the `Show matrix plot` button to visualize the correlation matrix of your training patterns
 
 The matrix plot shows pairwise correlations between all training patterns (see [Tables](../../utilities/tables#matrix-plot) for more on matrix plots). Ideally, patterns should have strong correlations along the diagonal (each pattern with itself) and weak correlations off the diagonal. The more correlations appear off-diagonal, the more interference there will be between stored patterns, reducing the network's ability to reliably retrieve them.
 
@@ -73,7 +73,7 @@ Common right-click items are described on the [subnetwork](.) page.
 - **Add current pattern to training data:** Add the current pattern to the training dataset.
 - **Train on current pattern...:** Opens a dialog to train the network on the current pattern for a specified number of iterations.
 - **Train once on current pattern:** Train the Hopfield network using the Hebbian rule to learn the current pattern of activity for one iteration. Keyboard shortcut: `T`
-- **Edit / Train Hopfield:** Opens the training dialog to edit and train the Hopfield network.
+- **Train...:** Opens the training dialog to edit and train the Hopfield network.
 - **Randomize:** Randomize the synaptic weights symmetrically. Keyboard shortcut: `R`. Uses the Hopfield network's built-in weight randomizer (configurable in the network's properties), not the default weight randomizer from network preferences.
 
 ## Continuous Hopfield Networks

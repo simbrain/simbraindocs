@@ -61,30 +61,30 @@ Data World supports both producing and consuming data through couplings:
 
 ## File Menu
 
-- **Import**: Import Data World configuration from a `.xml` file
-- **Export**: Export Data World configuration to a `.xml` file  
-- **Import CSV**: Import data from a `.csv` file. See [Import CSV](../utilities/tables#import-csv) in the table documentation for details.
+- **Import from xml**: Import Data World configuration from a `.xml` file
+- **Export to xml**: Export Data World configuration to a `.xml` file  
+- **Import csv...**: Import data from a `.csv` file. See [Import CSV](../utilities/tables#import-csv) in the table documentation for details.
 - **Data world preferences...**: Configure [row advancement](#row-advancement) and [write behavior](#write-behavior) settings
 - **Close**: Close the current Data World window
 
 ## Edit Menu
 
-- **Set Rows/Columns**: Change the dimensions of the data table (see [Set Rows / Columns](../utilities/tables#set-rows-columns))
+- **Set rows / columns**: Change the dimensions of the data table (see [Set Rows / Columns](../utilities/tables#set-rows-columns))
 - **Fill**: Fill selected cells with a specified value (see [Fill](../utilities/tables#fill))
 - **Randomize**: Randomize selected cells (see [Randomize](../utilities/tables#randomize))
-- **Edit Randomizer**: Configure the randomization distribution (see [Edit Randomizer](../utilities/tables#edit-randomizer))
-- **Couple Plots**: Create couplings to plot components for real-time data visualization. The current row is sent to the plot at each workspace update.
-- **Create DataWorld Coupling**: Open the coupling interface to create connections between Data World and other components
+- **Edit randomizer**: Configure the randomization distribution (see [Edit Randomizer](../utilities/tables#edit-randomizer))
+- **Couple plots**: Create couplings to plot components for real-time data visualization. The current row is sent to the plot at each workspace update.
+- **Create DataWorld coupling**: Open the coupling interface to create connections between Data World and other components
 
 ## Toolbar and Context Menu Operations
 
 Data World includes a toolbar and context menu with operations inherited from the [table utility](../utilities/tables):
 
-- [Insert Row](../utilities/tables#insert-row) / [Insert Column](../utilities/tables#insert-column)
-- [Delete Rows](../utilities/tables#delete-rows) / [Delete Columns](../utilities/tables#delete-columns)  
-- [Fill](../utilities/tables#fill) / [Zero Fill](../utilities/tables#zero-fill)
+- [Insert row](../utilities/tables#insert-row) / [Insert column](../utilities/tables#insert-column)
+- [Delete rows](../utilities/tables#delete-rows) / [Delete columns](../utilities/tables#delete-columns)  
+- [Fill](../utilities/tables#fill) / [Zero fill](../utilities/tables#zero-fill)
 - [Randomize](../utilities/tables#randomize) (keyboard shortcut: **Ctrl/Cmd+R**)
-- [Boxplots for Columns](../utilities/tables#boxplot)
-- [Show Matrix Plot](../utilities/tables#matrix-plot)
+- [Boxplots for columns](../utilities/tables#boxplot)
+- [Show matrix plot](../utilities/tables#matrix-plot)
 
 Refer to the [table documentation](../utilities/tables) for complete details on these operations.

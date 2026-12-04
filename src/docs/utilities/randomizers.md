@@ -21,7 +21,7 @@ When clipping is enabled, the randomizer rejects values outside the floor and ce
 
 <!-- TODO --> Add image
 
-## Uniform
+## Uniform (real)
 
 - A [uniform](https://en.wikipedia.org/wiki/Continuous_uniform_distribution) distribution is behind what most people intuitively think of as a random number generator. It choose numbers between floor and ceiling with equal probability.
 
@@ -63,7 +63,7 @@ A [Pareto](https://en.wikipedia.org/wiki/Pareto_distribution) distribution is a 
 
 A [Poisson](https://en.wikipedia.org/wiki/Poisson_distribution) distribution is a discrete probability distribution that models the number of events occurring in a fixed interval. Often used to model counting processes.
 
-- **Mean Value**: The discrete value you should expect to see most often. Also called lambda (λ).
+- **Mean value**: The discrete value you should expect to see most often. Also called lambda (λ).
 
 ## Two valued
 
@@ -75,7 +75,7 @@ A two-valued distribution returns either a lower value or an upper value, based 
 
 - **Probability**: Probability of selecting the upper value.
 
-## Uniform Integer
+## Uniform (integer)
 
 A discrete uniform distribution that produces integer values with equal probability over a specified range.
 

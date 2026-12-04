@@ -41,7 +41,7 @@ This equation explains how the neuron's activation evolves over time based on it
 
 - **Time constant**: controls how quickly the neuron’s activation integrates over time. A higher time constant results in slower integration, meaning the neuron is less sensitive to rapid changes in input. Conversely, a smaller time constant means the neuron reacts more quickly to changes in input.
 
-- **Leak Constant** defines how strongly the neuron will be attracted to its baseline activation when no significant input is present. It determines the rate at which the neuron "decays" or moves back to its resting state.
+- **Leak constant** defines how strongly the neuron will be attracted to its baseline activation when no significant input is present. It determines the rate at which the neuron "decays" or moves back to its resting state.
 
 For other adjustable properties like noise and sigmoid function type, see [common neuron properties](/docs/network/neurons/index#common-neuron-properties)
 

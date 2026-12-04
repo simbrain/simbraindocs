@@ -58,6 +58,19 @@ When [shape captions](ui/networkPreferences#gui) are on, the tensor's shape is s
 - **Activations**: Current tensor values.
 - **Biases**: Per-element bias values.
 
+### Right Click Menu
+
+- **Cut**, **Copy**, **Paste**, **Delete**: Standard clipboard and delete operations
+- **Edit tensor...**: Open the tensor layer's properties dialog
+- **Add conv layer...**, **Add pool layer...**, **Add flatten layer**: Add the next stage of a CNN pipeline after this layer
+- **Create convolutional neural network**: Wrap the pipeline from a source tensor layer to a target neuron array in a subnetwork
+- **Show thumbnail view** / **Show single channel view**: Switch between the thumbnail strip and a single channel
+- **Show RGB composite** / **Hide RGB composite**: For three-channel tensors, show the channels combined as a color image
+- **Randomize selection**: Randomize the tensor's values (R)
+- **Clamp** / **Unclamp**: Toggle clamping
+- **Add Image World**: Couple an Image World to one channel, or to all three channels as RGB
+- **Create TensorLayer coupling**: Couple this tensor layer to other components. See [couplings](../workspace/couplings).
+
 ## Convolution Filters
 
 A ConvolutionConnector connects one tensor layer to another using a bank of learned [filters](https://en.wikipedia.org/wiki/Kernel_(image_processing)). Each filter has one grid of weights for each input channel. The connector can show either one grid of weights at a time or all of them in a grid.
@@ -127,7 +140,7 @@ Hovering over tensor activations shows how spatial operations map across layers.
 
 Forward tracing shows the current filter or pooling-window footprint and the activation it maps to in the next tensor layer. Backward tracing starts from a single activation and shows the source-region footprint that produced it, expanding the receptive field through earlier layers.
 
-When [Thumbnail Strip](#tensor-layers) is enabled, clicking a thumbnail selects the tensor channel shown in the main panel. In [Filter Bank View](#convolution-filters), receptive-field tracing outlines the grid cells corresponding to that selected channel. For a source tensor, it highlights a column because that input channel is processed by one grid of weights from every filter. For a target tensor, it highlights a row because that output channel is produced by one filter, which has one grid of weights for every input channel. These outlines are available only in Filter Bank View, and their colors and navigation behavior are controlled by [network preferences](ui/networkPreferences).
+When [Thumbnail strip](#tensor-layers) is enabled, clicking a thumbnail selects the tensor channel shown in the main panel. In [Filter bank view](#convolution-filters), receptive-field tracing outlines the grid cells corresponding to that selected channel. For a source tensor, it highlights a column because that input channel is processed by one grid of weights from every filter. For a target tensor, it highlights a row because that output channel is produced by one filter, which has one grid of weights for every input channel. These outlines are available only in Filter bank view, and their colors and navigation behavior are controlled by [network preferences](ui/networkPreferences).
 
 <img src="/assets/images/cnn/backwardTracing.png" alt="Backward receptive field tracing through a convolutional neural network" style="width:650px;"/>
 
@@ -146,11 +159,11 @@ CNN training uses a separate trainer implementation from Simbrain's main supervi
 - **Learning rate**: Learning rate used by Adam updates.
 - **Beta1**: Exponential decay rate for first-moment estimates in Adam.
 - **Beta2**: Exponential decay rate for second-moment estimates in Adam.
-- **Batch Size**: Mini-batch size used for each training iteration.
+- **Batch size**: Mini-batch size used for each training iteration.
 - **Loss Function**: Loss used to train the output layer. Options are SSE and Cross Entropy.
 - **Weight Initialization Strategy**: Dense-layer weight initialization strategy.
 - **Stopping Condition**: Optional automatic stopping conditions used while running.
 - **Test Configuration**: Controls periodic evaluation on testing data.
-- **Compute Accuracy**: Computes classification accuracy when targets are one-hot encoded.
+- **Compute accuracy**: Computes classification accuracy when targets are one-hot encoded.
 
 When a CNN training dialog creates a default dataset, tensor inputs are initialized with simple synthetic image patterns such as lines, boxes, plus signs, and blobs. Each sample is stored as a flat row sized to the input tensor, but values are placed using the tensor's height, width, and channel indexing so they map directly to TensorLayer activations; targets are one-hot output vectors. For multi-channel tensors, the pattern is drawn strongly in one primary channel and can be ghosted at lower intensity into the other channels.

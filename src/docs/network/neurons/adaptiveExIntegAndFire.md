@@ -46,20 +46,20 @@ Refractory period can be optionally enforced to avoid consecutive spiking too cl
 ## Parameters
 
 **Membrane voltage**
-- **Peak Voltage (mV)**: The maximum value used to detect a spike.
-- **Threshold Voltage (mV)**: The membrane voltage at which the exponential current starts growing sharply.
-- **Reset Voltage (mV)**: Voltage to which the neuron resets after spiking.
-- **Slope Factor**: Sharpness of the exponential growth around the threshold.
+- **Peak voltage (mV)**: The maximum value used to detect a spike.
+- **Threshold voltage (mV)**: The membrane voltage at which the exponential current starts growing sharply.
+- **Reset voltage (mV)**: Voltage to which the neuron resets after spiking.
+- **Slope factor**: Sharpness of the exponential growth around the threshold.
 - **Capacitance (μF)**: Controls how fast voltage integrates.
-- **Background Current (nA)**: Constant input current into the cell.
+- **Background current (nA)**: Constant input current into the cell.
 
 **Input currents**
-- **Leak Conductance (nS)**: Governs the rate of passive decay of voltage.
-- **Leak Reversal (mV)**: Voltage where leak current reverses.
-- **Max Ex. Conductance (nS)**: Maximum excitatory channel conductance.
-- **Max In. Conductance (nS)**: Maximum inhibitory channel conductance.
-- **Excitatory Reversal (mV)**: Reversal potential for excitatory input.
-- **Inhibitory Reversal (mV)**: Reversal potential for inhibitory input.
+- **Leak conductance (nS)**: Governs the rate of passive decay of voltage.
+- **Leak reversal (mV)**: Voltage where leak current reverses.
+- **Max ex. conductance (nS)**: Maximum excitatory channel conductance.
+- **Max in. conductance (nS)**: Maximum inhibitory channel conductance.
+- **Excitatory reversal (mV)**: Reversal potential for excitatory input.
+- **Inhibitory reversal (mV)**: Reversal potential for inhibitory input.
 
 **Adaptation**
 - **Adaptation Step Size (b)**: Amount added to the adaptation variable after each spike.
@@ -67,6 +67,6 @@ Refractory period can be optionally enforced to avoid consecutive spiking too cl
 - **Coupling Constant (a)**: Degree of coupling between voltage and adaptation.
 
 **Other**
-- **Refractory Period (ms)**: Minimum time between spikes to enforce.
+- **Refractory period (ms)**: Minimum time between spikes to enforce.
 
 For all other parameters, see [common neuron properties](/docs/network/neurons/index#common-neuron-properties)

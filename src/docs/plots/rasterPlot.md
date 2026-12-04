@@ -33,8 +33,8 @@ When there is a vertical cluster, that means many neurons spiked at the same tim
 # Preferences
 - **Dot size**: Size of the dots in the chart.
 - **Window size**: How many time points can be contained in the window.
-- **<span id="fixed-width">Fixed Width</span>**: If true, the raster window never extends beyond the window size. If false, all data to date are plotted (which can start to consume quite a bit of memory).
-- **<span id="spike-threshold">Spike Threshold</span>**: Threshold used to determine spiking with non-spiking neurons. For non-spiking neurons, activation above this value is treated as a spike.
+- **<span id="fixed-width">Fixed width</span>**: If true, the raster window never extends beyond the window size. If false, all data to date are plotted (which can start to consume quite a bit of memory).
+- **<span id="spike-threshold">Spike threshold</span>**: Threshold used to determine spiking with non-spiking neurons. For non-spiking neurons, activation above this value is treated as a spike.
 
 # Panel Controls
 - **Add**: Add a raster plot series to the plot. Multiple raster plots, shown in different colors, can be superimposed.
@@ -45,8 +45,8 @@ When there is a vertical cluster, that means many neurons spiked at the same tim
 # Menus
 
 ## File 
-- **Import from XML**: Load a previously saved raster plot.
-- **Export to XML**: Save the current raster plot.
+- **Import from xml**: Load a previously saved raster plot.
+- **Export to xml**: Save the current raster plot.
 - **Rename**: Rename the raster plot window.
 - **Close**: Close the plot window.
 

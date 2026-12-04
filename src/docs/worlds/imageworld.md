@@ -164,7 +164,7 @@ The "Pipeline Operations" panel on the right shows all operations currently in y
 
 You can manage these operations using the control buttons:
 - **Edit**: Open a configuration dialog to modify the operation's parameters (or double-click the operation)
-- **Enable/Disable**: Toggle whether the operation is active without removing it from the pipeline
+- **Enable/disable**: Toggle whether the operation is active without removing it from the pipeline
 - **▲ (Move up)**: Move the operation earlier in the sequence
 - **▼ (Move down)**: Move the operation later in the sequence  
 - **Remove**: Delete the operation from the pipeline
@@ -240,7 +240,9 @@ The popup automatically closes when it loses focus, allowing you to quickly adju
 
 ## Edit Menu
 
+- **Undo**: Undo the last image or album edit (Cmd/Ctrl-Z)
+- **Redo**: Redo the last undone edit (Cmd/Ctrl-Y or Cmd/Ctrl-Shift-Z)
 - **Copy**: Copy the current displayed image to the system clipboard
 - **Paste**: Paste an image from the system clipboard into the Image World as a new image
 - **Reset canvas...**: Remove all images from the album and create a new blank canvas. You'll be prompted to specify the width and height for the new canvas.
-- **Create pipeline coupling**: Creates a coupling between the current pipeline and a neuron array or group. This allows the processed image data to be sent to a neural network.
+- **Create ImageProcessingPipeline coupling**: Creates a coupling between the current pipeline and a neuron array or group. This allows the processed image data to be sent to a neural network.

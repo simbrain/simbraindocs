@@ -24,14 +24,14 @@ Similarly for weight strengths, etc.
 
 # Preferences
 
-- **Empty Pie Threshold**: If the total activation (sum of absolute values) falls below this threshold, the chart displays a single "Empty pie" slice. This prevents the appearance of misleading visuals when all values are near zero. To always show the relative proportions of even small values, set this threshold to 0.
+- **Empty pie threshold**: If the total activation (sum of absolute values) falls below this threshold, the chart displays a single "Empty pie" slice. This prevents the appearance of misleading visuals when all values are near zero. To always show the relative proportions of even small values, set this threshold to 0.
 
 # Menus
 
 ## File
 
-- **Import from XML**: Load a previously saved pie chart.
-- **Export to XML**: Save the current pie chart.
+- **Import from xml**: Load a previously saved pie chart.
+- **Export to xml**: Save the current pie chart.
 - **Rename**: Rename the pie chart window.
 - **Close**: Close the pie chart window.
 

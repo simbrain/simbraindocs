@@ -21,7 +21,7 @@ The connection strategy determines which synapses to create and how to initializ
 - **All to all**: Creates connections from every source neuron to every touched neuron
 - **One to one**: Pairs up source neurons with touched neurons in sequence
 - **Sparse**: Creates connections probabilistically based on connection density
-- **Fixed Degree**: Creates a fixed number of connections per source neuron
+- **Fixed degree**: Creates a fixed number of connections per source neuron
 
 See the [connection strategies](../connections/) documentation for more details on each type.
 

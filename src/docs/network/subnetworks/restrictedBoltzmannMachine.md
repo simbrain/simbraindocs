@@ -23,7 +23,7 @@ RBMs are particularly useful for:
 
 The network uses a contrastive divergence algorithm for training, which alternates between positive and negative phases to adjust weights and biases.
 
-To see an RBM in action, try the `Restricted Boltzmann machine` simulation in the simulations folder (`Simulations > Hopfield and Boltzmann > Restricted Boltzmann machine`).
+To see an RBM in action, try the `Restricted Boltzmann machine` simulation in the simulations folder (`Simulations > Associative memory > Restricted Boltzmann machine`).
 
 ## Structure
 
@@ -80,7 +80,7 @@ A common workflow for training an RBM is to create a series of patterns and add 
    - Display the pattern in the Image World (it will automatically update the visible layer)
    - Right-click on the RBM network and select `Add current pattern to training data` from the context menu
 5. Once all patterns are added, open the training dialog (double-click the interaction box or use `Edit / Train RBM` from the context menu)
-6. In the training dialog, press the `Show Matrix Plot` button to visualize the correlation matrix of your training patterns
+6. In the training dialog, press the `Show matrix plot` button to visualize the correlation matrix of your training patterns
 
 The matrix plot shows pairwise correlations between all training patterns (see [Tables](../../utilities/tables#matrix-plot) for more on matrix plots). Unlike Hopfield networks, RBMs can handle more correlated patterns, but examining the correlation structure can still provide insight into the relationships between your training data.
 
@@ -103,7 +103,7 @@ By default, a random dataset is generated for initial training. You can replace 
 
 ## Properties and Parameters
 
-- Grid Mode: Both layers are displayed in grid format for better visualization
+- Grid mode: Both layers are displayed in grid format for better visualization
 - Bias Display: Bias values can be shown or hidden in the GUI
 - Stochastic Sampling: Units use probabilistic binary activation rather than continuous values
 - Randomization: Weights and biases can be randomized using network preferences
@@ -124,5 +124,5 @@ Common right-click items are described on the [subnetwork](.) page.
 - **Add current pattern to training data:** Add the current visible layer activations to the training dataset.
 - **Train on current pattern...:** Opens a dialog to train the RBM on the current visible layer activations for a specified number of iterations.
 - **Train once on current pattern:** Train the RBM on the current visible layer activations for one iteration. Keyboard shortcut: `T`
-- **Edit / Train RBM:** Opens the training dialog to edit and train the RBM.
+- **Train...:** Opens the training dialog to edit and train the RBM.
 - **Randomize:** Randomize weights, biases, and neuron activations. Keyboard shortcut: `R`. Uses the RBM's built-in randomizers (configurable in the network's properties), not the default randomizers from network preferences.

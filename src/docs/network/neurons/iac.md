@@ -37,7 +37,7 @@ The neuron's activation is then adjusted by the total change, optional noise is 
 
 ## Parameters
 
-- **Decay Rate**: Controls how quickly the activation returns toward the resting value in the absence of input.
+- **Decay rate**: Controls how quickly the activation returns toward the resting value in the absence of input.
 - **Rest**: The baseline activation level toward which the neuron decays over time.
 
 For all other parameters, see [common neuron properties](/docs/network/neurons/index#common-neuron-properties)

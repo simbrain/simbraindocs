@@ -31,6 +31,6 @@ This rule produces binary output and should be used with spiking neuron networks
 
 ## Parameters
 
-- **Firing Probability**: The probability that the neuron will spike (i.e., emit an activation of 1.0) at each time step.
+- **Firing probability**: The probability that the neuron will spike (i.e., emit an activation of 1.0) at each time step.
 
 For all other parameters, see [common neuron properties](/docs/network/neurons/index#common-neuron-properties)

@@ -131,7 +131,7 @@ See [Odor World](worlds/odorworld) for more details.
 - **p:** Add entity (cheese by default)
 - **Delete/Backspace:** Delete selected entities
 - **Cmd/Ctrl-E:** Edit selected entity
-- **t:** Toggle all trails on/off
+- **t:** Show or hide trails
 - **Cmd/Ctrl-,:** World preferences
 - **Cmd/Ctrl-0:** Reset zoom to 100%
 - **Cmd/Ctrl-+** or **Cmd/Ctrl-=:** Zoom in

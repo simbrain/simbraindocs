@@ -22,12 +22,23 @@ Supervised models are lightweight wrappers that automatically find a path from t
 1. Create two neuron arrays or neuron collections (henceforth "neurons")
 2. Connect them using 1-2 or 1-3
 3. Select the input neurons interaction box and click `1`
-4. Select the target neurons interaction box and right click and select `create supervised model`
+4. Select the target neurons interaction box and right click and select `Create supervised model`
 5. A box should appear showing the model
 
 # Apply Immediate Learning
 
 Supervised models support "immediate learning", which allows you to instantly train an association between the current source and target activations. Simply create the model, press `L`, and the network learns by one increment, treating the current activations of the source and target as a single training example. You can see the association form visually as the weight matrix colors change with each learning step. Repeatedly press `L` to continue training the association.
+
+# Right Click Menu
+
+Right-click a supervised model's interaction box for these items:
+
+- **Rename...**: Rename the model
+- **Remove supervised model...**: Remove the model
+- **Edit**: Edit the model's properties
+- **Train...**: Open the [training dialog](#training)
+- **Add current data to training set** / **Add current data to testing set**: Add the current input and target activations as a new example
+- **Apply immediate learning**: Train on the values currently in the input and target layers (L)
 
 # Data Import and Export
 

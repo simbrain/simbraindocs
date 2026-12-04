@@ -29,6 +29,6 @@ When $$r$$ is between 3.6 and 4.0, the map exhibits chaotic behavior. Lower valu
 
 ## Parameters
 
-- **Growth Rate**: Controls the behavior of the system. Must be between 0 and 4. Higher values tend toward chaos.
+- **Growth rate**: Controls the behavior of the system. Must be between 0 and 4. Higher values tend toward chaos.
 
 For all other parameters, see [common neuron properties](/docs/network/neurons/index#common-neuron-properties)

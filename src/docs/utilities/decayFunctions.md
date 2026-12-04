@@ -29,7 +29,7 @@ All decay functions in Simbrain share the following parameters:
 
 - **Dispersion**: The radius from the peak beyond which the scaling factor becomes zero. Defines the effective range of the decay.
 
-- **Peak Distance**: The center of the decay function where it takes its maximal value. The function decays symmetrically on both sides of this point.
+- **Peak distance**: The center of the decay function where it takes its maximal value. The function decays symmetrically on both sides of this point.
 
 - **Base multiplier**: Scales the entire output of the decay function. A value of 1.0 means the peak reaches full strength, while lower values proportionally reduce all outputs. Can be interpreted as a base probability that is further modulated by distance.
 

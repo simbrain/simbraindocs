@@ -15,7 +15,7 @@ SOMs serve dual roles in computational neuroscience and machine learning. As a b
 
 <img src="/assets/images/somNetwork.png" alt="SOM Network" style="width: 70%;" />
 
-From the `Simulations > Competitive > SOM Network (Smell)` simulation. This SOM has been trained to distinguish different smells. Notice that the cheese sensors are near each other and the flower sensors are also grouped together.
+From the `Simulations > Competitive > SOM network (smell)` simulation. This SOM has been trained to distinguish different smells. Notice that the cheese sensors are near each other and the flower sensors are also grouped together.
 
 ## Structure
 
@@ -84,10 +84,10 @@ Common right-click items are described on the [subnetwork](.) page.
 - **Add current pattern to training data:** Add the current input pattern to the training dataset.
 - **Train on current pattern...:** Opens a dialog to train the network on the current input pattern for a specified number of iterations.
 - **Train once on current pattern:** Train the network for one iteration on the current input pattern. Keyboard shortcut: `T`
-- **Edit / Train SOM:** Opens the training dialog to train the SOM network.
+- **Train...:** Opens the training dialog to train the SOM network.
 - **Randomize:** Randomize synapses connected to the SOM layer. Keyboard shortcut: `R`
-- **Reset SOM Network:** Reset the learning rate and neighborhood size to their initial values.
-- **Recall SOM Memory:** Set the input layer activations to match the weights of the most active SOM neuron.
+- **Reset SOM network:** Reset the learning rate and neighborhood size to their initial values.
+- **Recall SOM memory:** Set the input layer activations to match the weights of the most active SOM neuron.
 
 ## References
 

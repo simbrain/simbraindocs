@@ -25,5 +25,5 @@ $$
 # Parameters
 - **Learning rate**: Learning rate for Hebb threshold rule
 - **Threshold**: Output threshold for Hebb threshold rule
-- **Threshold Momentum**: Amount the output threshold can adapt at each step
-- **Sliding Threshold**: Use sliding output threshold for Hebb threshold rule
+- **Threshold momentum**: Amount the output threshold can adapt at each step
+- **Sliding threshold**: Use sliding output threshold for Hebb threshold rule

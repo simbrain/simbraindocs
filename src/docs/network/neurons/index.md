@@ -108,5 +108,4 @@ In general, a clamped neuron will not change over time; it is "clamped" to its c
 
 When right clicking on a neuron a popup-menu appears whose actions will usually apply to selected neurons. Most of these actions are described in the menu documentation. The following actions only appear in the popup menu:
 
-- **Send Scalar Coupling To**: Create a coupling from selected source nodes' activation to a target consumer.
-- **Receive Scalar Coupling From**: Create a coupling from a target producer elsewhere in Simbrain to the selected node, which treats them as an external input to the neuron.
+- **Create Neuron coupling**: Submenu for coupling the neuron to other components. Its Send submenus forward a neuron value, such as activation, to a consumer elsewhere in Simbrain. Its Receive submenus set a neuron value from a producer elsewhere, which treats it as an external input. See [couplings](../../workspace/couplings).

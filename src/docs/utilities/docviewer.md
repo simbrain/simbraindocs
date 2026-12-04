@@ -33,7 +33,7 @@ The default document viewer includes sample markdown demonstrating lists, format
 
 ## File Menu
 
-- **Import**: Load a saved document viewer file
-- **Export**: Save the document viewer content
+- **Import from xml**: Load a saved document viewer file
+- **Export to xml**: Save the document viewer content
 - **Rename**: Rename the document viewer window
 - **Close**: Close the document viewer window

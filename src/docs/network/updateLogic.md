@@ -210,7 +210,7 @@ The easiest way to view and manage priorities is through the priority table. Go 
 
 This table shows all network models with their current priorities. You can view all models, edit priorities by clicking on any priority value in the Priority column, sort the table by clicking on column headers, and save changes by clicking OK to apply your priority changes to the network.
 
-Priorities can also be set individually in the property editor for any network model (select the model and press `Cmd/Ctrl+E`, then edit the "Update Priority" field).
+Priorities can also be set individually in the property editor for any network model (select the model and press `Cmd/Ctrl+E`, then edit the Update priority field).
 
 Priority update is useful when you need sequential processing where information flows in one direction through layers. However, in practice, it's often not needed because relevant subnetworks already update in this way. 
 

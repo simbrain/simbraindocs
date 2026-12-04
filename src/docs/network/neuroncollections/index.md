@@ -27,7 +27,7 @@ Additional tabs provide access to:
 
 - **Neurons**: Configure individual neuron properties
 - **Layout**: Arrange neurons spatially (see [layouts](../ui/layouts))
-- **Input Data**: Set up input patterns for testing (see [input tables](../ui/testInputs))
+- **Input data**: Set up input patterns for testing (see [input tables](../ui/testInputs))
 
 ## Right Click Menu
 
@@ -35,18 +35,18 @@ Additional tabs provide access to:
 - **Rename neuron collection...**: Change the display name
 - **Remove neuron collection**: Remove the collection wrapper (neurons remain)
 - **Apply layout...**: Rearrange neurons using layout algorithms (keyboard shortcut: `Cmd/Ctrl+L`)
-- **Select Neurons**: Select all neurons in the collection
-- **Edit Neurons...**: Open an editor for all neurons in the collection
+- **Select neurons**: Select all neurons in the collection
+- **Edit neurons...**: Open an editor for all neurons in the collection
 - **Select incoming synapses**: Select synapses targeting this collection
 - **Select outgoing synapses**: Select synapses originating from this collection
-- **Clamp Neurons / Unclamp Neurons**: Toggle [clamping](../neurons#clamping) on all neurons
+- **Clamp neurons / Unclamp neurons**: Toggle [clamping](../neurons#clamping) on all neurons
 - **Connect selected objects with weight matrix**: Connect to other layers using a weight matrix
-- **Connect selected neuron collections with synapse group**: Connect using a synapse group
-- **Set Collection as Source / Clear Source Neuron Collections**: Mark or clear this collection as source for connection operations
+- **Connect selected neuron groups with synapse group**: Connect using a synapse group
+- **Set as source / Clear source**: Mark or clear this collection as source for connection operations
 - **Create supervised model**: Set up supervised learning (keyboard shortcut: `Cmd/Ctrl+M`)
 - **Input data...**: Open the input data dialog
 - **Add current pattern to input data...**: Add current activations to the input data table
 - **Plot**: Create a plot of the collection's activations over time
 - **Add Image World**: Creates an image world coupled to this collection and clamps its neurons so they can clearly display image input. Clamping can lead to unexpected behavior. **Note:** If you later remove the image world, you may need to unclamp the neurons. You can also create the coupling manually using [Add inputs](../../workspace/couplings#add-inputs-and-set-activation).
-- **Record activations**: Record activation values to a CSV file
-- **Send Vector Coupling To / Receive Vector Coupling from**: Create [couplings](../../workspace/couplings) to or from other Simbrain components
+- **Record activations**: Record activation values to a coupled [Data World](../../worlds/dataworld)
+- **Create NeuronCollection coupling**: Create [couplings](../../workspace/couplings) to or from other Simbrain components

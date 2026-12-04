@@ -18,7 +18,7 @@ To see a [spike responder](spikeresponders) in action and get a sense of how PSR
 
 ## Visualizing Spikes
 
-When synapses are visible in the network panel, they turn yellow when their source neuron spikes, creating a visual effect that makes it easy to see signal propagation through the network (To see spikees in action, try the spiking network [simulation](../simulations/) (`Simulations > Neuroscience > Spiking Network`). However, displaying many synapses can slow down the simulation.
+When synapses are visible in the network panel, they turn yellow when their source neuron spikes, creating a visual effect that makes it easy to see signal propagation through the network (To see spikees in action, try the spiking network [simulation](../simulations/) (`Simulations > Neuroscience > Spiking network`). However, displaying many synapses can slow down the simulation.
 
 For better performance while still observing spike activity, you have several options:
 

@@ -43,4 +43,4 @@ By default, hidden and output layers use [sigmoidal](../neurons/sigmoidal) neuro
 
 Common right-click items are described on the [subnetwork](.) page.
 
-- **Edit / Train SRN:** Opens the training dialog to train the SRN network.
+- **Train...:** Opens the training dialog to train the SRN network.

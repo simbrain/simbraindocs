@@ -12,7 +12,7 @@ Text World transforms text into numbers and numbers into text, primarily for mod
 
 The component uses [token embeddings](https://en.wikipedia.org/wiki/Word_embedding) that associate text tokens with vector representations, which can be coupled to neural networks and other components via [couplings](../workspace/couplings).
 
-To see Text World in use, try `Simulations > Language > Tiny language model` or `Simulations > Language > (Beta) Pretrained Language Model (LFM2.5)`.
+To see Text World in use, try `Simulations > Language > Tiny language model` or `Simulations > Language > (Beta) Pretrained language model (LFM2.5)`.
 
 <img src="/assets/images/textWorld.png" alt="Text World" style="width:500px;"/>
 
@@ -151,39 +151,39 @@ Text World supports both producing and consuming data:
 
 ## Edit Menu
 
-- **<span id="find-replace">Find / Replace...</span>** (Cmd/Ctrl+F): Open find and replace dialog to search for text patterns and replace them
+- **<span id="find-replace">Find / replace...</span>** (Cmd/Ctrl+F): Open find and replace dialog to search for text patterns and replace them
 - **Record token embeddings**: Create a coupling to a Data World component that records the token vector sequence over time
-- **Couple Plots**: Create couplings to plot components for real-time visualization of token embeddings (e.g., projection plots)
-- **Create TextWorld Coupling**: Open the coupling interface to create connections between Text World and other components
+- **Couple plots**: Create couplings to plot components for real-time visualization of token embeddings (e.g., projection plots)
+- **Create TextWorld coupling**: Open the coupling interface to create connections between Text World and other components
 - **<span id="preferences">Preferences</span>**: Open the preferences dialog to configure display options, tokenizer, and other settings
 
 ## View Menu
 
 - **Extract embedding from current text**: Generate a token embedding from the text currently displayed in the text area
-- **<span id="word-embedding-editor">Word embedding editor...</span>**: Open a table view to inspect and manually edit the token-to-vector mappings. This shows the complete embedding matrix with tokens as rows and vector dimensions as columns.
+- **<span id="word-embedding-editor">Token embedding editor...</span>**: Open a table view to inspect and manually edit the token-to-vector mappings. This shows the complete embedding matrix with tokens as rows and vector dimensions as columns.
 
 ### Token Embedding Editor
 
-The word embedding editor displays the token embedding as a table where each row represents a token and each column represents a dimension in the embedding space.
+The token embedding editor displays the token embedding as a table where each row represents a token and each column represents a dimension in the embedding space.
 
 For one-hot and co-occurrence embeddings, the matrix is square (N?N) where N is the number of unique tokens found in the training document. For random embeddings, the matrix has N rows (one per token) and M columns where M is the user-specified vector length.
 
 The editor provides several actions:
 
-- **Extract embedding**: Generate a new embedding from a document
-- **View Word Embedding Source**: View the original training document used to create the embedding
-- **Import CSV**: Load token embeddings from a CSV file. The first column should contain token names, and subsequent columns contain the vector values for each dimension.
-- **Export CSV**: Save the current token embedding to a CSV file (includes token names in the first column)
+- **Extract embedding...**: Generate a new embedding from a document
+- **View token embedding source**: View the original training document used to create the embedding
+- **Import csv...**: Load token embeddings from a CSV file. The first column should contain token names, and subsequent columns contain the vector values for each dimension.
+- **Export csv...**: Save the current token embedding to a CSV file (includes token names in the first column)
 - **Show matrix plot**: Visualize the embedding matrix as a color-coded plot
-- **Open projection**: Create a projection plot to visualize tokens in 2D or 3D space using their embeddings
+- **Plot token embedding**: Create a PCA projection plot to visualize tokens in 2D or 3D space using their embeddings
 
 ## Help Menu
 
-- **Help**: Link to this documentation page
+- **Reader help**: Link to this documentation page
 
 ## Toolbar
 
 - **Extract embedding from current text**: Generate token embedding from current text
-- **Word embedding editor**: [Word embedding editor...](#word-embedding-editor)
+- **Token embedding editor**: [Token embedding editor...](#word-embedding-editor)
 - **Text World preferences**: [Preferences](#preferences)
 
