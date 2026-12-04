@@ -14,7 +14,7 @@ The projection component is derived from a program called [HiSee](https://hisee.
 
 The projection component can take all the states (patterns of activation) that occur for a network, which exist in a high dimensional space, and project them down into two dimensions so that many of their geometric and topological properties are preserved. This gives users of Simbrain a way to visualize the dynamics of the network.
 
-To get a feel for how projection components work, invoke the script `Simbrain Menu > Scripts > highDimensionalProjection.bsh`. Run the network, and periodically randomize network activations by clicking in the network window, and pressing "N" and "R". This will give you a sense of how the projection component works. Each new state of the network is a separate dot in the component, and the red dot is the current state.
+To get a feel for this, use `Simulations > Dynamical systems > Lorenz attractor`.
 
 Some of the projection algorithms in this component use the [Smile library](https://haifengl.github.io/feature.html).
 

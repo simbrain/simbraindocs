@@ -1,17 +1,17 @@
 ---
-title: Binary
+title: Threshold
 layout: default
 grand_parent: Networks
 parent: Neurons
 has_children: false
 ---
 
-# Binary Neuron
+# Threshold Neuron
 
 <!-- Link to Relu when we have it -->
 <!-- Link to weighted inputs in update logic -->
 
-The Binary rule models a neuron that switches between two discrete values based on a threshold comparison. This is a hard-threshold activation function commonly used in early neural models and logic-based systems.
+The Threshold rule models a neuron that switches between two discrete values based on a threshold comparison. This is a hard-threshold activation function commonly used in early neural models and logic-based systems.
 
 At each time step, the neuron's input is compared to a threshold:
 

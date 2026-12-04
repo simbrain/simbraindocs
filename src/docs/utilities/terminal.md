@@ -11,7 +11,7 @@ The Simbrain terminal is a command line for inspecting, building, and running si
 
 A Console window is part of the workspace, so it would close when a simulation is opened. Opening one from a Console window therefore runs in the Terminal tab instead, which stays open.
 
-Enter `help` for a list of commands and `help <command>` for details. In the usage shown, `<x>` must be given and `[x]` is optional. Enter `examples` for an example of each command, `examples <command>` for all of a command's examples, or `tour` for examples that build a small network step by step. Each example is a comment saying what it does, followed by the commands, so examples can be copied and pasted back in to run them. The up and down arrows move through previous commands, Tab completes commands, paths, property names, and values, including in a `where` condition, and pasting several lines runs them in order. A command that takes a while shows its progress above the prompt, and Ctrl+C or Esc cancels it. With nothing running, Ctrl+C clears what has been typed, or copies selected text.
+Enter `help` for a list of commands and `help <command>` for details. In the usage shown, `<x>` must be given and `[x]` is optional. Enter `examples` for a short walkthrough of building a network followed by an example of each command, `examples <command>` for all of a command's examples, or `tour` for examples that build a small network step by step. Examples are plain command lines, so they can be copied and pasted back in to run them. In the tour, each step is preceded by a comment saying what it does. The up and down arrows move through previous commands, Tab completes commands, paths, property names, and values, including in a `where` condition, and pasting several lines runs them in order. A command that takes a while shows its progress above the prompt, and Ctrl+C or Esc cancels it. With nothing running, Ctrl+C clears what has been typed, or copies selected text.
 
 ## Language
 
@@ -44,8 +44,8 @@ Output can be filtered by adding `| grep` and some text, as in `show net1/Neuron
 - **get**: Print one property, as in `get net1/Neuron_1 activation`.
 - **select**: Select models in the GUI, as in `select net1/Neuron_*`. Use `select none` to clear the selection.
 - **set**: Set properties. Update rules and other selectable types are set by name, and their settings use dots, as in `set @ rule=Sigmoidal rule.slope=2`. Numbers can be expressions, as described above.
-- **add**: Add a component, as in `add network net1`, or neurons or a neuron collection to a network, as in `add collection 5 label=input layout=line`. Use `in=net1` if there are several networks and the current location is not in one of them.
-- **connect**: Connect neurons or neuron collections, optionally with a connection strategy, as in `connect net1/input net1/output sparse`. Two collections are joined by a synapse group.
+- **add**: Add a component, as in `add network net1`, or neurons, a neuron collection, or a neuron array to a network, as in `add collection 5 label=input layout=line` or `add array 10`. The number after collection or array is its size. Use `in=net1` if there are several networks and the current location is not in one of them.
+- **connect**: Connect neurons or neuron collections, optionally with a connection strategy, as in `connect net1/input net1/output sparse`. Two collections are joined by a synapse group, and two neuron arrays by a weight matrix.
 - **couple**: Create a [coupling](../workspace/couplings.html), as in `couple net1/Neuron_1 "plot1/Series 1"`. To choose particular attributes, add them after a colon, as in `couple net1/Neuron_1:activation net2/Neuron_1:addInputValue`.
 - **attrs**: List what an object can produce and consume.
 - **couplings**, **uncouple**: List couplings and remove them by number.
