@@ -10,7 +10,7 @@ has_children: false
 
 The Izhikevich model neuron was developed as an efficient, powerful alternative to the [integrate and fire](integrateAndFire.html) model. This is a spiking neuron, so when the voltage passes a threshold value a spiking event occurs, and the neuron and outgoing connection turns yellow.
 
-To get a feel for this, use `Simulations > Neuroscience > Spiking neuron`.
+To get a feel for this, use `Simulations > Neuroscience > Neurons > Spiking neuron`.
 
 The model uses two variables, a variable representing voltage potential $$v$$ and another variable $$u$$ representing membrane recovery (activation of potassium currents and inactivation of sodium currents). The voltage potential $$v$$ corresponds to the "activation" of the neuron that determines what color it is represented as. 
 

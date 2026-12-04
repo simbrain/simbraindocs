@@ -109,7 +109,7 @@ Connections go from source neurons to target neurons. Mark the source neurons fi
   - Auto-zoom: Continuously fit the network to the window as objects are added, moved, or removed
 - **Toolbars**: Submenu to toggle the main toolbar and edit toolbar
 - **Toggle weight visibility**: Show or hide free weights, those not in synapse groups (5)
-- **<span id="only-show-synapses-when-spiking">Only show synapses when spiking</span>**: When enabled, synapses are hidden by default and only appear when their source neuron fires. Synapses briefly appear with a highlight color when spiking, making it easy to see which connections are actively transmitting signals. This is useful for visualizing large spiking networks where showing all connections would clutter the display. This feature is enabled by default in the spiking network simulation (`Simulations > Neuroscience > Spiking network`).
+- **<span id="only-show-synapses-when-spiking">Only show synapses when spiking</span>**: When enabled, synapses are hidden by default and only appear when their source neuron fires. Synapses briefly appear with a highlight color when spiking, making it easy to see which connections are actively transmitting signals. This is useful for visualizing large spiking networks where showing all connections would clutter the display. This feature is enabled by default in the spiking network simulation (`Simulations > Neuroscience > Networks > Spiking network`).
 - **Show shape captions**: Show shapes under tensors, filter banks, and weight matrices
 - **Display/edit matrix for free weights**: Show a weight matrix for the free weights connecting source neurons to selected target neurons
 - **Show priority table**: Display a table of all network models and their update priorities

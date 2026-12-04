@@ -16,7 +16,7 @@ Data World is commonly used to provide input sequences to neural networks via [c
 
 Most table operations (randomization, fill, etc.) are applied by selecting cells and using menu items, toolbar buttons, or context menus. See [tables](../utilities/tables) for complete documentation of table operations.
 
-Example simulation: `Neuroscience > STDP` provides a useful demonstration of Data World in action.
+Example simulation: `Neuroscience > Synapses > STDP` provides a useful demonstration of Data World in action.
 
 # Creating a Data World
 
