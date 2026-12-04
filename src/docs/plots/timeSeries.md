@@ -31,6 +31,20 @@ When auto range is enabled, the y-axis continuously adjusts to fit the current d
 - **Fixed width**: When selected, maintains a fixed amount of time points displayed in the plot.
 - **Window size**: Width of the x-axis (number of time points to display when fixed width is enabled).
 
+# Recurrence Plots
+
+A [recurrence plot](https://en.wikipedia.org/wiki/Recurrence_plot) shows when a series returns to states it visited before. Each series gets a square plot with time on both axes. A cell at (i, j) is marked when the states at times i and j are close. Repeating patterns show up as diagonal lines, and fixed points as filled blocks.
+
+Use the `View` menu or the toolbar to show the time series only, the time series with recurrence plots below it, or the recurrence plots only. With more than one series, each gets its own tab. Recurrence plots cover the same window as the time series.
+
+These settings are on the Recurrence tab of the plot's properties:
+
+- **Mode**: Threshold marks pairs of times whose states are within the threshold distance, in the series' color. Spectrum colors every pair by its distance and adds a colorbar.
+- **Threshold**: Fraction of the largest pairwise distance within which two states count as recurrent. Enabled in threshold mode.
+- **Color map**: How distances map to colors. Enabled in spectrum mode. The default for new plots is set in [plot preferences](plotPreferences).
+- **Embedding dimension**: Number of consecutive samples treated as one state, using [time-delay embedding](https://en.wikipedia.org/wiki/Takens%27s_theorem). A value of 1 compares raw values.
+- **Embedding delay**: Lag in samples between the components of each embedded state. Enabled when the embedding dimension is greater than 1.
+
 # Menus
 
 ## File

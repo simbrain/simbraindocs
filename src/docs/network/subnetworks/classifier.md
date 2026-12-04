@@ -17,7 +17,7 @@ The classifier object is a Simbrain front end to a machine learning library, [Sm
 
 To get a feel for classifiers see the simulations in `Simulations > Machine learning`
 
-Three types of classifier are supported: support vector machine, logistic regression, and K nearest neighbors.
+Four types of classifier are supported: support vector machine, logistic regression, K nearest neighbors, and random forest.
 
 Each classifier is trained on a set of input-target pairs, where the inputs are feature vectors and targets are sets of class labels. The classifier can then be used to assign class labels to new input patterns. Each class label is associated with one of the output neurons. Usually only one output is active for any input (one-hot, winner-take-all).
 
@@ -82,8 +82,8 @@ Right clicking on the interaction box and selecting `Plot decision regions...` (
 
 The visualization plot shows:
 
-- Training Data Points: All training examples plotted and colored by class label
-- Class Boundaries: Visual representation of how the classifier separates different classes
+- Data points: Training examples as filled dots and testing examples as hollow dots, colored by class label
+- Decision regions: With two inputs, the background is shaded by the class the classifier assigns to each point of the plane, so its decision boundaries are visible behind the data. The shading follows zooming and panning.
 - Real-time Testing: New data passed through the classifier appears as new points in the plot
 - Legend: Shows class names based on output neuron labels
 
@@ -95,7 +95,7 @@ The visualization plot has specific update characteristics:
 
 - **New points**: When the workspace updates and the classifier processes input data, new points are added to the plot showing the current classification
 - **Existing data**: The initial training data points shown in the plot are fixed at creation time
-- **After retraining**: If you retrain the classifier with different data or modify training examples, the existing points in the plot will not update to reflect the new model
+- **After retraining**: Decision regions update to reflect the new model, but the plotted training and testing points do not change if you edit the data
 - **After changing class names**: If you change the labels of output neurons, the legend in the existing plot will not update
 
 To see updated training data, new classifications of existing data, or updated class names in the visualization, close the current plot window and select the plot item again from the right-click menu.
@@ -133,7 +133,7 @@ Thus the raw output of logistic regression is a probability distribution, which 
 
 - **Show probabilities:** If enabled, each output neuron displays a probability of class membership (a posterior probability) relative to the current input. Together they form a probability distribution over classes. If disabled only one output is highlighted, corresponding to the highest probability output.
 
-## K Nearest Neighbors (KNN)
+# K Nearest Neighbors (KNN)
 
 The [KNN Classifier](https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm) assigns a class label to an input based on the most common label among the $$ K $$ closest inputs in the training set. The idea is illustrated in this figure. The green dot corresponds to the current input or feature vector. The 3 nearest neighbors are found in the dataset (here $$ K=3 $$) and the green dot is classified with the triangles since most of the neighbors are triangles. 
 
@@ -143,15 +143,30 @@ The method works well for small datasets.
 
 Note that the classifier does not need to be trained, it simply finds nearby points in the training set.
 
-### Parameters
+## Parameters
 
 - **K:** The number of nearest neighbors used for classification
 
-## Right Click Menu
+# Random Forest
+
+A [random forest](https://en.wikipedia.org/wiki/Random_forest) is a collection of [decision trees](https://en.wikipedia.org/wiki/Decision_tree_learning). Each tree is a series of yes/no questions about the inputs, such as "is input 1 greater than 0.4?", ending in a class label. Each tree is trained on its own random resample of the training data, and the forest classifies an input by majority vote across its trees. With two inputs, the decision regions are made of axis-aligned rectangles, which become blockier as trees get shallower.
+
+To see how the forest decides, right-click it and select `Show trees...`. This shows one tree at a time as nested if/then/else rules, using the input and output neuron labels as names. Arrow buttons step through the trees. **Show leaf counts** shows, after each prediction, how many training points that reach it have each class.
+
+## Parameters
+
+- **Number of trees:** How many trees are in the forest
+- **Max depth:** Maximum number of splits from the root of each tree to a leaf. Shallow trees give simpler, blockier decision regions.
+- **Min samples per leaf:** Nodes with fewer samples than this are not split further
+- **Split rule:** The measure used to choose each split (Gini, entropy, or classification error)
+- **Random seed:** Seed for the resampling and feature choices, so retraining gives the same forest
+
+# Right Click Menu
 
 Common right-click items are described on the [subnetwork](.) page.
 
 - **Edit:** Edit the classifier's properties.
 - **Train:** Open the training dialog to configure and train the classifier.
+- **Show trees...:** Show the trees of a trained random forest (random forest only).
 - **Plot decision regions** or **Plot data:** Open a projection plot showing training data points and classification boundaries. Plot decision regions appears when the classifier has two inputs.
 

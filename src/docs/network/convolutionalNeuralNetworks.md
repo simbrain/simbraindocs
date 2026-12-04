@@ -160,7 +160,7 @@ CNN training uses a separate trainer implementation from Simbrain's main supervi
 - **Beta1**: Exponential decay rate for first-moment estimates in Adam.
 - **Beta2**: Exponential decay rate for second-moment estimates in Adam.
 - **Batch size**: Mini-batch size used for each training iteration.
-- **Loss Function**: Loss used to train the output layer. Options are SSE and Cross Entropy.
+- **Loss function**: Loss used to train the output layer. Options are SSE and Cross Entropy.
 - **Weight Initialization Strategy**: Dense-layer weight initialization strategy.
 - **Stopping Condition**: Optional automatic stopping conditions used while running.
 - **Test Configuration**: Controls periodic evaluation on testing data.

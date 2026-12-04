@@ -11,7 +11,7 @@ nav_order: 80
 
 A Simple Recurrent Network (SRN) or [Elman Network](https://en.wikipedia.org/wiki/Recurrent_neural_network#Elman_network) is a type of recurrent network useful for discovering patterns in temporally extended data. They are variants on a [backprop network](backprop) that include a context layer maintaining a memory of the previous hidden layer state. This memory allows the network to learn temporal dependencies and predict what item will occur next in a sequence of patterns.
 
-To see an SRN in action, try the Language Models > Next Word Prediction or Backprop > XOR in Time simulations. Or create the default SRN using Insert > Add subnetwork > SRN (simple recurrent network). The default network is preloaded with a dataset that associates each pattern with a shifted version of it. If you train this network and then test it, you should see the input move to the right and the output predict what the next input will be.
+To get a feel for this, use `Simulations > Language > Next-word prediction (SRN)`, or create the default SRN using `Insert > Add subnetwork > SRN (simple recurrent network)`. The default network is preloaded with a dataset that associates each pattern with a shifted version of it. If you train this network and then test it, you should see the input move to the right and the output predict what the next input will be.
 
 <img src="/assets/images/srn.png" alt="SRN" style="width:400px;"/>
 

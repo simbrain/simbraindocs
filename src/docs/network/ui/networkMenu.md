@@ -53,7 +53,7 @@ This page describes the menu items, keyboard shortcuts, and toolbar actions avai
 - **Add tiny language model**: Add a small trainable [language model](../languageModels) (Shift-M)
 - **Add subnetwork**: Submenu of [subnetwork](../subnetworks) types
   - Backprop
-  - BPTT (backprop through time)
+  - [BPTT (backprop through time)](../subnetworks/bptt)
   - Competitive network
   - Convolutional neural network
   - Feed forward network
@@ -78,7 +78,7 @@ Connections go from source neurons to target neurons. Mark the source neurons fi
 - **Connect neurons**: Submenu that connects source to target neurons using a [connection strategy](../connections): All to all, Distance based, One to one, Fixed degree, or Sparse. Shortcuts are 2 to connect with the default strategy, Shift-2 to also allow self-connections, and 3 to choose a strategy in a dialog.
 - **Connect selected objects with weight matrix**: Connect source and target neuron arrays with a [weight matrix](../arraysMatrices)
 - **Connect selected neuron groups with synapse group**: Connect source and target neuron collections with a [synapse group](../synapsegroups)
-- **Connect selected neurons with gap junction**: Create a bidirectional electrical coupling between two selected neurons
+- **Connect selected neurons with gap junction**: Create a bidirectional electrical coupling, a [gap junction](../gapJunctions), between two selected neurons
 
 ## Arrange Menu
 

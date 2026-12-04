@@ -36,7 +36,7 @@ Couplings can also be made programmatically in [simulations](../simulations).
 
 # How Couplings Work
 
-A coupling contains a *producer* and *consumer* attribute. These two attributes must be of the same type. The purpose of the coupling is to pass information from the producer to the consumer. A producer gathers information from a source object and then passes the result to a target object.
+A coupling contains a *producer* and *consumer* attribute. These two attributes must be of the same type, unless [transforms](#transforms) convert between them. The purpose of the coupling is to pass information from the producer to the consumer. A producer gathers information from a source object and then passes the result to a target object.
 
 ![Basic coupling](/assets/images/Coupling_General.png)
 
@@ -102,6 +102,27 @@ These vectors can get huge! Tens of thousands of neuron activations! As with sca
 - A coupling from a neuron collection to a data world. On each iteration of the workspace the current activations of the neuron collection are used to set the value of the current row of the data world. In this way activations can be logged and viewed in realtime.
 - A coupling from a neuron collection's activation to text in a [Text World](../worlds/textworld.html). For example, when a vector is close enough to a specific vector (in a vector space) make the word "hello" appear in the text world.
 
+# Transforms
+
+A coupling can apply a chain of transforms to each value on its way from producer to consumer. Transforms can rescale or clip values, filter out values so nothing is delivered on that update, or convert between types, for example turning an array into a single number. A coupling whose producer and consumer types differ can be created only with a chain that converts one to the other.
+
+To edit a chain, open the [coupling manager](#coupling-manager) and double-click a coupling, or select it and press **Edit transforms...**. To create a coupling with transforms, select one producer and one consumer and press **Add with transforms...**. In the editor, available transforms are listed on the left and the chain on the right. Add a transform to the chain, then select it to edit its parameters, move it up or down, or remove it. The editor checks that each transform accepts what the previous one produces, marks the first one that does not, and keeps OK disabled until the whole chain fits.
+
+The available transforms are:
+
+- **Scale**: Multiply the value by a **Factor**
+- **Offset**: Add an **Amount** to the value
+- **Coerce in**: Keep the value between a **Min** and **Max**
+- **Threshold**: Deliver only values at or above a **Threshold**
+- **Deadband**: Deliver only values whose magnitude is at least **Epsilon**
+- **On change**: Deliver only when the value differs from the last one delivered, turning a level into a change signal
+- **Mean**, **Sum**, **Max**: Reduce an array to one number
+- **Element**: Pass on the array component at **Index**
+- **Broadcast**: Repeat a number into an array of length **Size**, for example to drive every neuron in a collection with one value
+- **Normalize**: Scale an array so its largest magnitude is 1
+- **To matrix**: Wrap an array as a single-column matrix, so a producer such as a Data World row can feed a neuron array
+- **To array**: Flatten a matrix to an array, so a producer such as a neuron array's activations can feed a plot or Data World
+
 # Coupling Manager
 
 The most comprehensive graphical access to couplings in Simbrain is via the coupling manager. It can be used to view attributes and couplings, and to create couplings. To open the manager, press the coupling manager button coupling icon on the Simbrain [toolbars](toolbars.html) or use View > Open coupling manager. The coupling manager allows you to create and delete couplings, set attribute visibility, and view workspace attributes.
@@ -114,6 +135,10 @@ The coupling manager is organized in to three columns. Multiple items in each of
 
 The following commands are possible in the coupling manager:
 
+**Add with transforms...**: Create a coupling between one selected producer and one selected consumer, opening the [transform](#transforms) editor first. Use this when the two types differ.
+
+**Edit transforms...**: Edit the transforms of the selected coupling. Double-clicking a coupling in the list does the same.
+
 **Add coupling(s)**: This button creates new couplings between selected producers and consumers. The coupling creation process:
 
 ## Enhanced Coupling Features
@@ -124,6 +149,6 @@ The modern coupling system includes several advanced features:
 
 **Attribute Filtering**: The coupling manager can filter attributes by type, visibility, and other criteria.
 
-**Delete Couplings**: This button deletes all selected couplings from the coupling list.
+**Delete couplings**: This button deletes all selected couplings from the coupling list.
 
 **Set Attribute Visibilities**: This button opens the attribute visibility dialog for the currently selected consumer or producer list.
