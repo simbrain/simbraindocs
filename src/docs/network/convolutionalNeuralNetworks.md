@@ -57,6 +57,11 @@ When [shape captions](ui/networkPreferences#gui) are on, the tensor's shape is s
 - **Thumbnail strip**: Shows all channels as thumbnails below the main channel image.
 - **Activations**: Current tensor values.
 - **Biases**: Per-element bias values.
+- **Increment amount**: Amount to change activations by when using the up and down arrow keys.
+- **Graphical lower bound**: Activation drawn at full cool color. Lower activations look the same.
+- **Graphical upper bound**: Activation drawn at full hot color. Higher activations look the same. Raise it to tell apart large values, for example with linear or relu activations.
+
+Individual tensor cells and filter weights can be selected and edited like neuron array cells. See [editing individual cells](arraysMatrices/#editing-individual-cells).
 
 ### Right Click Menu
 
@@ -152,7 +157,7 @@ The trace display uses these network preferences:
 
 ## Training
 
-Right-click the CNN interaction box and select `Train...` to open the CNN training dialog. The training dialog provides step, run, stop, randomize, trainer properties, loss display, optional testing metrics, and an error plot.
+Right-click the CNN interaction box and select `Train...` to open the CNN training dialog. It uses the same run controls as the [supervised learning](learning/supervisedLearning) dialog: run, stop, step, init parameters, trainer properties, training statistics with optional testing metrics, and an error plot.
 
 CNN training uses a separate trainer implementation from Simbrain's main supervised-learning tools. It follows the same general training concepts described in [Supervised Learning](learning/supervisedLearning) and [Training Parameters](learning/trainingParameters), but updates filters, tensor biases, and dense weights in the CNN pipeline directly.
 

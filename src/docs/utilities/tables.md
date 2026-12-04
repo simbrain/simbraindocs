@@ -17,7 +17,7 @@ Simbrain tables are spreadsheet-style components used throughout Simbrain to dis
 
 ## Import and Export {#import-export}
 
-- **<span id="import-csv">Import CSV</span>**: Import data from a [comma-separated values](https://en.wikipedia.org/wiki/Comma-separated_values) (`.csv`) file. Configure whether to include column/row names.
+- **<span id="import-csv">Import csv...</span>**: Import data from a [comma-separated values](https://en.wikipedia.org/wiki/Comma-separated_values) (`.csv`) file. After choosing a file, a dialog shows a live preview of the table next to two options, **First row contains column names** and **First column contains row names**, which start from a guess based on the file. Cells that are empty or not numbers are marked in the preview and imported as 0. OK is disabled when the file's column count does not fit the table.
 
 - **<span id="export-csv">Export csv</span>**: Export table data to a `.csv` file. Configure whether to include column/row names.
 

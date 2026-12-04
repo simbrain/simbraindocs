@@ -38,7 +38,7 @@ When there is a vertical cluster, that means many neurons spiked at the same tim
 
 # Panel Controls
 - **Add**: Add a raster plot series to the plot. Multiple raster plots, shown in different colors, can be superimposed.
-- **Legend remove control**: Click the `✕` beside a series in the legend to remove that series.
+- **Legend remove control**: Hover over a series in the legend and click the `✕` to remove it.
 - **Clear Graph Data**: Clear all data.
 - **Show Graph Properties** (gear icon): Open preferences dialog.
 

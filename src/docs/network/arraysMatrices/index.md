@@ -45,11 +45,11 @@ The number of decimal places used in these overlays is controlled by the decimal
 
 ### Editing Individual Cells
 
-When an array, weight matrix, or activation sequence is displayed as cells, click a cell to select it. Shift-click to add or remove cells from the selection. Opening the selected object's edit dialog then edits the selected values together instead of the whole object.
+When an array, weight matrix, activation sequence, [tensor layer, or convolution filter](../convolutionalNeuralNetworks) is displayed as cells, click a cell to select it. Shift-click to add or remove cells from the selection. Clicking the node outside its cells selects the whole node and drops the cell selection. Opening the selected object's edit dialog then edits the selected values together instead of the whole object.
 
 Selected cells can also be randomized with `Randomize selection`. The [wand](../wand/) can adjust selected array activations, matrix weights, or activation-sequence values directly on the canvas. These actions support undo and redo.
 
-Hover over a cell to trace it through connected arrays and matrices. The resulting highlights make it easier to see the source and target values associated with a particular activation or weight.
+Hover over a cell to see its index and value. The readout is hidden while the workspace runs or while cells are selected. Hovering also traces the cell through connected arrays and matrices. The resulting highlights make it easier to see the source and target values associated with a particular activation or weight.
 
 ### Array Operations
 
@@ -273,10 +273,14 @@ The weight matrix viewer allows you to view and edit weight values in a tabular 
 
 ### GUI Tab
 
+- **Show activations**: Show activations as a pixel image
 - **Grid mode**: Show neurons in rectangular grid vs. single line
-- **Vertical layout**: Orient array vertically instead of horizontally
+- **Grid columns**: Number of cells per grid line in grid mode. 0 picks a square grid. With a vertical layout the grid is transposed, so this counts rows.
 - **Circle mode**: Display individual neuron circles instead of color-coded image
-- **Show Bias**: Show bias values as small indicators
+- **Circle spacing X**: Horizontal center-to-center distance between neuron circles in circle mode
+- **Circle spacing Y**: Vertical center-to-center distance between neuron circles in circle mode
+- **Vertical layout**: Orient array vertically instead of horizontally
+- **Biases visible**: Show bias values as small indicators
 
 ### Update Rule Tab
 

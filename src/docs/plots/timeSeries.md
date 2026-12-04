@@ -15,9 +15,11 @@ A [time series plot](https://en.wikipedia.org/wiki/Time_series) allows you to tr
 # Panel Controls
 
 - **Add**: Add a time series to the plot.
-- **Legend remove control**: Click the `✕` beside a series in the legend to remove that series.
-- **Clear Graph Data**: Clear all data from the plot.
-- **Show Graph Properties**: Open the properties menu for the plot.
+- **Legend**: Click a series' swatch or name to hide or show it. A hidden series is drawn with a hollow swatch and muted name. It keeps recording data, but auto range ignores it and its recurrence plot is hidden. Hover over an entry and click the `✕` to remove that series.
+- **Clear**: Clear all data from the plot.
+- **Plot properties**: Open the properties dialog for the plot.
+- **Zoom in**, **Zoom out**, **Reset view**: See [zooming and panning](.#zooming-and-panning).
+- View, mode, and threshold controls for [recurrence plots](#recurrence-plots).
 
 # Preferences
 - **Auto range**: When selected, the y-axis is automatically scaled so that the series with the greatest magnitude fits inside the window. It can be useful to turn this off to get a better sense of overall changes in magnitude, since while it is on they will fill up the window.

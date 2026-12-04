@@ -30,9 +30,13 @@ The Main tab of the entity dialog includes general settings for the selected ent
 
 - **Name**: Label used to identify the entity.
 - **Type**: Entity type, which determines the sprite and basic object type used in the world.
+- **Scale**: Size relative to the entity type's native size. Affects collisions as well as appearance. See [resizing entities](#resizing-entities).
+- **Scale sensors**: Move sensors in or out with the entity's scale, so they keep their place on its body. When unchecked, sensor lengths are in world pixels whatever the entity's size.
 - **Heading**: Direction the entity is facing.
 - **X**: Horizontal position in the world.
 - **Y**: Vertical position in the world.
+- **Movement mode**: Continuous moves the entity by speed and heading, with pixel collision. Grid moves it one cell per step with right-angle turns, and [maze](#mazes) walls block steps.
+- **Grid speed**: Pixels per update while moving between cells in grid mode. At or above the cell size a step takes a single update. Shown only in grid mode when the entity has no NPC behavior, since a behavior uses its own max speed.
 - **Enable effectors**: Enables or disables the entity's effectors. See [Sensors and Effectors](#sensors-and-effectors).
 - **Enable sensors**: Enables or disables the entity's sensors. See [Sensors and Effectors](#sensors-and-effectors).
 - **Show sensors / effectors**: Shows or hides the entity's sensor and effector nodes in the world view. 
@@ -281,6 +285,20 @@ This can be done using [Tiled](https://www.mapeditor.org/). To start you can ope
 
 Note: when you edit the tilemap in Simbrain these updates can be saved. However you cannot export these changes and then edit in Tiled. That is, workflows from Tiled to Simbrain are possible (keep editing in Tiled and importing to Simbrain), but once you start editing in Simbrain it has to stay in Simbrain.
 
+## Resizing Entities
+
+Hold Alt (Option on macOS) while an entity is selected to show resize handles at its corners. Drag a handle to scale the entity about its center. Every selected entity is scaled by the same ratio. The scale snaps to native size near 1, and to quarter steps when Shift is held. Double-click a handle to return to native size. To show the handles without holding Alt, check **Always show resize handles** in the global preferences.
+
+# Mazes
+
+Use `Insert > Add maze...` to lay a randomly generated maze over the world. The tile map is resized to fit. Maze walls sit on the boundaries between cells and block entities in either movement mode. Entities in grid movement mode step one cell at a time, which suits maze tasks. `Edit > Clear maze` removes the walls.
+
+- **Columns**: Number of maze cells across
+- **Rows**: Number of maze cells down
+- **Cell size (tiles)**: Side length of one cell in tiles
+- **Use seed**: Generate the same maze every time from the seed
+- **Seed**: Random seed for the maze layout
+
 # Preferences
 
 Odor World has both global preferences and per-world properties.
@@ -290,6 +308,7 @@ Odor World has both global preferences and per-world properties.
 Global preferences apply to all odor worlds in the workspace. Access them via `File > Preferences > Odor World preferences...` in the main Simbrain menu.
 
 - **Tile map directory**: Default directory for loading tile maps
+- **Always show resize handles**: Show [resize handles](#resizing-entities) on selected entities without holding Alt
 
 ## World Properties
 
@@ -323,7 +342,7 @@ Each odor world also has local properties that can be set via `File > Properties
 
 - **Add agent**: Add an entity with default sensors and effectors, a mouse by default (Cmd/Ctrl-P)
 - **Add entity**: Add an entity, cheese by default (P)
-- **Add maze**: Lay a new maze over the world, resizing the tile map to fit
+- **Add maze...**: Lay a new [maze](#mazes) over the world, resizing the tile map to fit
 
 ## View Menu
 

@@ -49,7 +49,8 @@ Output can be filtered by adding `| grep` and some text, as in `show net1/Neuron
 - **couple**: Create a [coupling](../workspace/couplings.html), as in `couple net1/Neuron_1 "plot1/Series 1"`. To choose particular attributes, add them after a colon, as in `couple net1/Neuron_1:activation net2/Neuron_1:addInputValue`.
 - **attrs**: List what an object can produce and consume.
 - **couplings**, **uncouple**: List couplings and remove them by number.
-- **rm**: Remove models or components. This cannot be undone.
+- **rm**: Remove models or components. Removing a whole component cannot be undone.
+- **undo**, **redo**: Undo or redo changes to a network, as in `undo net1`. These share the network window's undo history, so changes made with add, connect, rm, and set can be undone from the terminal or the GUI.
 - **randomize**, **clear**: Randomize or clear models or a whole network.
 - **run**, **stop**: Run for a number of iterations, or until stopped.
 - **sims**, **sim**: List simulations and open one.

@@ -35,6 +35,17 @@ Since they receive data, charts contain consumer attributes. Typically there are
 
 The basic ways to couple to plots is similar across cases. 
 
+# Zooming and Panning
+
+Time series, recurrence, raster, projection, and heat map charts can be zoomed and panned:
+
+- Scroll to zoom around the pointer
+- Drag a rectangle to zoom to it
+- Cmd/Ctrl-drag to pan
+- Use the zoom in, zoom out, and reset buttons in the toolbar. Reset returns to automatic bounds.
+
+Colors used for series across charts are set in [plot preferences](plotPreferences).
+
 # Common Menus
 
 ## File

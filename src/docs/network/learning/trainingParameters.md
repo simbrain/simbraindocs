@@ -49,7 +49,7 @@ Uses learning rate and [momentum](https://en.wikipedia.org/wiki/Stochastic_gradi
 
 ## Effective Step Size
 
-Training dialogs display **Effective step size**, the root mean square of the parameter changes applied during the most recent training iteration. It is computed after the optimizer has done its work, so effects of the learning rate, optimizer state, and current gradients are already included.
+When **Show effective step size** is checked in the trainer properties, training dialogs display Effective step size, the root mean square of the parameter changes applied during the most recent training iteration. It is computed after the optimizer has done its work, so effects of the learning rate, optimizer state, and current gradients are already included.
 
 Very small values mean training is making only tiny changes to the network. Large or rapidly growing values can indicate unstable learning, especially if the error is also increasing.
 
@@ -75,16 +75,17 @@ When training is initiated, the selected strategy automatically initializes all 
 
 ## Stopping Condition
 
-Training automatically stops when any of the enabled stopping conditions is met. Once training stops, you must press play again to resume.
+Training automatically stops when any of the enabled stopping conditions is met. Once training stops, you must press run again to resume.
 
-Max iterations always applies and acts as an upper bound on training duration. Two optional stopping conditions can be enabled independently: error threshold stops training when the training error reaches a target value, while [early stopping](https://en.wikipedia.org/wiki/Early_stopping) prevents overfitting by monitoring test error. Early stopping tracks the best test error seen so far and counts consecutive test evaluations that fail to improve upon it. When test error improves by more than the minimum delta, the counter resets to zero. Each time the counter increments, the network is failing to improve and "trying our patience". When the counter reaches the patience value, training stops.
+Three stopping conditions can be enabled independently: max iterations stops training after a fixed number of iterations of the current run, error threshold stops training when the training error reaches a target value, while [early stopping](https://en.wikipedia.org/wiki/Early_stopping) prevents overfitting by monitoring test error. Early stopping tracks the best test error seen so far and counts consecutive test evaluations that fail to improve upon it. When test error improves by more than the minimum delta, the counter resets to zero. Each time the counter increments, the network is failing to improve and "trying our patience". When the counter reaches the patience value, training stops.
 
-- **Max Iterations**: Maximum number of training iterations before stopping
-- **Use Error Threshold**: When enabled, stops training when training error falls below the specified threshold
-  - **Error Threshold**: Target error value (only visible when Use Error Threshold is checked)
-- **Use Early Stopping**: When enabled, stops training when test error stops improving (requires test data to be available and test configuration to be enabled)
-  - **Early Stopping Patience**: Number of consecutive test evaluations without improvement before stopping. For example, with patience set to 3, training continues as long as test error improves within any 3-evaluation window (only visible when Use Early Stopping is checked)
-  - **Early Stopping Min Delta**: Minimum improvement in test error required to count as progress and reset the patience counter. For example, with min delta set to 0.01, the test error must decrease by at least 0.01 to reset the counter (only visible when Use Early Stopping is checked)
+- **Use max iterations**: When enabled, stops training after a fixed number of iterations, counted from when training starts
+  - **Max iterations**: Number of iterations in each run (only enabled when Use max iterations is checked)
+- **Use error threshold**: When enabled, stops training when training error falls below the specified threshold
+  - **Error threshold**: Target error value (only enabled when Use error threshold is checked)
+- **Use early stopping**: When enabled, stops training when test error stops improving (requires test data to be available and test configuration to be enabled)
+  - **Early stopping patience**: Number of consecutive test evaluations without improvement before stopping. For example, with patience set to 3, training continues as long as test error improves within any 3-evaluation window (only enabled when Use early stopping is checked)
+  - **Early stopping min delta**: Minimum improvement in test error required to count as progress and reset the patience counter. For example, with min delta set to 0.01, the test error must decrease by at least 0.01 to reset the counter (only enabled when Use early stopping is checked)
 
 ## Test Configuration
 
@@ -109,10 +110,17 @@ Note: If accuracy displays as "N/A", this indicates the target data is not prope
 
 Common actions available in training interfaces:
 
-- **Test**: Applies the current input row to the source neurons and propagates activations through the network, showing results in the target neurons without updating weights
+- **Run** / **Stop**: Starts or stops continuous training
 - **Step**: Runs one iteration of the training algorithm
-- **Play/Stop**: Starts or stops continuous training
-- **Randomize**: Reinitializes network weights and biases using the selected weight initialization strategy
+- **Init parameters**: Reinitializes weights using the selected weight initialization strategy and biases using the randomizer in network preferences. This starts the run over: the iteration count returns to zero, the optimizer is reset, and the error plot is cleared.
+- **Trainer properties**: Opens the trainer settings described on this page
+
+Below the buttons, the dialog lists the iteration count, training error, and, when enabled, testing error, training and testing accuracy, effective step size, and early stopping progress. An error plot shows training error over iterations.
+
+The training data table has its own toolbar:
+
+- **Apply inputs**: Applies the selected input row to the network and propagates activations without updating weights. The row error next to it compares the network's output with that row's target. This is the error for one row, not the dataset-wide training error.
+- **Auto advance**: After applying a row's inputs, move the selection to the next row, so repeated clicks step through the data
 
 ## Data Table Actions
 

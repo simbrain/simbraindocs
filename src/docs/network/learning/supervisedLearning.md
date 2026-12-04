@@ -23,13 +23,11 @@ The dialog contains three main areas:
 
 1. **Training controls and parameters** at the top for configuring the training algorithm. See [Training Parameters](trainingParameters) for details on loss functions, optimizers, stopping conditions, and other settings. The iteration counter shows training progress and can be reset to 0 by double-clicking on it.
 
-2. **Training and testing tabs** in the middle showing progress:
-   - **Training tab**: Displays training progress including current iteration, error/loss values, and accuracy (if enabled).
-   - **Testing tab**: When test data is provided, displays validation metrics to monitor generalization performance. 
+2. **Run controls and statistics** in the middle: buttons to run, stop, step, and initialize parameters, a list of statistics (iteration count, training error, and, when enabled, testing error and accuracy), and an error plot. See [Toolbar Actions](trainingParameters#toolbar-actions).
 
 3. **Data tables** at the bottom showing the training data, which can be edited and analyzed using Simbrain [data tables](/docs/utilities/tables)
 
-A play button initiates training, which continues until a stopping condition is reached or training is manually stopped.
+The run button initiates training, which continues until a stopping condition is reached or training is manually stopped.
 
 This dialog appears when training various types of [subnetwork](../subnetworks/) or when using [supervised models](supervisedModels) created on the fly.
 

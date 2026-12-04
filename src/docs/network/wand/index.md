@@ -27,6 +27,12 @@ Once in wand mode:
 2. All objects within the wand radius will be affected according to the selected action
 3. The cursor color indicates which action is currently active
 
+# Primary and Secondary Actions
+
+The palette holds two chosen actions. Dragging applies the primary action, and dragging with Shift held applies the secondary action. By default the primary action sets neurons to their upper bound and the secondary sets them to zero, so you can paint activation into a bank of neurons and erase it with Shift held. The action is fixed when a stroke starts, so pressing or releasing Shift mid-stroke does not change it. The toolbar button shows both actions, and the cursor shows the one in use.
+
+To swap the primary and secondary actions, press the X key while in wand mode, or use the swap button in the palette.
+
 # Repeated "painting" with a wand
 
 Each neuron or synapse is touched only once per click-and-drag to prevent network objects from being repeatedly updated.
@@ -39,7 +45,7 @@ The wand uses a palette of configurable actions. Each action defines what happen
 
 ## Cycling Through Actions
 
-Press `d` repeatedly while in wand mode to cycle forward through available actions. Press `Shift+D` to cycle backward through actions. The cursor color and the toolbar button letter change to reflect the current action.
+Press `d` repeatedly while in wand mode to cycle the primary action forward through available actions. Press `Shift+D` to cycle backward. The cursor color and the toolbar button letter change to reflect the current action.
 
 ## Common Properties
 
@@ -59,9 +65,11 @@ The cursor color automatically matches the selected action's color, and the curs
 
 Click the dropdown arrow next to the wand toolbar button to open the palette panel. This shows all available actions with their colors and descriptions.
 
-## Selecting an Action
+## Selecting Actions
 
-Click on any action in the palette to make it active. The wand cursor color will update immediately.
+The palette has two tabs at the top, **Primary** and **Secondary (Shift)**. Select a tab, then click an action in the list to make it the primary or secondary action. The button between the tabs swaps them. A secondary action is optional; with none chosen, Shift does nothing.
+
+When the highlighted action has a natural opposite, such as set to zero for activate, its row offers a **Use for Shift** button that makes the opposite the secondary action, adding it to the palette if needed. The secondary action never changes on its own.
 
 ## Adding Actions
 
@@ -72,15 +80,15 @@ Click on any action in the palette to make it active. The wand cursor color will
 
 ## Editing Actions
 
-Double-click on an action in the palette, or click the kebab menu (three dots) to open the configuration dialog. You can modify all parameters including the action type itself.
+Double-click on an action in the palette, or click the menu button (three dots) on its row and select `Edit...`. You can modify all parameters including the action type itself.
 
 ## Deleting Actions
 
-Click the `×` button on any action row to remove it from the palette. At least one action must remain.
+Click the menu button (three dots) on an action's row and select `Delete`. Delete is disabled on the last remaining action, since at least one must remain.
 
 ## Importing and Exporting Palettes
 
-Use the Import and Export buttons to save and load custom wand palettes as XML files. This lets you:
+Use the Import and Export buttons to save and load custom wand palettes as XML files, and **Revert to default** to restore the default actions. This lets you:
 - Share palettes between projects
 - Create specialized palettes for different tasks
 - Backup custom configurations

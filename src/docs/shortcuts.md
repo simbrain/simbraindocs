@@ -60,7 +60,11 @@ These shortcuts work for any component when it has focus:
 - **Escape:** Clear selection and remove source neuron designations
 - **s:** Selection mode (default mode)
 - **d:** [Wand mode](network/wand/) (paint activation patterns for testing). Press repeatedly to cycle through wand actions. S and D are adjacent, making it easy to switch between selection and wand modes
-- **t:** Text mode (add text annotations)
+- **Shift-D:** In wand mode, cycle backward through wand actions
+- **x:** In wand mode, swap the primary and secondary wand actions
+- **Shift-drag:** In wand mode, apply the secondary wand action
+- **h:** Pan mode
+- **t:** Add a text annotation
 
 ### Creating Objects
 
