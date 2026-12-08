@@ -44,6 +44,10 @@ Time series, recurrence, raster, projection, and heat map charts can be zoomed a
 - Cmd/Ctrl-drag to pan
 - Use the zoom in, zoom out, and reset buttons in the toolbar. Reset returns to automatic bounds.
 
+## Values Hidden When Zoomed Out
+
+A plot can hold more values than its window has pixels, as when a heat map has more rows than pixels, a recurrence plot covers a long window, or a bar chart has many bars. Some values may then not show up on screen, but they are still in the plot. Zoom in or enlarge the window to see them.
+
 Colors used for series across charts are set in [plot preferences](plotPreferences).
 
 # Common Menus
