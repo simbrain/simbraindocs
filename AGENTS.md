@@ -88,6 +88,7 @@ Default to no image. An image costs reading time and goes stale as the UI change
 - Do not diagram implementation details, such as internal state machines
 - Write alt text that states the point of the image, not just its subject
 - Do not leave image TODOs in pages. Delete image files no page uses
+- Generate SVG figures with a script in `scripts/` (`make_<name>_figure.py`, writing to `src/assets/images`), and change the figure by editing and rerunning its script. Keep UI snapshot definitions for screenshots in `scripts/snapshots/`
 
 ## Workflow
 

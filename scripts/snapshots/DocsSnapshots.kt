@@ -1,0 +1,370 @@
+/**
+ * UI snapshot definitions for the documentation screenshots in src/assets/images. Each definition's name is the image's
+ * file name. To retake one, copy this file into simbrain/src/snapshots/kotlin/org/simbrain/util/uisnapshot/, run
+ *
+ *     ./gradlew uiSnapshot -PsnapshotDef=org.simbrain.util.uisnapshot.<Class> -Pscale=2
+ *
+ * from simbrain/, take the image from simbrain/build/ui-snapshots/<name>@2x.png, and delete the copy. Some images were
+ * then cropped to the canvas.
+ */
+package org.simbrain.util.uisnapshot
+
+import kotlinx.coroutines.runBlocking
+import org.simbrain.network.NetworkComponent
+import org.simbrain.network.core.Network
+import org.simbrain.network.core.Neuron
+import org.simbrain.network.core.NeuronCollection
+import org.simbrain.network.core.activations
+import org.simbrain.network.gui.NetworkPanel
+import org.simbrain.plot.barchart.BarChartComponent
+import org.simbrain.plot.histogram.HistogramComponent
+import org.simbrain.plot.piechart.PieChartComponent
+import org.simbrain.plot.pixelplot.PixelPlotComponent
+import org.simbrain.util.genericframe.GenericJInternalFrame
+import org.simbrain.util.point
+import org.simbrain.workspace.Workspace
+import org.simbrain.workspace.WorkspaceComponent
+import java.awt.Component
+import java.awt.Dimension
+import javax.swing.JDesktopPane
+import javax.swing.JDialog
+import javax.swing.JFrame
+import javax.swing.SwingUtilities
+import kotlin.math.exp
+import kotlin.math.hypot
+import kotlin.random.Random
+
+/** One workspace component in an internal frame on a bare desktop, as it appears in Simbrain. */
+fun docsFrame(workspace: Workspace, component: WorkspaceComponent, width: Int, height: Int): JFrame {
+    lateinit var host: JFrame
+    SwingUtilities.invokeAndWait {
+        val frame = GenericJInternalFrame(component.name, true, true, true, true)
+        val gui = workspace.componentFactory.createGuiComponent(frame, component)
+        frame.contentPane.add(gui)
+        frame.setBounds(8, 8, width, height)
+        frame.isVisible = true
+        val desktop = JDesktopPane().apply { preferredSize = Dimension(width + 16, height + 16) }
+        desktop.add(frame)
+        host = JFrame().apply { contentPane = desktop; pack() }
+    }
+    return host
+}
+
+inline fun <reified T : WorkspaceComponent> Workspace.create(type: String, name: String): T {
+    componentFactory.createWorkspaceComponent(type)
+    return componentList.filterIsInstance<T>().last().also { it.name = name }
+}
+
+class DocsInteractionBoxSnapshot : UiSnapshotDef {
+    override val name = "interactionBoxes"
+
+    override fun build(): Component {
+        val network = Network()
+        val panel = NetworkPanel(NetworkComponent("snapshot", network)).apply { preferredSize = Dimension(360, 200) }
+        runBlocking {
+            val neurons = listOf(-50.0, 0.0, 50.0).map { x -> Neuron().apply { location = point(x, 0.0) } }
+            neurons.forEach { network.addNetworkModel(it, usePlacementManager = false) }
+            network.addNetworkModel(NeuronCollection(neurons).apply { label = "NeuronCollection_3" }, usePlacementManager = false)
+        }
+        SwingUtilities.invokeAndWait {
+            JDialog().apply { contentPane = panel; pack() }
+            network.events.zoomToFitPage.fire()
+        }
+        return panel
+    }
+}
+
+class DocsBarChartSnapshot : UiSnapshotDef {
+    override val name = "barChart"
+    override fun build(): Component {
+        val workspace = Workspace()
+        val bar = workspace.create<BarChartComponent>("Bar chart", "Bar chart")
+        bar.model.setBarValues(doubleArrayOf(0.8, -0.4, 0.3, 1.0, -0.7))
+        return docsFrame(workspace, bar, 420, 320)
+    }
+}
+
+class DocsPieChartSnapshot : UiSnapshotDef {
+    override val name = "pieChart"
+    override fun build(): Component {
+        val workspace = Workspace()
+        val pie = workspace.create<PieChartComponent>("Pie chart", "Pie chart")
+        pie.model.componentNames = listOf("Neuron 1", "Neuron 2", "Neuron 3", "Neuron 4")
+        pie.model.setValues(doubleArrayOf(0.9, -0.5, 0.3, 0.15))
+        return docsFrame(workspace, pie, 420, 360)
+    }
+}
+
+/** 100 bounded activations: 36 clipped at the minimum, 27 at the maximum, the rest spread between. */
+class DocsHistogramSnapshot : UiSnapshotDef {
+    override val name = "histogram"
+    override fun build(): Component {
+        val workspace = Workspace()
+        val hist = workspace.create<HistogramComponent>("Histogram", "Histogram")
+        val rnd = Random(4)
+        val middle = List(37) { (rnd.nextDouble() * 2 - 1) * 0.9 }
+        val data = List(36) { -1.0 } + List(27) { 1.0 } + middle
+        hist.model.addData(data.toDoubleArray())
+        return docsFrame(workspace, hist, 460, 340)
+    }
+}
+
+/** A 10×10 brightness pattern: a bright ring on a dark field. */
+class DocsPixelPlotSnapshot : UiSnapshotDef {
+    override val name = "pixelPlotRandom"
+    override fun build(): Component {
+        val workspace = Workspace()
+        val pixels = workspace.create<PixelPlotComponent>("Pixel plot", "Pixel plot")
+        val values = DoubleArray(100) { i ->
+            val r = hypot(i % 10 - 4.5, i / 10 - 4.5)
+            exp(-((r - 3.0) * (r - 3.0)) / 1.2)
+        }
+        pixels.pixelPlot.setBrightness(values)
+        return docsFrame(workspace, pixels, 300, 320)
+    }
+}
+
+/** Components laid out on a bare desktop at the given bounds. */
+fun docsDesktop(workspace: Workspace, frames: List<Pair<WorkspaceComponent, java.awt.Rectangle>>): JFrame {
+    lateinit var host: JFrame
+    SwingUtilities.invokeAndWait {
+        val desktop = JDesktopPane()
+        var w = 0; var h = 0
+        frames.forEach { (component, bounds) ->
+            val frame = GenericJInternalFrame(component.name, true, true, true, true)
+            frame.contentPane.add(workspace.componentFactory.createGuiComponent(frame, component))
+            frame.bounds = bounds
+            frame.isVisible = true
+            desktop.add(frame)
+            w = maxOf(w, bounds.x + bounds.width + 8); h = maxOf(h, bounds.y + bounds.height + 8)
+        }
+        desktop.preferredSize = Dimension(w, h)
+        host = JFrame().apply { contentPane = desktop; pack() }
+    }
+    return host
+}
+
+/** The spiking neuron simulation with its input turned up, next to the voltage trace it produces. */
+class DocsTimeSeriesSnapshot : UiSnapshotDef {
+    override val name = "timeSeries"
+    override fun build(): Component {
+        val scope = org.simbrain.custom_sims.SimulationScope()
+        runBlocking {
+            org.simbrain.custom_sims.simulations.spikingNeuron.task.invoke(scope, null)
+            val network = scope.workspace.componentList.filterIsInstance<NetworkComponent>().first().network
+            network.getModels<Neuron>().first { it.label == "Input" }.activation = 10.0
+            scope.workspace.componentList.filterIsInstance<org.simbrain.plot.timeseries.TimeSeriesPlotComponent>().forEach { it.model.windowSize = 1500; it.model.fixedWidth = true }
+            scope.workspace.iterateSuspend(2500)
+        }
+        Thread.sleep(500)
+        val net = scope.workspace.componentList.filterIsInstance<NetworkComponent>().first()
+        val ts = scope.workspace.componentList.filterIsInstance<org.simbrain.plot.timeseries.TimeSeriesPlotComponent>().first()
+        return docsDesktop(scope.workspace, listOf(
+            net to java.awt.Rectangle(8, 8, 300, 380),
+            ts to java.awt.Rectangle(316, 8, 480, 380)
+        ))
+    }
+}
+
+/** Forty neurons whose firing probability follows a shared oscillation, so spikes line up in vertical bands. */
+class DocsRasterSnapshot : UiSnapshotDef {
+    override val name = "rasterPlot"
+    override fun build(): Component {
+        var time = 0
+        val model = org.simbrain.plot.raster.RasterModel(java.util.function.Supplier { time })
+        val rnd = Random(2)
+        runBlocking {
+            for (t in 0..200) {
+                time = t
+                val drive = (1 + kotlin.math.sin(2 * Math.PI * t / 25.0)) / 2
+                val p = 0.01 + 0.35 * drive * drive * drive * drive
+                model.rasterConsumerList[0].setValues(DoubleArray(40) { if (rnd.nextDouble() < p) 1.0 else 0.0 })
+            }
+        }
+        val workspace = Workspace()
+        val component = org.simbrain.plot.rasterchart.RasterPlotComponent("Raster plot", model)
+        workspace.addWorkspaceComponent(component)
+        Thread.sleep(300)
+        return docsFrame(workspace, component, 560, 380)
+    }
+}
+
+fun runSimNetworkPanel(sim: org.simbrain.custom_sims.NewSimulation, iterations: Int, size: Dimension, pick: (List<NetworkComponent>) -> NetworkComponent = { it.first() }): Component {
+    val scope = org.simbrain.custom_sims.SimulationScope()
+    runBlocking {
+        sim.task.invoke(scope, null)
+        if (iterations > 0) scope.workspace.iterateSuspend(iterations)
+    }
+    val component = pick(scope.workspace.componentList.filterIsInstance<NetworkComponent>())
+    val panel = NetworkPanel(component).apply { preferredSize = size }
+    SwingUtilities.invokeAndWait {
+        JDialog().apply { contentPane = panel; pack() }
+        panel.network.events.zoomToFitPage.fire()
+    }
+    return panel
+}
+
+/** The SOM smell simulation after the mouse has toured the objects a few times, shown with its world. */
+class DocsSomSnapshot : UiSnapshotDef {
+    override val name = "somNetwork"
+    override fun build(): Component {
+        val scope = org.simbrain.custom_sims.SimulationScope()
+        val world = scope.workspace.let { ws ->
+            runBlocking { org.simbrain.custom_sims.simulations.demos.somNetSmells.task.invoke(scope, null) }
+            ws.componentList.filterIsInstance<org.simbrain.world.odorworld.OdorWorldComponent>().first().world
+        }
+        val mouse = world.entityList.first { it.entityType == org.simbrain.world.odorworld.entities.EntityType.Mouse }
+        val objects = world.entityList.filter { it !== mouse }
+        val rnd = Random(3)
+        runBlocking {
+            repeat(8) {
+                objects.shuffled(rnd).forEach { target ->
+                    while (mouse.location.distance(target.location) > 3.0) {
+                        val dx = target.location.x - mouse.location.x
+                        val dy = target.location.y - mouse.location.y
+                        val d = mouse.location.distance(target.location)
+                        mouse.heading = Math.toDegrees(kotlin.math.atan2(-dy, dx))
+                        mouse.location = point(mouse.location.x + dx * 3 / d, mouse.location.y + dy * 3 / d)
+                        scope.workspace.iterateSuspend()
+                    }
+                }
+            }
+            val gouda = objects.first { it.entityType == org.simbrain.world.odorworld.entities.EntityType.Gouda }
+            mouse.location = point(gouda.location.x + 20, gouda.location.y + 20)
+            scope.workspace.iterateSuspend()
+        }
+        Thread.sleep(500)
+        val net = scope.workspace.componentList.filterIsInstance<NetworkComponent>().first()
+        val oc = scope.workspace.componentList.filterIsInstance<org.simbrain.world.odorworld.OdorWorldComponent>().first()
+        return docsDesktop(scope.workspace, listOf(
+            net to java.awt.Rectangle(8, 8, 370, 520),
+            oc to java.awt.Rectangle(386, 8, 420, 520)
+        ))
+    }
+}
+
+/** The simple competitive network after each pattern has been trained onto its own unit, testing pattern 1. */
+class DocsCompetitiveSnapshot : UiSnapshotDef {
+    override val name = "competitiveNetwork"
+    override fun build(): Component {
+        val scope = org.simbrain.custom_sims.SimulationScope()
+        runBlocking { org.simbrain.custom_sims.simulations.demos.competitiveSim.task.invoke(scope, null) }
+        val net = scope.workspace.componentList.filterIsInstance<NetworkComponent>().first()
+        repeat(50) { if (net.network.allModels.none { it is org.simbrain.network.subnetworks.CompetitiveNetwork }) Thread.sleep(100) }
+        val competitive = net.network.allModels.filterIsInstance<org.simbrain.network.subnetworks.CompetitiveNetwork>().first()
+        val patterns = listOf(
+            listOf(1.0, 1.0, 0.0, 1.0, 0.0, 0.0, 0.0),
+            listOf(0.0, 1.0, 1.0, 0.0, 1.0, 0.0, 0.0),
+            listOf(0.0, 0.0, 1.0, 1.0, 0.0, 1.0, 0.0),
+            listOf(0.0, 0.0, 0.0, 1.0, 1.0, 0.0, 1.0),
+            listOf(1.0, 0.0, 0.0, 0.0, 1.0, 1.0, 0.0),
+        )
+        val labeler = org.simbrain.custom_sims.WinnerLabeler()
+        runBlocking {
+            suspend fun winnerOf(pattern: List<Double>): org.simbrain.network.core.Neuron {
+                val rate = competitive.learningRate
+                competitive.learningRate = 0.0
+                competitive.inputLayer.neuronList.activations = pattern
+                scope.workspace.iterateSuspend()
+                competitive.learningRate = rate
+                return competitive.competitive.neuronList.maxBy { it.activation }
+            }
+            for (attempt in 1..20) {
+                competitive.randomize()
+                patterns.forEach { pattern ->
+                    competitive.inputLayer.neuronList.activations = pattern
+                    repeat(20) { scope.workspace.iterateSuspend() }
+                }
+                if (patterns.map { winnerOf(it) }.toSet().size == patterns.size) break
+            }
+            competitive.learningRate = 0.0
+            patterns.forEachIndexed { i, pattern -> labeler.updateWinner("P${i + 1}", winnerOf(pattern)) }
+            winnerOf(patterns[0])
+        }
+        val panel = NetworkPanel(net).apply { preferredSize = Dimension(560, 440) }
+        SwingUtilities.invokeAndWait {
+            JDialog().apply { contentPane = panel; pack() }
+            panel.network.events.zoomToFitPage.fire()
+        }
+        return panel
+    }
+}
+
+/** The basic word embeddings simulation after it has read through part of its text. */
+class DocsTextWorldSnapshot : UiSnapshotDef {
+    override val name = "textWorld"
+    override fun build(): Component {
+        val scope = org.simbrain.custom_sims.SimulationScope()
+        runBlocking {
+            org.simbrain.custom_sims.simulations.nlpSimBasic.task.invoke(scope, null)
+            scope.workspace.iterateSuspend(60)
+        }
+        Thread.sleep(500)
+        val tw = scope.workspace.componentList.filterIsInstance<org.simbrain.world.textworld.TextWorldComponent>().first()
+        val proj = scope.workspace.componentList.filterIsInstance<org.simbrain.plot.projection.ProjectionComponent>().first()
+        return docsDesktop(scope.workspace, listOf(
+            tw to java.awt.Rectangle(8, 8, 360, 400),
+            proj to java.awt.Rectangle(376, 8, 420, 400)
+        ))
+    }
+}
+
+/** Cosine similarities between word vectors from the basic word embeddings simulation. */
+class DocsTableComparisonsSnapshot : UiSnapshotDef {
+    override val name = "tableWithComparisons"
+    override fun build(): Component {
+        val scope = org.simbrain.custom_sims.SimulationScope()
+        runBlocking { org.simbrain.custom_sims.simulations.nlpSimBasic.task.invoke(scope, null) }
+        val embedding = scope.workspace.componentList.filterIsInstance<org.simbrain.world.textworld.TextWorldComponent>().first().world.tokenEmbedding
+        val words = listOf("road", "bus", "butterfly", "deer", "path", "strawberries", "green", "candle").filter { it in embedding.tokens }
+        lateinit var panel: org.simbrain.util.widgets.CorrPlotPanel
+        SwingUtilities.invokeAndWait {
+            panel = org.simbrain.util.widgets.CorrPlotPanel(words, words.map { embedding.get(it) }.toTypedArray())
+            panel.preferredSize = Dimension(520, 520)
+            val combo = generateSequence(listOf<Component>(panel.toolbar)) { level -> level.flatMap { (it as? java.awt.Container)?.components?.toList() ?: emptyList() }.ifEmpty { null } }
+                .flatten().filterIsInstance<javax.swing.JComboBox<*>>().first()
+            combo.selectedItem = "Cosine similarity"
+        }
+        repeat(50) { if (panel.matrixPlot == null) Thread.sleep(100) }
+        Thread.sleep(500)
+        return panel
+    }
+}
+
+/** One frame of the Image pipelines simulation's 3D view, shown through each of its pipelines side by side. */
+class DocsImageWorldPipelinesSnapshot : UiSnapshotDef {
+    override val name = "imageWorldPipelines"
+    override fun build(): Component {
+        val scope = org.simbrain.custom_sims.SimulationScope()
+        val names = listOf("Unfiltered", "Edges", "Vertical lines", "Threshold")
+        val outputs = runBlocking {
+            org.simbrain.custom_sims.simulations.feature_demos.imageworld.imagePipelines.task.invoke(scope, null)
+            val world = scope.workspace.componentList
+                .filterIsInstance<org.simbrain.world.imageworld.ImageWorldComponent>().first().world
+            names.map { name ->
+                world.setCurrentPipeline(name)
+                world.currentPipeline.applyPipeline()
+                world.currentBufferedImage
+            }
+        }
+        lateinit var panel: javax.swing.JPanel
+        SwingUtilities.invokeAndWait {
+            panel = javax.swing.JPanel(java.awt.GridLayout(1, names.size, 16, 0)).apply {
+                border = javax.swing.BorderFactory.createEmptyBorder(12, 12, 12, 12)
+                background = java.awt.Color.WHITE
+                names.zip(outputs).forEach { (name, image) ->
+                    val scaled = java.awt.image.BufferedImage(160, 160, java.awt.image.BufferedImage.TYPE_INT_RGB).apply {
+                        val g = createGraphics()
+                        g.setRenderingHint(java.awt.RenderingHints.KEY_INTERPOLATION, java.awt.RenderingHints.VALUE_INTERPOLATION_NEAREST_NEIGHBOR)
+                        g.drawImage(image, 0, 0, 160, 160, null); g.dispose()
+                    }
+                    add(javax.swing.JLabel(name, javax.swing.ImageIcon(scaled), javax.swing.SwingConstants.CENTER).apply {
+                        verticalTextPosition = javax.swing.SwingConstants.BOTTOM
+                        horizontalTextPosition = javax.swing.SwingConstants.CENTER
+                    })
+                }
+            }
+        }
+        return panel
+    }
+}
