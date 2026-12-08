@@ -44,6 +44,7 @@ published: true  # Set to false if not available in UI
 - Don't bold first-use technical terms, algorithm steps, or descriptive prose
 - Use backticks for menu paths: `` `Simulations > Competitive` ``
 - Avoid backticks for entity names in prose, including class names, component names, and model names. Prefer plain text or a link. Reserve inline code for commands, menu paths, file paths, code snippets, URLs, and text that must be copied exactly.
+- Name simulations in plain text as simulations, as in "the Scalar transforms simulation". Use backticks only for the full menu path that opens them.
 - Link cross-references: `[tolerance](#tolerance)` not `**Tolerance**`
 - Write UI labels and enum values exactly as the UI shows them (sentence case; see `simbrain/AGENTS.md`), without backticks unless the exact literal value is important
 - Omit label prefixes like "Properties:", "Note:", "Example simulation:"
@@ -68,6 +69,14 @@ published: true  # Set to false if not available in UI
 - Features not in RULE_LIST or registry
 - Implementation details
 - Specific simulations should not be documented here. The simulations/index.md page provides general info about the simulation framework. Specific simulations are documented internally in the corresponding .kt files.
+
+## Images
+
+Keep pages minimal. An image costs reading time and goes stale as the UI changes, so add one only when it shows something the text cannot say quickly.
+
+- Prefer a small abstract diagram (black and white, few labels, SVG) that teaches the concept over a screenshot
+- Use a screenshot only when readers need to find something in a dense or unfamiliar UI they cannot easily open, or to show a visual result. Crop it to the part under discussion and keep it current
+- Do not add a screenshot of a dialog the text already describes, especially one whose Help button leads to the page
 
 ## Workflow
 
