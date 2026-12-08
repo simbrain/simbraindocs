@@ -75,9 +75,13 @@ When training is initiated, the selected strategy automatically initializes all 
 
 ## Stopping Condition
 
-Training automatically stops when any of the enabled stopping conditions is met. Once training stops, you must press run again to resume.
+Training automatically stops when any of the enabled stopping conditions is met. With none enabled, training runs until you stop it. Once training stops, you must press run again to resume.
 
-Three stopping conditions can be enabled independently: max iterations stops training after a fixed number of iterations of the current run, error threshold stops training when the training error reaches a target value, while [early stopping](https://en.wikipedia.org/wiki/Early_stopping) prevents overfitting by monitoring test error. Early stopping tracks the best test error seen so far and counts consecutive test evaluations that fail to improve upon it. When test error improves by more than the minimum delta, the counter resets to zero. Each time the counter increments, the network is failing to improve and "trying our patience". When the counter reaches the patience value, training stops.
+To get a feel for this, use `Simulations > Backprop > Feed-forward MNIST`, whose sidebar includes a tutorial on overfitting and early stopping.
+
+Three stopping conditions can be enabled independently: max iterations stops training after a fixed number of iterations of the current run, error threshold stops training when the training error reaches a target value, while [early stopping](https://en.wikipedia.org/wiki/Early_stopping) prevents overfitting by monitoring test error. Early stopping tracks the best test error seen so far and counts consecutive test evaluations that fail to improve upon it. When test error improves by more than the minimum delta, the counter resets to zero. Each time the counter increments, the network is failing to improve and "trying our patience". When the counter reaches the patience value, training stops. Patience is needed because test error is noisy, and a test that fails to improve is often followed by a new best.
+
+The best test error and the counter start over each time you press run, and the training dialog shows both as training proceeds. When early stopping ends training, the network keeps its current weights, which are from a few tests past the best point.
 
 - **Use max iterations**: When enabled, stops training after a fixed number of iterations, counted from when training starts
   - **Max iterations**: Number of iterations in each run (only enabled when Use max iterations is checked)
