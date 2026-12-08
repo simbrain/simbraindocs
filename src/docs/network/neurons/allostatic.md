@@ -4,6 +4,7 @@ layout: default
 grand_parent: Networks
 parent: Neurons
 has_children: false
+published: false
 ---
 
 # Allostatic Update Rule

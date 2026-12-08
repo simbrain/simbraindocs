@@ -94,7 +94,6 @@ Some tips to avoid instability in neuron models:
 The following spiking neuron update rules are available in Simbrain:
 
 - [Adaptive Exponential Integrate and Fire](/docs/network/neurons/adaptiveExIntegAndFire.html)
-- [Allostatic](/docs/network/neurons/allostatic.html)
 - [FitzHugh-Nagumo](/docs/network/neurons/fitzhughNagumo.html)
 - [Hodgkin-Huxley](/docs/network/neurons/hodgkinHuxley.html)
 - [Integrate-and-Fire](/docs/network/neurons/integrateAndFire.html)
