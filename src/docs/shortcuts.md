@@ -154,6 +154,7 @@ See [Image World](worlds/imageworld) for more details.
 See [Text World](worlds/textworld) for more details.
 
 - **Cmd/Ctrl-F:** Find and replace
+- **Cmd-Backspace:** Delete to the start of the line (Mac)
 
 ## Useful Sequences
 
