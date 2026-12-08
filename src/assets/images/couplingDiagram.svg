@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 120" width="560" height="120" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="none" stroke="#222" stroke-width="1.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#222" stroke="none"/>
+    </marker>
+  </defs>
+  <rect x="10" y="35" width="120" height="50" rx="6"/>
+  <text x="70" y="65" text-anchor="middle" fill="#222" stroke="none">Producer</text>
+  <rect x="200" y="35" width="160" height="50" rx="6" stroke-dasharray="5 4"/>
+  <text x="280" y="65" text-anchor="middle" fill="#222" stroke="none">Transforms</text>
+  <rect x="430" y="35" width="120" height="50" rx="6"/>
+  <text x="490" y="65" text-anchor="middle" fill="#222" stroke="none">Consumer</text>
+  <line x1="130" y1="60" x2="198" y2="60" marker-end="url(#arrow)"/>
+  <line x1="360" y1="60" x2="428" y2="60" marker-end="url(#arrow)"/>
+  <text x="280" y="108" text-anchor="middle" fill="#666" stroke="none" font-size="13">optional</text>
+</svg>

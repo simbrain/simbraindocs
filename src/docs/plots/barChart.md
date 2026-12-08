@@ -8,7 +8,7 @@ nav_order: 75
 
 # Bar Chart
 
-A standard bar chart that can be used to represent changing set of quantities, using a [vector coupling](/docs/workspace/couplings.html#vector-couplings). For example, it is often useful to represent the activations of a group of neurons using bar chart and to watch how they change in time as the simulation runs, to get a sense of the relative activation of each neuron. 
+A standard bar chart that can be used to represent changing set of quantities, using an [array coupling](/docs/workspace/couplings.html#array-couplings). For example, it is often useful to represent the activations of a group of neurons using bar chart and to watch how they change in time as the simulation runs, to get a sense of the relative activation of each neuron. 
 
 <img src="../../assets/images/barChart.png" style="width:300px;"/>
 
