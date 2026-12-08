@@ -52,7 +52,7 @@ For neuron arrays, spike data is stored as arrays that can be accessed through t
 
 Historically, there has been a progression from one-dimensional (1D) to two-dimensional (2D) neuron models.
 
-[Hodgkin-Huxley](https://en.wikipedia.org/wiki/Hodgkin%E2%80%93Huxley_model) is the original model, which is quite complex, involving four or five state variables.
+[Hodgkin-Huxley](neurons/hodgkinHuxley) is the original model, which is quite complex, involving four or five state variables.
 
 [Integrate-and-Fire](neurons/integrateAndFire) is a simpler model, often 1D, though some versions extend to 2D.
 
@@ -68,7 +68,7 @@ Models with a spike timing emphasis aim to reproduce accurate spike timings and 
 
 ## Membrane Trace Emphasis
 
-Models focusing on membrane potential traces include [FitzHugh-Nagumo](neurons/fitzhughNagumo), [Hodgkin-Huxley](https://en.wikipedia.org/wiki/Hodgkin%E2%80%93Huxley_model), and [Morris-Lecar](neurons/morrisLecar). These models are good at producing accurate voltage traces and do not diverge to infinity. Instead, they treat spikes as certain values and reset afterward.
+Models focusing on membrane potential traces include [FitzHugh-Nagumo](neurons/fitzhughNagumo), [Hodgkin-Huxley](neurons/hodgkinHuxley), and [Morris-Lecar](neurons/morrisLecar). These models are good at producing accurate voltage traces and do not diverge to infinity. Instead, they treat spikes as certain values and reset afterward.
 
 These models include recovery variables that simulate the depletion and replenishment of certain chemicals in the neuron. After reaching a threshold, sodium ions rush into the cell, and the gradient diffusion follows an exponential curve, initially rapid but then saturating as equilibrium is approached. This process is not limited by the depletion of ions but by the rate at which they can be replenished. The response to this saturation often involves the opening of calcium channels, allowing calcium ions to exit the cell. The energy expended is primarily in resetting the neuron rather than firing the spike itself, often involving active pumps.
 
@@ -96,6 +96,7 @@ The following spiking neuron update rules are available in Simbrain:
 - [Adaptive Exponential Integrate and Fire](/docs/network/neurons/adaptiveExIntegAndFire.html)
 - [Allostatic](/docs/network/neurons/allostatic.html)
 - [FitzHugh-Nagumo](/docs/network/neurons/fitzhughNagumo.html)
+- [Hodgkin-Huxley](/docs/network/neurons/hodgkinHuxley.html)
 - [Integrate-and-Fire](/docs/network/neurons/integrateAndFire.html)
 - [Izhikevich](/docs/network/neurons/izhikevich.html)
 - [Morris-Lecar](/docs/network/neurons/morrisLecar.html)
