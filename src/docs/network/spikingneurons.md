@@ -14,7 +14,7 @@ Since spikes are discrete events without a numerical value, some way of converti
 
 <img src="/assets/images/spikingNonSpiking.gif" alt="spiking vs. nonspiking" style="width:500px; border: 2px solid black;"/>
 
-To see a [spike responder](spikeresponders) in action and get a sense of how PSRs work, try `Simulations > Neuroscience > Synapses > Spike responders`.
+To see a [spike responder](spikeresponders) in action and get a sense of how PSRs work, try `Simulations > Feature demos > Network > Spike responders`.
 
 ## Visualizing Spikes
 

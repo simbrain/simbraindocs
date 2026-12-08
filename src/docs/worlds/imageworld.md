@@ -12,7 +12,7 @@ ImageWorld is a tool designed for managing sets of images and using them as inpu
 
 The component can be used to model visual processing, for example retinal processing, or machine learning vision applications. Image World includes powerful drawing tools with configurable brushes, colors, and smoothing options, making it suitable for both handcrafted image creation and imported image processing.
 
-To get a quick sense of how Image World works, try `Simulations > Vision > Simple drawings (10 x 10)`.
+To get a quick sense of how Image World works, try `Simulations > Vision > Simple drawings (10 x 10)`. `Simulations > Feature demos > Image World` has two more: `Image pipelines` runs several pipelines on one image and compares their outputs, and `Images in and out` uses one Image World as input to a network and another to display its output.
 
 # Interface Layout
 

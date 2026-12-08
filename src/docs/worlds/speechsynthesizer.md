@@ -13,7 +13,7 @@ Speech Synthesizer is an experimental world component that produces spoken audio
 
 Speech Synthesizer is not yet available as a general-purpose component in the standard component menus, but it can be accessed through simulations.
 
-To get a feel for the component, use `Simulations > Language > Synthesizer demo` or `Simulations > Language > NETtalk`.
+To get a feel for the component, use `Simulations > Feature demos > Speech synthesizer > Synthesizer demo` or `Simulations > Language > NETtalk`.
 
 # Interface
 

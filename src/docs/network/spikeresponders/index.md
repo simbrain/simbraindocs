@@ -20,8 +20,8 @@ New synapses and weight matrices from a neuron whose activation is a membrane vo
 
 To get a feel for how spike responders work try these simulations
 
-- `Neuroscience > Synapses > Spike responders` 
-- `Neuroscience > Synapses > Spike responders (array)`
+- `Feature demos > Network > Spike responders`
+- `Feature demos > Network > Spike responders (array)`
 
 ## How to access a spike responder
 
