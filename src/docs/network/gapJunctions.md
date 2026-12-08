@@ -10,7 +10,7 @@ nav_order: 75
 
 A [gap junction](https://en.wikipedia.org/wiki/Gap_junction) is an electrical connection between two neurons. Unlike a [synapse](synapses/), it has no source or target. Current flows in whichever direction the voltage difference drives it, so each neuron pulls the other's membrane potential toward its own.
 
-To get a feel for this, use `Simulations > Neuroscience > Gap junctions > Gap junction basics` and `Coupled sheet (retina)`.
+To get a feel for this, use `Simulations > Neuroscience > Gap junctions > Gap junction basics`, `Coupled sheet (retina)`, and `Traveling waves`.
 
 At each update, a junction with conductance $$g$$ adds a current to each neuron's input:
 
@@ -19,6 +19,10 @@ I_1 = g\,(V_2 - V_1), \qquad I_2 = g\,(V_1 - V_2)
 $$
 
 where $$V_1$$ and $$V_2$$ are the two neurons' membrane potentials. The currents are equal and opposite.
+
+The junction does not detect spikes. It passes current all the time, in proportion to the voltage difference, so small fluctuations pass as well as spikes. A spike is just a large, brief difference. The receiving neuron's membrane smooths it, so it arrives as a small bump called a spikelet, unless it pushes the neuron past its own threshold.
+
+In Simbrain a gap junction is always open, with a fixed conductance. Real gap junctions are channels that can close. Calcium, pH, and phosphorylation regulate them over seconds or longer, and some types close when the voltage difference across them is large and sustained. Some junctions also rectify, passing current more easily in one direction. Over the short times most simulations cover, a fixed, symmetric conductance is the usual model.
 
 ## Creating Gap Junctions
 

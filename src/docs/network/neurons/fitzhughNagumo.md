@@ -24,7 +24,7 @@ Where:
 - $$w$$ is a recovery variable.
 - $$I$$ is total input: external input, background current, and optional noise.
 - $$a, b, c$$ are model parameters controlling the shape and timing of spikes.
-- A spike is recorded when $$v \geq \text{threshold}$$.
+- A spike is recorded on the step $$v$$ rises through the threshold.
 
 The rule models oscillatory behavior, rest states, and excitability, and is commonly used in computational neuroscience to simulate spiking behavior without the complexity of full Hodgkin-Huxley dynamics.
 
@@ -33,7 +33,7 @@ The rule models oscillatory behavior, rest states, and excitability, and is comm
 - **A (recovery rate)**: Controls how strongly the recovery variable responds to changes in voltage.
 - **B (rec. voltage dependence)**: Scales how much voltage affects the recovery dynamics.
 - **C (rec. self dependence)**: Determines how quickly the recovery variable returns to baseline.
-- **Spike threshold**: If the voltage exceeds this value, the neuron is considered to have spiked.
+- **Spike threshold**: A spike is recorded when the voltage rises through this value. The default is 1.
 - **Background Current**: Constant input current applied to the neuron.
 
 For all other parameters, see [common neuron properties](/docs/network/neurons/index#common-neuron-properties)
