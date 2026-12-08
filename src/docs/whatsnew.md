@@ -57,8 +57,8 @@ This page highlights some of the most important additions and changes, with an e
 * Zooming and panning support for navigating larger environments
 * Tilemap system with [Tiled](https://www.mapeditor.org/) editor integration for creating complex worlds
 * Animated sprites for dynamic entity visualization
-* New [object sensor](worlds/odorworld#object-sensor) type provides a simplified alternative to [smell sensors](worlds/odorworld#smell-sensor) for detecting specific entity types by name (e.g., "Swiss cheese") without requiring full vector-based smell source configuration
-* [Sensors and effectors](worlds/odorworld#sensors-and-effectors) for movement (straight movement, turning), speech, hearing, bump detection, and tile sensing enable sophisticated embodied agent behaviors
+* New [object sensor](worlds/sensorseffectors#object-sensor) type provides a simplified alternative to [smell sensors](worlds/sensorseffectors#smell-sensor) for detecting specific entity types by name (e.g., "Swiss cheese") without requiring full vector-based smell source configuration
+* [Sensors and effectors](worlds/sensorseffectors) for movement (straight movement, turning), speech, hearing, bump detection, and tile sensing enable sophisticated embodied agent behaviors
 * [NPC behaviors](worlds/npcbehaviors) let Odor World entities pursue targets, evade threats, or wander while avoiding obstacles
 * A lightweight [3D view sensor](worlds/3dworld) uses ray casting to create first-person visual inputs that can be coupled directly to arrays and networks, enabling simple 3D perception experiments without a heavyweight 3D engine
 
@@ -66,9 +66,9 @@ This page highlights some of the most important additions and changes, with an e
 
 [Image World](worlds/imageworld) was completely rewritten (formerly Vision World) with an [image processing pipeline](worlds/imageworld#pipelines-and-couplings) architecture.
 
-* [Image album](worlds/imageworld#image-albums) system allows loading and cycling through multiple images for training and testing
-* [Live image editor](worlds/imageworld#drawing-and-editing-tools) for on-the-fly modification and experimentation
-* Image processing [operations](worlds/imageworld#available-operations) including [edge detection](worlds/imageworld#edge-detection), [Gabor filters](worlds/imageworld#gabor-filter), [grayscale conversion](worlds/imageworld#grayscale), [thresholding](worlds/imageworld#threshold), and [resizing](worlds/imageworld#resize) for preprocessing visual inputs
+* [Image album](worlds/imageworld#image-album-and-image-management) system allows loading and cycling through multiple images for training and testing
+* [Live image editor](worlds/imageworld#drawing-tools) for on-the-fly modification and experimentation
+* Image processing [operations](worlds/imagepipelines#available-operations) including [edge detection](worlds/imagepipelines#edge-detection), [Gabor filters](worlds/imagepipelines#gabor-filter), [grayscale conversion](worlds/imagepipelines#grayscale), [thresholding](worlds/imagepipelines#threshold), and [resizing](worlds/imagepipelines#resize) for preprocessing visual inputs
 * Pipeline system enables chaining multiple operations for complex image transformations
 
 # Text World

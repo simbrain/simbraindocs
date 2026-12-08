@@ -29,10 +29,11 @@ The 3D sensor exposes these user-editable parameters in the sensor dialog:
 - **Height:** Output image height in pixels
 - **Horizon position:** Vertical horizon location in the rendered image
 - **Camera height:** Camera height above ground
-- **Wall height:** Height of boundary walls relative to camera height
+- **Wall height:** Height of [maze](gridmovement#mazes) and boundary walls relative to camera height
+- **Textured walls:** Draw a brick pattern with a seam at every grid cell boundary, so distance along a wall is visible
 - **Billboard sprites:** If enabled, sprites always face the camera
 - **Sky color:** Color of the sky or ceiling region
-- **Wall color:** Base color used for boundary walls
+- **Wall color:** Base color of maze and boundary walls. Walls facing north or south get a darker shade
 
 It also supports the common relative-location sensor properties from OdorWorld:
 

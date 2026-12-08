@@ -61,6 +61,7 @@ Wander produces coherent random motion. The entity maintains a desired heading t
 - **Obstacle avoidance weight**: Strength of obstacle avoidance.
 - **Heading drift**: Maximum random change of the desired heading per tick.
 - **Num rays**: Number of candidate headings sampled each tick.
+- **Grid turn chance**: In grid movement mode, the chance per cell of turning into another open direction instead of continuing straight. See [grid movement](gridmovement#npc-behaviors-in-grid-mode).
 
 ## Steering Debug
 
