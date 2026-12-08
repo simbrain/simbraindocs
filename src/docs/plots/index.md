@@ -31,8 +31,6 @@ Most of the charts are based on the [JFreeChart](https://www.jfree.org/jfreechar
 
 Since they receive data, charts contain consumer attributes. Typically there are scalar consumers which receive data for one bar, "slice" of pie, dimension of an input vector a projection pot, etc. at a time, and vector consumers which receive a complete vector data at each time step.
 
-<!-- TODO --> Add image
-
 The basic ways to couple to plots is similar across cases. 
 
 # Zooming and Panning

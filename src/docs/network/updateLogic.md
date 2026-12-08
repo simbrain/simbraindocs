@@ -151,11 +151,7 @@ At each network iteration a sequence of actions is executed. Usually only one ac
 
 Actions are set using a GUI that is largely the same as in [workspace update](../workspace/workspaceUpdate). 
 
-From `File > Edit update sequence...` the following dialog shows
-
-<img src="/assets/images/networkUpdateSequence.png" alt="Edit update sequence" style="width:300px;"/>
-
-At each network iteration each of these actions is executed in sequence. Some built-in actions can be added from the GUI using the `Add action` button. Update order can be adjusted using the other buttons or by dragging items on the screen. In this case, the default `Buffered update` is called followed by a custom action that was created in a script (this is the `Simulations > Cognitive maps > Agent trails` script).
+Open it from `File > Edit update sequence...`. At each network iteration each listed action is executed in sequence. Some built-in actions can be added from the GUI using the `Add action` button. Update order can be adjusted using the other buttons or by dragging items on the screen. For example, `Simulations > Cognitive maps > Agent trails` adds a custom action after the default `Buffered update`.
 
 
 
@@ -204,11 +200,7 @@ To use priority-based update, go to `File > Edit update sequence...`, remove the
 
 Each network model (neurons, synapses, neuron collections, etc.) has a priority property that determines its update order. Lower numbers have higher priority and are updated first. The default priority is 0 for all models.
 
-The easiest way to view and manage priorities is through the priority table. Go to `View > Show priority table...` to open the Network Model Priorities dialog:
-
-<img src="/assets/images/networkModelPriorities.png" alt="Network Model Priorities" style="width:400px;"/>
-
-This table shows all network models with their current priorities. You can view all models, edit priorities by clicking on any priority value in the Priority column, sort the table by clicking on column headers, and save changes by clicking OK to apply your priority changes to the network.
+The easiest way to view and manage priorities is through the priority table. Go to `View > Show priority table...` to open the Network Model Priorities dialog. It shows all network models with their current priorities. You can view all models, edit priorities by clicking on any priority value in the Priority column, sort the table by clicking on column headers, and save changes by clicking OK to apply your priority changes to the network.
 
 Priorities can also be set individually in the property editor for any network model (select the model and press <kbd>Cmd/Ctrl+E</kbd>, then edit the Update priority field).
 

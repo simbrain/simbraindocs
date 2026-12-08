@@ -32,8 +32,6 @@ Synapse groups automatically respect source [neuron polarity](neurons#polarity):
 
 You can adjust the excitatory/inhibitory ratio through the connection strategy parameters, but excitatory and inhibitory neurons will always maintain their polarity constraint. See [Connection Strategies](connections) for more details.
 
-<!-- TODO: Show some pics -->
-
 Synapse groups are created in the same way synapses are. See [building basics](buildingBasics). You can select a source neuron collection and press <kbd>1</kbd> and target neuron collection and press <kbd>3</kbd> or use appropriate menu commands.
 
 ## Synapse Group Properties

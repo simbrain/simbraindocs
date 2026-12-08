@@ -29,8 +29,6 @@ When the default buffered update does not produce a desired result a custom upda
 
 To customize how the workspace updates, go to `File > Edit update sequence...`. This opens a dialog showing the current list of update actions that will be executed in order at each iteration.
 
-<img src="/assets/images/workspaceUpdateSequence.png" alt="Workspace Update Sequence Dialog" style="max-width: 50%;">
-
 ### Managing Update Actions
 
 - **Add**: Opens a dialog showing available predefined actions (one for each component and coupling in the workspace). Select actions to add them to the sequence.

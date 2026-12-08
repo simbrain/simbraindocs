@@ -30,28 +30,13 @@ In addition to the examples below, diagonal connections can be formed which tend
 Tip: for non bi-directional cases you can change the direction just by which neurons are designated source vs. target when you use the [1-2 or 1-3 trick](/docs/network/buildingBasics.html#quick-connect-1-2-and-1-3-tricks).
 
 ### Vertical arrangement
-```mermaid
-flowchart BT
-    A(( )) --> D(( ))
-    B(( )) --> E(( ))
-    C(( )) --> F(( ))
-```
+<img src="/assets/images/oneToOneVertical.svg" alt="Three source neurons each connected upward to the target directly above it" style="width:180px;"/>
 
 ### Horizontal arrangement 
-```mermaid
-flowchart LR
-    A(( )) --> B(( ))
-    D(( )) --> E(( ))
-    G(( )) --> H(( ))
-```
+<img src="/assets/images/oneToOneHorizontal.svg" alt="Three source neurons each connected rightward to the target beside it" style="width:150px;"/>
 
 ### Bidirectional
-```mermaid
-flowchart LR
-    A(( )) <--> D(( ))
-    B(( )) <--> E(( ))
-    C(( )) <--> F(( ))
-```
+<img src="/assets/images/oneToOneBidirectional.svg" alt="Three pairs of neurons connected in both directions" style="width:150px;"/>
 
 ## Polarity Behavior
 

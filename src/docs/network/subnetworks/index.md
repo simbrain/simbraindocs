@@ -10,8 +10,6 @@ nav_order: 130
 
 Subnetworks are a special kind of network model that can encompass multiple [neuron collections](../neuroncollections), [synapse groups](../synapsegroups), [neuron arrays](../arraysMatrices), [weight matrices](../arraysMatrices), and custom update rules. They appear in the network with an outline around their components and a custom interaction box that shows the subnetwork name.
 
-<!-- TODO: Add image -->
-
 Subnetworks provide a way to organize complex network structures and implement specialized algorithms like backpropagation, self-organizing maps, and restricted Boltzmann machines. Some subnetworks include built-in training capabilities accessible through their interaction box.
 
 For more information on specific types of subnetwork, see the items in the menu on the right.

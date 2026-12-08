@@ -170,8 +170,6 @@ The PSR matrix can be processed by [spike responders](../spikeresponders.html) b
 
 ## Weight Matrix Histogram Dialog
 
-<img src="/assets/images/weightMatrixHistogram.png" alt="Weight Matrix Histogram Dialog" style="width:500px;"/>
-
 The weight matrix histogram dialog provides visualization and initialization tools for weight matrices. Access it by right-clicking a weight matrix and selecting `Histogram and custom randomization...`.
 
 ### Statistics Panel

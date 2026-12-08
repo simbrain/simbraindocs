@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 150" width="300" height="150" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="none" stroke="#222" stroke-width="1.5">
+  <line x1="50" y1="100" x2="50" y2="55" stroke="#444" stroke-width="1"/>
+  <circle cx="50" cy="55" r="10" fill="#C0392B" stroke="none"/>
+  <circle cx="50" cy="35" r="20" fill="#fff"/>
+  <circle cx="50" cy="120" r="20" fill="#fff"/>
+  <text x="65" y="70" fill="#666" stroke="none" font-size="13">0.8</text>
+  <line x1="150" y1="100" x2="150" y2="55" stroke="#444" stroke-width="1"/>
+  <circle cx="150" cy="55" r="6.5" fill="#2C6FB5" stroke="none"/>
+  <circle cx="150" cy="35" r="20" fill="#fff"/>
+  <circle cx="150" cy="120" r="20" fill="#fff"/>
+  <text x="161.5" y="70" fill="#666" stroke="none" font-size="13">−0.3</text>
+  <line x1="250" y1="100" x2="250" y2="55" stroke="#444" stroke-width="1"/>
+  <circle cx="250" cy="55" r="5" fill="#BFBFBF" stroke="none"/>
+  <circle cx="250" cy="35" r="20" fill="#fff"/>
+  <circle cx="250" cy="120" r="20" fill="#fff"/>
+  <text x="260" y="70" fill="#666" stroke="none" font-size="13">0</text>
+</svg>

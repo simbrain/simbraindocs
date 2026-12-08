@@ -196,20 +196,6 @@ To create a custom paste trail, paste an object, hold Option while dragging it t
 
 When not using a paste trail, new objects are created at the last position clicked on screen.
 
-## Implementation details
-
-Paste trails use two placement states:
-
-```mermaid
-graph TD;
-    click_mode["Click Mode"]
-    offset_mode["Offset Mode"]
-    
-    click_mode --"place object at last clicked location"---> offset_mode
-    offset_mode --"click canvas/copy object"---> click_mode
-    offset_mode --"place object using offset"--> offset_mode
-```
-
 # <span id="undoredo-capabilities">Undo/Redo Capabilities</span>
 
 Network undo/redo tracks structural changes only. This includes adding and deleting network objects (neurons, synapses, neuron collections, synapse groups, subnetworks, text objects), moving objects, creating connections between neurons and collections, pasting and duplicating objects, and applying layouts to neurons.

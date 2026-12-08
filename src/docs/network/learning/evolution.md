@@ -13,10 +13,6 @@ Simbrain provides a comprehensive framework for evolving neural networks using [
 
 Upon opening most evolutionary simulations, a trainer-style interface appears. It can run one generation at a time, run continuously, stop, open evolution properties, and in some simulations express the current best genome in the workspace. Each generation evaluates a population, scores the members, eliminates a portion of the population, and replaces them with mutated offspring of the survivors. This process continues until the maximum number of generations is reached or the target fitness/error is achieved.
 
-This is a sample which shows what the evolution interface looks like, from `Simulations > Evolution > Evolve XOR`.
-
-<img src="/assets/images/basicEvolutionControls.png" alt="Basic evolution interface" style="width:300px;"/>
-
 ## Trainer Controls
 
 - **Step**: Evolve one generation.
@@ -50,7 +46,7 @@ Here is how it works:
 
 Evolution simulations include a graphical display of the genes and chromosomes in the current best genome. These displays group related genes into sections, show the values that will be expressed into networks or world entities, and can include metadata such as generation or ancestry.
 
-<img src="/assets/images/evolutionTrainerGenomeGui.png" alt="Evolution trainer showing a fitness plot and graphical genome display" style="width:800px;"/>
+<img src="/assets/images/evolutionTrainerGenomeGui.png" alt="Evolution trainer with a fitness plot above the genes of the current best genome" style="width:600px;"/>
 
 The display updates as evolution proceeds, so it can be used to inspect which traits are changing across generations. In simulations with an `Express current best` button, the displayed genome can also be expressed into visible Simbrain components, making it easier to connect the abstract gene values to the network or agent they produce.
 

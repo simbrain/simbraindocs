@@ -10,6 +10,8 @@ nav_order: 75
 
 A [gap junction](https://en.wikipedia.org/wiki/Gap_junction) is an electrical connection between two neurons. Unlike a [synapse](synapses/), it has no source or target. Current flows in whichever direction the voltage difference drives it, so each neuron pulls the other's membrane potential toward its own.
 
+<img src="/assets/images/gapJunction.svg" alt="Two neurons joined by a line with no arrowheads, broken by a pair of bars marking the conductance g" style="width:320px;"/>
+
 To get a feel for this, use the simulations in `Simulations > Neuroscience > Gap junctions`.
 
 At each update, a junction with conductance $$g$$ adds a current to each neuron's input:

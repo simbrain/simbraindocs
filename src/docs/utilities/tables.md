@@ -59,6 +59,8 @@ Simbrain tables are spreadsheet-style components used throughout Simbrain to dis
 
 - **<span id="eigenvalues">Show eigenvalues</span>**: Display eigenvalues of the table data as a matrix. Only available for square numeric tables. Useful for understanding matrix properties and dimensionality.
 
+<img src="/assets/images/tableWithComparisons.png" alt="Matrix plot of cosine similarities between word embeddings, with related words such as bus and butterfly scoring high" style="width:400px;"/>
+
 # Context Menu and Keyboard Shortcuts
 
 Most table operations can be accessed via:

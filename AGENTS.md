@@ -78,11 +78,16 @@ published: true  # Set to false if not available in UI
 
 ## Images
 
-Keep pages minimal. An image costs reading time and goes stale as the UI changes, so add one only when it shows something the text cannot say quickly.
+Default to no image. An image costs reading time and goes stale as the UI changes, so add one only when it makes a point the text cannot make quickly: a structure, a spatial relation, how something looks on the canvas, or a visual result.
 
-- Prefer a small abstract diagram (black and white, few labels, SVG) that teaches the concept over a screenshot
-- Use a screenshot only when readers need to find something in a dense or unfamiliar UI they cannot easily open, or to show a visual result. Crop it to the part under discussion and keep it current
-- Do not add a screenshot of a dialog the text already describes, especially one whose Help button leads to the page
+- The best spot is a single image under the introductory paragraph that shows what the page is about, as on the neuron collections page. Put an image further down only when one passage needs it
+- Prefer a small schematic SVG in the style of `assets/images/couplingDiagram.svg`: dark gray strokes, sans-serif labels, few words, white background. Avoid color unless it encodes something
+- A cropped canvas screenshot is fine when the point is what Simbrain draws, such as a neuron collection or a gap junction. Crop to the object and keep it current
+- Use an animated GIF only when motion is the point, as with agent sensors
+- Do not screenshot dialogs or property panels the text already describes, especially one whose Help button leads to the page
+- Do not diagram implementation details, such as internal state machines
+- Write alt text that states the point of the image, not just its subject
+- Do not leave image TODOs in pages. Delete image files no page uses
 
 ## Workflow
 

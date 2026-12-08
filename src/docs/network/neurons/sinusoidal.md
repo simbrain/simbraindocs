@@ -32,5 +32,3 @@ This rule produces a smooth continuous waveform within a bounded range, centered
 - **Frequency**: Controls how fast the activation oscillates over time.
 
 For all other parameters, see [common neuron properties](/docs/network/neurons/index#common-neuron-properties)
-
-<!-- TODO --> Duplicate?

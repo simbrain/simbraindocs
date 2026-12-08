@@ -9,8 +9,6 @@ has_children: false
 
 Simbrain includes a sophisticated system for automating the process of creating dialogs to edit properties of objects. The system automatically generates appropriate widgets based on annotations in the code. These dialogs have a familiar look and feel, and certain standard behaviors when editing single objects or groups of objects in Simbrain.
 
-<img src="/assets/images/propertyEditor.png" alt="Annotated property editor" style="width:400px;"/>
-
 ## Supported Property Types
 
 The editor automatically selects the appropriate widget based on property type:

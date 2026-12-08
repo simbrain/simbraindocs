@@ -19,8 +19,6 @@ Some distributions support clipping to restrict values within a specific range:
 
 When clipping is enabled, the randomizer rejects values outside the floor and ceiling values. This is convenient, but it can create artificial "pile-ups" at the floor and ceiling values.
 
-<!-- TODO --> Add image
-
 ## Uniform (real)
 
 - A [uniform](https://en.wikipedia.org/wiki/Continuous_uniform_distribution) distribution is behind what most people intuitively think of as a random number generator. It choose numbers between floor and ceiling with equal probability.
