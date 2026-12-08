@@ -12,7 +12,7 @@ A standard [pie chart](https://en.wikipedia.org/wiki/Pie_chart) for representing
 
 In Simbrain, slice sizes are determined by the absolute values of the input vector. This means a large negative activation will be treated the same as a large positive activation, and both will take up a proportionally larger "slice of the pie".
 
-<img src="../../assets/images/pieChart.png" style="width:500px;"/> <br />
+<img src="../../assets/images/pieChart.png" alt="Pie chart of four neuron activations, sized by absolute value" style="width:360px;"/> <br />
 
 
 This can useful for visualizing how activations are distributed across a set of neurons. For example:

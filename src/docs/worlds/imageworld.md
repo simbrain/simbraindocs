@@ -23,20 +23,17 @@ Image World has two toolbars:
 
 # Pipelines and Couplings
 
-Each image in an image album has a raw form that can be viewed by selecting the Unfiltered pipeline. One or more pipelines can be added to process the raw image. These pipelines consist of a sequence of operations (resize, grayscale conversion, threshold, edge detection, etc.) that transform the image to a specific resolution and format. Pipelines are named in a way that indicates what they do, e.g. `Gray 100x100`, `Color 100x100`, or `Threshold 10x10`. This image gives a sense of how it works:
+Each image in an image album has a raw form that can be viewed by selecting the Unfiltered pipeline. One or more pipelines can be added to process the raw image. These pipelines consist of a sequence of operations (resize, grayscale conversion, threshold, edge detection, etc.) that transform the image to a specific resolution and format. Pipelines are named in a way that indicates what they do, e.g. `Gray 100x100`, `Color 100x100`, or `Threshold 10x10`. Each path below is one pipeline, and each pipeline is one entry in the *Pipelines* dropdown. These are the pipelines of the `Image pipelines`{: .sim} simulation:
 
-<img src="/assets/images/imageWorldFilters.png" alt="Filters" style="width:300px;"/>
+<img src="/assets/images/imageWorldPipelineDiagram.svg" alt="One image feeding four pipelines in parallel, each a chain of zero to three operations: Unfiltered has none, Edges resizes, converts to grayscale, and detects edges, Vertical lines resizes and applies a Gabor filter, and Threshold resizes and thresholds" style="width:600px;"/>
 
 The purpose of these pipelines is to allow the image to be [coupled](../workspace/couplings) to a [neuron array](../network/arraysMatrices) or [neuron collection](../network/neuroncollections) with the appropriate number of neurons.
 
 The *Pipelines* dropdown box in the top toolbar can be used to view one of the pipelines and see its impact on the raw image, or to view the unfiltered image. Regardless of which pipeline you are viewing, all remain active, and thus one image can be coupled to a network in multiple ways simultaneously. The output dimensions of the currently selected pipeline are displayed in the bottom toolbar (e.g., "100×100").
 
-Here are a few different pipelines applied to an unfiltered example image:
+Here is one frame from that simulation, an agent's view of Odor World shown through each pipeline:
 
-<img src="/assets/images/imageworldunfiltered.png" alt="Unfiltered RGB Image" style="width:300px;"/>
-<img src="/assets/images/imageworldcolor100.png" alt="Color 100x100 Filter" style="width:300px;"/>
-<img src="/assets/images/imageworldgray150.png" alt="Gray 150x150 Filter" style="width:300px;"/>
-<img src="/assets/images/imageworldthreshold10.png" alt="Threshold 10x10 Filter" style="width:300px;"/>
+<img src="/assets/images/imageWorldPipelines.png" alt="An agent's view of a wedge of cheese and the walls, shown unfiltered and through Edges, Vertical lines, and Threshold pipelines" style="width:700px;"/>
 
 [Image Pipelines](imagepipelines) covers the default pipelines, how to edit them, and each operation.
 

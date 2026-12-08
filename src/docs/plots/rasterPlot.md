@@ -15,13 +15,10 @@ A raster plot is a graphical representation of spiking activity across a group o
 
 Basically each row represents a single neuron's spiking activity over time.
 
-When you see vertical alignments of dots, it means multiple neurons spiked at the same time: often a sign of synchrony or oscillations. The case shown below does not show much spiking synchrony.
+When you see vertical alignments of dots, it means multiple neurons spiked at the same time: often a sign of synchrony or oscillations. In the example below, the neurons share a common oscillating input, so their spikes cluster in periodic vertical bands.
 
-<!-- TODO: An example that makes these vertical clusters -->
-<!--  Idea: consider a network with a group of spiking int fire driven by a common oscillatory input. You should observe bursts of synchronized firing. Also try izhik
- -->
 
-<img src="../../assets/images/rasterPlot.png" style="width:500px;"/>
+<img src="../../assets/images/rasterPlot.png" alt="Raster plot of forty neurons whose spikes cluster in periodic vertical bands" style="width:500px;"/>
 
 
 ## Continuous vs. Spiking Neurons

@@ -14,7 +14,7 @@ When coupling to this plot, an appropriate number of pixels are selected and "sq
 
 Use the plot by [coupling](../workspace/couplings.html) to `setBrightness`, `setRed`, `setGreen`, or `setBlue`. All channels assume values between 0 and 1. To understand the results, study how the [RGB color space](https://en.wikipedia.org/wiki/RGB_color_spaces) works. The red, green, and blue channels can be simultaneously coupled to simulate color mixing, but note that brightness writes to all three channels, so if you use brightness _and_ the RGB channels you could get counter-intuitive results.
 
-<img src="../../assets/images/pixelPlotRandom.png" style="width:500px;"/>
+<img src="../../assets/images/pixelPlotRandom.png" alt="A 10 by 10 pixel plot showing a ring" style="width:260px;"/>
 
 # Menus
 

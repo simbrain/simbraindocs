@@ -9,8 +9,6 @@ has_children: false
 
 Simbrain tables are spreadsheet-style components used throughout Simbrain to display data and perform numerical operations (randomization, normalization, filling, etc.). Most table operations are applied by selecting cells and using keyboard shortcuts, toolbar buttons, or context menu items.
 
-<img src="/assets/images/table.png" alt="Table" style="width:350px;"/>
-
 [Data World](../worlds/dataworld) is a Simbrain component based on tables. Tables are also used in various dialogs and for data visualization throughout the application.
 
 # Table Operations

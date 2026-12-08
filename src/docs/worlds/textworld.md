@@ -14,7 +14,7 @@ The component uses [token embeddings](https://en.wikipedia.org/wiki/Word_embeddi
 
 To see Text World in use, try the language model simulations in `Simulations > Language`.
 
-<img src="/assets/images/textWorld.png" alt="Text World" style="width:500px;"/>
+<img src="/assets/images/textWorld.png" alt="Text World reading a short corpus next to a projection plot of the word vectors it has read" style="width:600px;"/>
 
 # Creating a Text World
 

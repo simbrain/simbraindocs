@@ -14,7 +14,7 @@ Neuron arrays, weight matrices, and other array values can be coupled to a histo
 
 In the example below, notice that 36 neurons are at their minimum value while 27 are at their max value, due to ceiling effects (when nodes are bounded, they are clipped at their minimum and maximum values.)
 
-<img src="../../assets/images/histogram.png" style="width:500px;"/> <br />
+<img src="../../assets/images/histogram.png" alt="Histogram of activations with tall bars at the minimum and maximum values" style="width:420px;"/> <br />
 
 
 As with other plots, several simultaneous datasets (histograms) can be displayed. Each will be displayed in a different color. For an example along these lines see the [synapse adjustment dialog](/docs/network/synapses/synapseAdjustment.html).

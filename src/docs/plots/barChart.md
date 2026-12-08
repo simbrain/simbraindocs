@@ -10,7 +10,7 @@ nav_order: 75
 
 A standard bar chart that can be used to represent changing set of quantities, using an [array coupling](/docs/workspace/couplings.html#array-couplings). For example, it is often useful to represent the activations of a group of neurons using bar chart and to watch how they change in time as the simulation runs, to get a sense of the relative activation of each neuron. 
 
-<img src="../../assets/images/barChart.png" style="width:300px;"/>
+<img src="../../assets/images/barChart.png" alt="Bar chart of five positive and negative values" style="width:360px;"/>
 
 In this example, notice the first two nodes are negative and last three are positive, which is reflected in the chart.
 

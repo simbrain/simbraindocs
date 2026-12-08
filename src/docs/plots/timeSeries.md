@@ -10,7 +10,7 @@ nav_order: 115
 
 A [time series plot](https://en.wikipedia.org/wiki/Time_series) allows you to track changes in a set of variables over time. Time is represented on the x-axis. Here time corresponds to simulation time in Simbrain. For example, the spike pattern of a [spiking neuron](../network/spikingneurons.md) can be viewed by attaching the spiking neuron to a time series plot, as in this example. 
 
-<img src="../../assets/images/timeSeries.png" style="width:500px;"/> <br />
+<img src="../../assets/images/timeSeries.png" alt="A spiking neuron driven by a clamped input, next to a time series of its membrane potential showing regular spikes" style="width:600px;"/> <br />
 
 # Panel Controls
 

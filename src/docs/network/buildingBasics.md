@@ -86,7 +86,7 @@ Generally there are three things to do, which we call the "1-2 and 1-3 tricks"
 
 Many items in Simbrain have interaction boxes, which look like this:
 
-<img src="/assets/images/interactionBoxes.png" alt="interaction boxes" style="width:300px;"/>
+<img src="/assets/images/interactionBoxes.png" alt="A neuron collection with its labeled interaction box above it" style="width:260px;"/>
 
 The example shows an interaction box for a [neuron collection](neuroncollections) called "NeuronCollection_3"
 

@@ -13,7 +13,7 @@ A [self-organizing map](https://en.wikipedia.org/wiki/Self-organizing_map) (SOM)
 
 SOMs serve dual roles in computational neuroscience and machine learning. As a biological model, they illustrate how spatially organized maps representing input space can develop in the brain through unsupervised learning, similar to [topographic maps](https://en.wikipedia.org/wiki/Topographic_map_(neuroanatomy)) found in sensory cortices. As an ML tool, SOMs were historically popular for dimensionality reduction and data visualization, particularly for their ability to preserve topological relationships in the data. While modern deep learning approaches like [autoencoders](https://en.wikipedia.org/wiki/Autoencoder) and [t-SNE](https://en.wikipedia.org/wiki/T-distributed_stochastic_neighbor_embedding) have largely superseded SOMs for many applications, SOMs remain valuable for their interpretability and continue to be used in domains where understanding the spatial organization of learned representations is important.
 
-<img src="/assets/images/somNetwork.png" alt="SOM Network" style="width: 70%;" />
+<img src="/assets/images/somNetwork.png" alt="A trained SOM next to its Odor World: cheeses and flowers map to separate regions of the SOM, and the mouse near the gouda activates a node in the cheese region" style="width:600px;"/>
 
 From the `Simulations > Competitive > SOM network (smell)` simulation. This SOM has been trained to distinguish different smells. Notice that the cheese sensors are near each other and the flower sensors are also grouped together.
 
