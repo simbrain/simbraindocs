@@ -18,10 +18,7 @@ All spike responders use the incoming weight as a "jump height".
 
 New synapses and weight matrices from a neuron whose activation is a membrane voltage (integrate and fire, AdEx, Izhikevich, Hodgkin-Huxley, Morris-Lecar, and FitzHugh-Nagumo) start with a [jump and decay](jumpdecay) responder, so they pass on spikes rather than the voltage itself. Synapses that already exist keep their responders when a neuron's update rule changes, so after switching neurons to one of these rules, give their outgoing synapses a responder.
 
-To get a feel for how spike responders work try these simulations
-
-- `Feature demos > Network > Spike responders`
-- `Feature demos > Network > Spike responders (array)`
+To get a feel for how spike responders work, use the two spike responder simulations in `Simulations > Feature demos > Network`.
 
 ## How to access a spike responder
 

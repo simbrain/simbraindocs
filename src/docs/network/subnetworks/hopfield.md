@@ -15,7 +15,7 @@ A discrete [Hopfield network](http://www.scholarpedia.org/article/Hopfield_netwo
 
 Example Hopfield network showing the neuron grid and weight matrix. The interaction box displays the current energy value of the network.
 
-To get a feel for how Hopfield networks work, try the `Hopfield patterns` simulation in the simulations folder (`Simulations > Associative memory > Hopfield patterns`).
+To get a feel for how Hopfield networks work, try `Simulations > Associative memory > Hopfield patterns`.
 
 ## Structure
 
@@ -38,7 +38,7 @@ The network is fully interconnected with no self-connections. Hopfield networks 
   - **Synchronous:** All neurons update simultaneously. Does not depend on update order but can produce oscillations.
   - **Sequential:** Neurons update one at a time in a fixed sequence. More stable than synchronous.
   - **Stochastic:** A single randomly chosen neuron is updated on each iteration. This is the traditional Hopfield approach and relates to Boltzmann machines.
-- **Learning rate:** Controls how quickly the network learns new patterns when training. In classical Hopfield networks, this is typically set to `1/N` where `N` is the number of patterns to be stored. This normalizes the weight contributions so that the weight matrix becomes the average of the outer products of all training patterns, helping to maintain the network's theoretical capacity of approximately `0.15 * N` patterns for a network with `N` neurons.
+- **Learning rate:** Controls how quickly the network learns new patterns when training. In classical Hopfield networks, this is typically set to $$1/N$$ where $$N$$ is the number of patterns to be stored. This normalizes the weight contributions so that the weight matrix becomes the average of the outer products of all training patterns, helping to maintain the network's theoretical capacity of approximately `0.15 * N` patterns for a network with `N` neurons.
 
 ## Training
 
@@ -64,7 +64,7 @@ The matrix plot shows pairwise correlations between all training patterns (see [
 
 In classical Hopfield networks, training typically uses a single iteration. The Hebbian learning rule updates all weights once based on the outer product of each pattern with itself. However, you can train for multiple iterations if desired, though this is non-standard.
 
-The learning rate can be set to `1/N` where `N` is the number of patterns to be stored. This normalizes the weight contributions and helps prevent weight saturation. With this learning rate, the weight matrix becomes the average of the outer products of all training patterns. This is the standard formulation in Hopfield network theory and helps maintain the network's capacity, which is approximately `0.15 * N` patterns for a network with `N` neurons.
+The learning rate can be set to $$1/N$$ where $$N$$ is the number of patterns to be stored. This normalizes the weight contributions and helps prevent weight saturation. With this learning rate, the weight matrix becomes the average of the outer products of all training patterns. This is the standard formulation in Hopfield network theory and helps maintain the network's capacity, which is approximately `0.15 * N` patterns for a network with `N` neurons.
 
 ## Right Click Menu
 
@@ -72,9 +72,9 @@ Common right-click items are described on the [subnetwork](.) page.
 
 - **Add current pattern to training data:** Add the current pattern to the training dataset.
 - **Train on current pattern...:** Opens a dialog to train the network on the current pattern for a specified number of iterations.
-- **Train once on current pattern:** Train the Hopfield network using the Hebbian rule to learn the current pattern of activity for one iteration. Keyboard shortcut: `T`
+- **Train once on current pattern:** Train the Hopfield network using the Hebbian rule to learn the current pattern of activity for one iteration. Keyboard shortcut: <kbd>t</kbd>
 - **Train...:** Opens the training dialog to edit and train the Hopfield network.
-- **Randomize:** Randomize the synaptic weights symmetrically. Keyboard shortcut: `R`. Uses the Hopfield network's built-in weight randomizer (configurable in the network's properties), not the default weight randomizer from network preferences.
+- **Randomize:** Randomize the synaptic weights symmetrically. Keyboard shortcut: <kbd>r</kbd>. Uses the Hopfield network's built-in weight randomizer (configurable in the network's properties), not the default weight randomizer from network preferences.
 
 ## Continuous Hopfield Networks
 

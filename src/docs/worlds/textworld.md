@@ -12,7 +12,7 @@ Text World transforms text into numbers and numbers into text, primarily for mod
 
 The component uses [token embeddings](https://en.wikipedia.org/wiki/Word_embedding) that associate text tokens with vector representations, which can be coupled to neural networks and other components via [couplings](../workspace/couplings).
 
-To see Text World in use, try `Simulations > Language > Tiny language model` or `Simulations > Language > (Beta) Pretrained language model (LFM2.5)`.
+To see Text World in use, try the language model simulations in `Simulations > Language`.
 
 <img src="/assets/images/textWorld.png" alt="Text World" style="width:500px;"/>
 

@@ -12,7 +12,7 @@ ImageWorld is a tool designed for managing sets of images and using them as inpu
 
 The component can be used to model visual processing, for example retinal processing, or machine learning vision applications. Image World includes powerful drawing tools with configurable brushes, colors, and smoothing options, making it suitable for both handcrafted image creation and imported image processing.
 
-To get a quick sense of how Image World works, try `Simulations > Vision > Simple drawings (10 x 10)`. `Simulations > Feature demos > Image World` has two more: `Image pipelines` runs several pipelines on one image and compares their outputs, and `Images in and out` uses one Image World as input to a network and another to display its output.
+To get a quick sense of how Image World works, try `Simulations > Vision > Simple drawings (10 x 10)`. `Simulations > Feature demos > Image World` has two more: the `Image pipelines`{: .sim} simulation runs several pipelines on one image and compares their outputs, and the `Images in and out`{: .sim} simulation uses one Image World as input to a network and another to display its output.
 
 # Interface Layout
 
@@ -23,13 +23,13 @@ Image World has two toolbars:
 
 # Pipelines and Couplings
 
-Each image in an image album has a raw form that can be viewed by selecting the `Unfiltered` pipeline. One or more pipelines can be added to process the raw image. These pipelines consist of a sequence of operations (resize, grayscale conversion, threshold, edge detection, etc.) that transform the image to a specific resolution and format. Pipelines are named in a way that indicates what they do, e.g. `Gray 100x100`, `Color 100x100`, or `Threshold 10x10`. This image gives a sense of how it works:
+Each image in an image album has a raw form that can be viewed by selecting the Unfiltered pipeline. One or more pipelines can be added to process the raw image. These pipelines consist of a sequence of operations (resize, grayscale conversion, threshold, edge detection, etc.) that transform the image to a specific resolution and format. Pipelines are named in a way that indicates what they do, e.g. `Gray 100x100`, `Color 100x100`, or `Threshold 10x10`. This image gives a sense of how it works:
 
 <img src="/assets/images/imageWorldFilters.png" alt="Filters" style="width:300px;"/>
 
 The purpose of these pipelines is to allow the image to be [coupled](../workspace/couplings) to a [neuron array](../network/arraysMatrices) or [neuron collection](../network/neuroncollections) with the appropriate number of neurons.
 
-The **Pipelines** dropdown box in the top toolbar can be used to view one of the pipelines and see its impact on the raw image, or to view the unfiltered image. Regardless of which pipeline you are viewing, all remain active, and thus one image can be coupled to a network in multiple ways simultaneously. The output dimensions of the currently selected pipeline are displayed in the bottom toolbar (e.g., "100×100").
+The *Pipelines* dropdown box in the top toolbar can be used to view one of the pipelines and see its impact on the raw image, or to view the unfiltered image. Regardless of which pipeline you are viewing, all remain active, and thus one image can be coupled to a network in multiple ways simultaneously. The output dimensions of the currently selected pipeline are displayed in the bottom toolbar (e.g., "100×100").
 
 Here are a few different pipelines applied to an unfiltered example image:
 
@@ -45,9 +45,9 @@ Here are a few different pipelines applied to an unfiltered example image:
 Image World maintains an image album, a collection of images that you can navigate through. The bottom toolbar displays the current frame counter (e.g., "1/5" means you're viewing the first of five images), the output dimensions of the current pipeline (e.g., "100×100"), and provides navigation controls:
 
 - **Delete image (-)**: Remove the current image from the album
-- **Previous image**: Move to the previous image in the album (keyboard shortcut: **A**)
-- **Next image**: Move to the next image in the album (keyboard shortcut: **D**)  
-- **Take snapshot (camera icon)**: Add a copy of the current image to the album (keyboard shortcut: **S**)
+- **Previous image**: Move to the previous image in the album (keyboard shortcut: <kbd>a</kbd>)
+- **Next image**: Move to the next image in the album (keyboard shortcut: <kbd>d</kbd>)  
+- **Take snapshot (camera icon)**: Add a copy of the current image to the album (keyboard shortcut: <kbd>s</kbd>)
 
 The output dimensions display shows the size of the processed image from the currently selected pipeline. Hovering over it displays a tooltip with the full dimensions.
 
@@ -72,9 +72,9 @@ The color picker button in the top toolbar displays the current pen color as a s
 - White, Black, Red, Blue, Green, Yellow
 - Cyan, Magenta, Orange, Pink, Gray, Dark Gray
 
-**Custom Color**: Click the "Custom..." button at the bottom of the popup to open a full color chooser dialog where you can select any RGB color.
+**Custom Color**: Click the `Custom...` button at the bottom of the popup to open a full color chooser dialog where you can select any RGB color.
 
-**Tip**: Hold **Shift** while drawing to use the inverted color (e.g., black when white is selected).
+**Tip**: Hold <kbd>Shift</kbd> while drawing to use the inverted color (e.g., black when white is selected).
 
 ## Brush Settings
 
@@ -103,8 +103,8 @@ The popup automatically closes when it loses focus, allowing you to quickly adju
 
 ## Edit Menu
 
-- **Undo**: Undo the last image or album edit (Cmd/Ctrl-Z)
-- **Redo**: Redo the last undone edit (Cmd/Ctrl-Y or Cmd/Ctrl-Shift-Z)
+- **Undo**: Undo the last image or album edit (<kbd>Cmd/Ctrl+Z</kbd>)
+- **Redo**: Redo the last undone edit (<kbd>Cmd/Ctrl+Y</kbd> or <kbd>Cmd/Ctrl+Shift+Z</kbd>)
 - **Copy**: Copy the current displayed image to the system clipboard
 - **Paste**: Paste an image from the system clipboard into the Image World as a new image
 - **Reset canvas...**: Remove all images from the album and create a new blank canvas. You'll be prompted to specify the width and height for the new canvas.

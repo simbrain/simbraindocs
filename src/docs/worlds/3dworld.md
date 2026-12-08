@@ -7,7 +7,7 @@ nav_order: 56
 
 # 3D World
 
-`View3DSensor` provides first-person 3D rendering of an OdorWorld scene from an agent-centered viewpoint using classic [ray casting](https://en.wikipedia.org/wiki/Ray_casting). It is not a separate Simbrain world component. It is a sensor in [Odor World](odorworld) that exposes image-like outputs for coupling. The sensor also renders a configurable wall and sky and so it packs a 3d environment into a single sensor. Shown below is a sensor output showing the first-person image brightness values coupled to an [Image world](imageworld).
+View3DSensor provides first-person 3D rendering of an OdorWorld scene from an agent-centered viewpoint using classic [ray casting](https://en.wikipedia.org/wiki/Ray_casting). It is not a separate Simbrain world component. It is a sensor in [Odor World](odorworld) that exposes image-like outputs for coupling. The sensor also renders a configurable wall and sky and so it packs a 3d environment into a single sensor. Shown below is a sensor output showing the first-person image brightness values coupled to an [Image world](imageworld).
 
 ![3D View Sensor rendering example](/assets/images/threedsensor.png)
 
@@ -17,7 +17,7 @@ This approach allows for 3d simulations without a heavyweight 3d library, which 
 
 Conceptually, the sensor asks: if the camera were at this location, facing this heading, with this field of view, what would it see? It then uses [ray casting](https://en.wikipedia.org/wiki/Ray_casting) in the 2D world to estimate visible walls, floor, and sprites and reconstruct a first-person image from that point of view. Internally this is rendered as a [buffered image](https://docs.oracle.com/javase/8/docs/api/java/awt/image/BufferedImage.html) with [RGBA channels](https://en.wikipedia.org/wiki/RGBA_color_model).
 
-To get a feel for how this works, try `Simulations > Feature demos > Image World > Image pipelines`, or `Simulations > Vision > 3D object recognition` or `3D navigation and lateral inhibition`.
+To get a feel for how this works, try `Simulations > Feature demos > Image World > Image pipelines`, or the 3D simulations in `Simulations > Vision`.
 
 ## Sensor Parameters
 
@@ -43,13 +43,13 @@ It also supports the common relative-location sensor properties from OdorWorld:
 
 ## Coupling Outputs
 
-`View3DSensor` can produce:
+View3DSensor can produce:
 
 - **Brightness** (default visible producer): Per-pixel grayscale intensity computed from the rendered image
 - **Red:** Per-pixel red channel values from the rendered image
 - **Green:** Per-pixel green channel values from the rendered image
 - **Blue:** Per-pixel blue channel values from the rendered image
 
-Each output is a flattened array of size `Width * Height`. 
+Each output is a flattened array of size width × height. 
 
-For grid-style neuron arrays or collections, dimensions should match the sensor output shape to get reasonable output. For example, a `10 x 10` sensor output (`Width=10`, `Height=10`) should be coupled to a `100`-neuron square array.
+For grid-style neuron arrays or collections, dimensions should match the sensor output shape to get reasonable output. For example, a 10×10 sensor output (Width 10, Height 10) should be coupled to a 100-neuron square array.

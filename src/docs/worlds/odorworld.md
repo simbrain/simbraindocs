@@ -10,13 +10,13 @@ nav_order: 55
 
 The Odor World component is used to simulate a creature in a two-dimensional world. It provides a way to study the embodiment of a neural network in a physical environment, a kind of platform or test-bed for modeling embodied agents controlled by neural networks.
 
-The Simbrain odor world consists of a [tile map](tilemaps), and one or more entities (agents and objects). The entities can be equipped with sensors and effectors and thus coupled to neural networks and other workspace components. To move an entity select and use the arrow keys or `WASD` on your keyboard to move the selected entity around the map.
+The Simbrain odor world consists of a [tile map](tilemaps), and one or more entities (agents and objects). The entities can be equipped with sensors and effectors and thus coupled to neural networks and other workspace components. To move an entity select and use the arrow keys or <kbd>w</kbd> <kbd>a</kbd> <kbd>s</kbd> <kbd>d</kbd> on your keyboard to move the selected entity around the map.
 
 <img src="/assets/images/odorWorld.gif" style="width:200px;"/>
 
 # Agents and Objects
 
-Objects that appears in the Odor World window are `odor world entities` with properties that can be set in the entity dialog (which appears when you double click on the object, or right click on it and select `Edit entity...`). That dialog gives a sense of what is possible with Odor World objects. Objects can be dragged around. They have velocity properties which can also be set so that they can be made to translate (move along straight line paths) at every iteration. Since the world wraps around by default, these objects will continually move through the world. 
+Objects that appears in the Odor World window are odor world entities with properties that can be set in the entity dialog (which appears when you double click on the object, or right click on it and select `Edit entity...`). That dialog gives a sense of what is possible with Odor World objects. Objects can be dragged around. They have velocity properties which can also be set so that they can be made to translate (move along straight line paths) at every iteration. Since the world wraps around by default, these objects will continually move through the world. 
 
 Odor world entities can be coupled to other Simbrain components, in particular neural networks. Some are more like agents (like mice, people, etc.), some are more like objects, but they can all be edited in the same way.
 
@@ -41,12 +41,12 @@ The Main tab of the entity dialog includes general settings for the selected ent
 - **Enable sensors**: Enables or disables the entity's sensors. See [Sensors and Effectors](sensorseffectors).
 - **Show sensors / effectors**: Shows or hides the entity's sensor and effector nodes in the world view. 
 - **Show trail**: Shows or hides the path the entity has traveled. Especially useful for braitenberg simulations to study meandering paths.
-- **Draw trail without running workspace**: Continues drawing the trail even when the workspace is not running. This field is enabled when **Show trail** is on.
+- **Draw trail without running workspace**: Continues drawing the trail even when the workspace is not running. This field is enabled when *Show trail* is on.
 - **Distance per animation frame**: (This field is only shown for entity types that use animated sprites). Controls how far an animated sprite must move before advancing to the next animation frame. Lower values make the animation cycle more quickly as the entity moves, while higher values make the animation cycle more slowly. How this looks also depends on system performance and workspace update speed. On a fast system, an entity can move and animate quickly enough that frame changes are harder to see.
 
 ## Resizing Entities
 
-Hold Alt (Option on macOS) while an entity is selected to show resize handles at its corners. Drag a handle to scale the entity about its center. Every selected entity is scaled by the same ratio. The scale snaps to native size near 1, and to quarter steps when Shift is held. Double-click a handle to return to native size. To show the handles without holding Alt, check **Always show resize handles** in the global preferences.
+Hold Alt (Option on macOS) while an entity is selected to show resize handles at its corners. Drag a handle to scale the entity about its center. Every selected entity is scaled by the same ratio. The scale snaps to native size near 1, and to quarter steps when Shift is held. Double-click a handle to return to native size. To show the handles without holding Alt, check *Always show resize handles* in the global preferences.
 
 ## Smell Sources and Stimulus Vectors
 
@@ -103,14 +103,14 @@ Each odor world also has local properties that can be set via `File > Properties
 - **Export to xml**: Export this odor world to a file
 - **Rename**: Rename this world
 - **Load tile map**: Replace the current tile map with one loaded from a Tiled (.tmx) file
-- **Properties**: Set [world properties](#world-properties) for this odor world (Cmd/Ctrl-,)
+- **Properties**: Set [world properties](#world-properties) for this odor world (<kbd>Cmd/Ctrl+,</kbd>)
 - **Close**: Close this odor world
 
 ## Edit Menu
 
-- **Select all**: Select all entities (Cmd/Ctrl-A)
-- **Delete selected entities**: Delete the selected entities (Backspace or Delete)
-- **Edit entity**: Edit the first selected entity (Cmd/Ctrl-E)
+- **Select all**: Select all entities (<kbd>Cmd/Ctrl+A</kbd>)
+- **Delete selected entities**: Delete the selected entities (<kbd>Backspace</kbd> or <kbd>Delete</kbd>)
+- **Edit entity**: Edit the first selected entity (<kbd>Cmd/Ctrl+E</kbd>)
 - **Add tile**: Set the tile at the last clicked position on the selected layer
 - **Fill layer**: Fill every cell of the selected layer with one tile
 - **Choose layer**: Submenu for choosing the layer that tile edits apply to
@@ -121,21 +121,21 @@ Each odor world also has local properties that can be set via `File > Properties
 
 ## Insert Menu
 
-- **Add agent**: Add an entity with default sensors and effectors, a mouse by default (Cmd/Ctrl-P)
-- **Add entity**: Add an entity, cheese by default (P)
+- **Add agent**: Add an entity with default sensors and effectors, a mouse by default (<kbd>Cmd/Ctrl+P</kbd>)
+- **Add entity**: Add an entity, cheese by default (<kbd>p</kbd>)
 - **Add maze...**: Lay a new [maze](gridmovement#mazes) over the world, resizing the tile map to fit
 
 ## View Menu
 
-- **Zoom in** (Cmd/Ctrl-Plus) and **Zoom out** (Cmd/Ctrl-Minus)
-- **Reset zoom**: Show entities at their original size in pixels (Cmd/Ctrl-0)
-- **Auto-zoom**: Keep the whole world in view (Cmd/Ctrl-Shift-0)
-- **Show trails**: Show or hide the trail behind every entity (T)
+- **Zoom in** (<kbd>Cmd/Ctrl++</kbd>) and **Zoom out** (<kbd>Cmd/Ctrl+-</kbd>)
+- **Reset zoom**: Show entities at their original size in pixels (<kbd>Cmd/Ctrl+0</kbd>)
+- **Auto-zoom**: Keep the whole world in view (<kbd>Cmd/Ctrl+Shift+0</kbd>)
+- **Show trails**: Show or hide the trail behind every entity (<kbd>t</kbd>)
 - **Toolbar**: Show or hide the toolbar
 
 ## Context Menus
 
-Right-clicking an empty part of the world shows Add agent, Add entity, the tile and layer items from the Edit menu, and Properties.
+Right-clicking an empty part of the world shows `Add agent`, `Add entity`, the tile and layer items from the `Edit` menu, and `Properties`.
 
 Right-clicking an entity shows:
 

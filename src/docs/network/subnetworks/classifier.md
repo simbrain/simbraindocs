@@ -62,7 +62,7 @@ To train the classifier:
 
 1. Edit training data in the data tables as needed
 2. Adjust classifier parameters in the properties panel
-3. Click "Train" to fit the model to the current training data
+3. Click `Train` to fit the model to the current training data
 4. Monitor training and testing statistics for performance
 
 ## Testing Workflow

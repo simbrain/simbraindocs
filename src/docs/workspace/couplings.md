@@ -39,7 +39,7 @@ When coupling to a neuron or neuron array, choose the consumer based on whether 
 
 Components can have hundreds of potential attributes (consider every property of every neuron and synapse in a network), so only a subset is shown in the coupling manager and context menus by default.
 
-To change which attributes are shown, press **Set visibility** under the producer or consumer list in the coupling manager. This opens a dialog where you can check or uncheck attributes for the selected component. As you toggle visibility, attributes appear and disappear in the producer and consumer lists.
+To change which attributes are shown, press `Set visibility` under the producer or consumer list in the coupling manager. This opens a dialog where you can check or uncheck attributes for the selected component. As you toggle visibility, attributes appear and disappear in the producer and consumer lists.
 
 # Coupling Types
 

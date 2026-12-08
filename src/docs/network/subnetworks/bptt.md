@@ -11,7 +11,7 @@ nav_order: 25
 
 A backprop through time (BPTT) network is a recurrent network trained with [backpropagation through time](https://en.wikipedia.org/wiki/Backpropagation_through_time). It is a three-layer feed-forward network with a weight matrix from the hidden layer back to itself, so the hidden layer carries information from one time step to the next.
 
-To get a feel for this, use `Simulations > Backprop > Remember one symbol (BPTT)` or `Pattern generator (BPTT)`. These are beta simulations, so first enable **Show beta simulations** in [workspace preferences](../../workspace/preferences).
+To get a feel for this, use the two BPTT simulations in `Simulations > Backprop`. These are beta simulations, so first enable *Show beta simulations* in [workspace preferences](../../workspace/preferences).
 
 BPTT is closely related to the [simple recurrent network](simpleRecurrentNetwork) (SRN). An SRN treats the previous hidden state as a fixed input, so its error signal only reaches back one step. BPTT unrolls the network over several time steps and passes the error back through all of them, summing the updates to the recurrent weights across steps. Having both lets you compare the approximation with what it approximates.
 

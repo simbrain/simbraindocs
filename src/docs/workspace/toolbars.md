@@ -18,7 +18,7 @@ The main toolbar provides quick access to common workspace operations. Buttons a
 ## Update Controls
 
 - **Iterate**: Updates the workspace once (single step). Same as pressing the spacebar.
-- **Run/Stop**: Toggle button that runs the workspace continuously until clicked again. Changes between "Run" and "Stop" states.
+- **Run/Stop**: Toggle button that runs the workspace continuously until clicked again. Changes between `Run` and `Stop` states.
 
 ## Coupling
 

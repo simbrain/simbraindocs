@@ -41,7 +41,7 @@ To customize how the workspace updates, go to `File > Edit update sequence...`. 
 
 ### Available Update Actions
 
-The Add button shows these predefined actions:
+The `Add` button shows these predefined actions:
 
 - **Update all components and couplings**: The default buffered update action (described above)
 - **Update Component**: Updates a single component. One action appears for each component in the workspace.

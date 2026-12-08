@@ -25,7 +25,7 @@ This can be done the standard ways described in the [couplings](../workspace/cou
 
 Some plots take vector couplings, some scalar, some both.
 
-Most of the charts are based on the JFreeChart library.
+Most of the charts are based on the [JFreeChart](https://www.jfree.org/jfreechart/) library.
 
 # Plot Couplings
 
@@ -41,7 +41,7 @@ Time series, recurrence, raster, projection, and heat map charts can be zoomed a
 
 - Scroll to zoom around the pointer
 - Drag a rectangle to zoom to it
-- Cmd/Ctrl-drag to pan
+- <kbd>Cmd/Ctrl</kbd>+drag to pan
 - Use the zoom in, zoom out, and reset buttons in the toolbar. Reset returns to automatic bounds.
 
 ## Values Hidden When Zoomed Out
@@ -62,7 +62,7 @@ Colors used for series across charts are set in [plot preferences](plotPreferenc
 
 ## JFreeChart Right-Click Menu
 
-These are commands that are available by right-clicking in most Simbrain charts (except Pixel Plot). They are based on built-in functions associated with **JFreeChart**.
+These are commands that are available by right-clicking in most Simbrain charts (except Pixel Plot). They are based on built-in functions associated with JFreeChart.
 
 - **Copy**: Copy the plot.
 - **Save As**: Save the current plot as a `.png` file.

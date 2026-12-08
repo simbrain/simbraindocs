@@ -9,7 +9,7 @@ nav_order: 20
 
 # NPC Behaviors
 
-NPC behaviors are programmatic movement rules for [Odor World](odorworld) entities. They are configured in an entity's Behavior tab and run once per workspace update. A behavior writes movement commands for the entity, so it can be used to create autonomous agents without building a neural controller for every moving object.
+NPC behaviors are programmatic movement rules for [Odor World](odorworld) entities. They are configured in an entity's `Behavior` tab and run once per workspace update. A behavior writes movement commands for the entity, so it can be used to create autonomous agents without building a neural controller for every moving object.
 
 These are examples of classic AI [steering behaviors](https://www.red3d.com/cwr/steer/gdc99/). Pursue and Evade are also related to the broader [pursuit-evasion](https://en.wikipedia.org/wiki/Pursuit%E2%80%93evasion) problem.
 
@@ -65,6 +65,6 @@ Wander produces coherent random motion. The entity maintains a desired heading t
 
 ## Steering Debug
 
-When **Show steering debug** is enabled, Odor World draws the behavior's candidate directions and obstacle checks around the entity. This makes it easier to tune parameters such as vision range, feeler length, obstacle avoidance weight, and num rays.
+When *Show steering debug* is enabled, Odor World draws the behavior's candidate directions and obstacle checks around the entity. This makes it easier to tune parameters such as vision range, feeler length, obstacle avoidance weight, and num rays.
 
 If an entity gets stuck, the steering logic temporarily samples more candidate directions and adds a small angular offset to help it escape.

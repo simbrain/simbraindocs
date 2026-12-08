@@ -15,7 +15,7 @@ In Simbrain, decay functions are used in [odor world](../worlds/odorworld) for m
 
 ## How Decay Functions Work
 
-All decay functions are symmetric around the peak distance. The function reaches its maximum value (scaled by base multiplier) at the peak distance, then decays symmetrically on both sides until reaching 0 at a distance of `dispersion` from the peak.
+All decay functions are symmetric around the peak distance. The function reaches its maximum value (scaled by base multiplier) at the peak distance, then decays symmetrically on both sides until reaching 0 at a distance of dispersion from the peak.
 
 The function evaluates at any distance value (including negative distances, though this does not occur in practice). When peak distance is non-zero, the function creates symmetric shapes centered at the peak: a plateau (step), a triangle (linear), an exponential tent, or a bell curve (Gaussian).
 
@@ -38,22 +38,22 @@ All decay functions in Simbrain share the following parameters:
 
 ## Step Decay Function
 
-The Step Decay function maintains full strength within a radius around the peak, then drops to zero. This makes it useful for modeling binary influence zones where an object either has full effect or no effect at all. The function returns 1.0 for distances within `dispersion` of the peak distance (i.e., from `peakDistance - dispersion` to `peakDistance + dispersion`) and returns 0.0 beyond that range, with no gradual falloff in between. When peak distance equals dispersion, this creates a plateau from 0 to `2 * dispersion`.
+The Step Decay function maintains full strength within a radius around the peak, then drops to zero. This makes it useful for modeling binary influence zones where an object either has full effect or no effect at all. The function returns 1.0 for distances within dispersion of the peak distance (from peak distance − dispersion to peak distance + dispersion) and returns 0.0 beyond that range, with no gradual falloff in between. When peak distance equals dispersion, this creates a plateau from 0 to `2 * dispersion`.
 
 ## Linear Decay Function
 
-The Linear Decay function decreases linearly from its peak to zero across the dispersion radius. It is often used when a smooth, predictable drop-off in strength is desired. The function reaches its maximum value at peakDistance, then falls off linearly to 0 at both `peakDistance - dispersion` and `peakDistance + dispersion`, creating a triangular shape when peak distance is non-zero. This linear relationship makes it easy to visualize and compute.
+The Linear Decay function decreases linearly from its peak to zero across the dispersion radius. It is often used when a smooth, predictable drop-off in strength is desired. The function reaches its maximum value at peakDistance, then falls off linearly to 0 at both peak distance − dispersion and peak distance + dispersion, creating a triangular shape when peak distance is non-zero. This linear relationship makes it easy to visualize and compute.
 
 For a desired slope m (negative), set dispersion to `-1 / m`.
 
 ## Exponential Decay Function
 
-The Exponential Decay exhibits a characteristic exponential falloff pattern, truncated at dispersion. The function reaches its maximum value at peakDistance and decreases exponentially, reaching 0 at both `peakDistance - dispersion` and `peakDistance + dispersion`. When peak distance is non-zero, the symmetric exponential decay on both sides creates a tent-like shape with curved sides.
+The Exponential Decay exhibits a characteristic exponential falloff pattern, truncated at dispersion. The function reaches its maximum value at peakDistance and decreases exponentially, reaching 0 at both peak distance − dispersion and peak distance + dispersion. When peak distance is non-zero, the symmetric exponential decay on both sides creates a tent-like shape with curved sides.
 
-For a desired decay rate lambda, set dispersion to `5.0 / lambda`.
+For a desired decay rate lambda, set dispersion to $$5/\lambda$$.
 
 ## Gaussian Decay Function
 
 The Gaussian Decay function models influence using a bell curve, making it ideal for simulating natural falloff patterns such as those found in biology or physics. The function creates a symmetric bell curve centered at peakDistance with smooth, continuous decay within the dispersion range, then truncates to 0 beyond that range.
 
-For a desired standard deviation σ, set dispersion to `2 * σ`. At distance peakDistance + dispersion, the scaling factor is approximately 0.135 (13.5% of peak). At distance peakDistance + dispersion/2 (1 standard deviation), the scaling factor is approximately 0.606 (60.6% of peak).
+For a desired standard deviation σ, set dispersion to $$2\sigma$$. At distance peakDistance + dispersion, the scaling factor is approximately 0.135 (13.5% of peak). At distance peakDistance + dispersion/2 (1 standard deviation), the scaling factor is approximately 0.606 (60.6% of peak).

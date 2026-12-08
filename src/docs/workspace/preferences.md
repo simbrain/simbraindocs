@@ -8,7 +8,7 @@ nav_order: 40
 
 # Simbrain Preferences
 
-Workspace preferences can be accessed from File > Preferences > Workspace preferences... These preferences control default behaviors and settings for the Simbrain workspace.
+Workspace preferences can be accessed from `File > Preferences > Workspace preferences...`. These preferences control default behaviors and settings for the Simbrain workspace.
 
 ## Workspace Preferences
 
@@ -18,7 +18,7 @@ These preferences are accessible through the workspace preferences dialog:
 
 - **Repaint rate limit (fps)**: Fastest rate at which running simulations repaint. Faster update loops continue at full speed without repainting every update, while manual stepping and slower simulations still repaint on every update.
 
-- **Show beta simulations**: When enabled, beta simulations are shown in the Simulations menu with "(beta)" appended to their name. Beta simulations are works in progress that may be incomplete or unstable.
+- **Show beta simulations**: When enabled, beta simulations are shown in the `Simulations` menu with "(beta)" appended to their name. Beta simulations are works in progress that may be incomplete or unstable.
 
 - **Show info dock by default**: When enabled, the simulation info panel will be shown by default when opening Simbrain or simulations.
 
@@ -34,4 +34,4 @@ These preferences are accessible through the workspace preferences dialog:
 
 ## Network Preferences
 
-Network-specific preferences (such as display colors, default neuron types, etc.) can be accessed from File > Preferences > Network preferences... See the [Network documentation](../network/) for details.
+Network-specific preferences (such as display colors, default neuron types, etc.) can be accessed from `File > Preferences > Network preferences...`. See the [Network documentation](../network/) for details.

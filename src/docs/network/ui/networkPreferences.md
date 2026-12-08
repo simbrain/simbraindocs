@@ -11,7 +11,7 @@ nav_order: 20
 
 <img src="/assets/images/networkPreferences.png" alt="Network Preferences" style="width:300px;"/>
 
-The Network Preferences dialog can be opened from `File > Preferences > Network preferences...` in the Simbrain desktop, or by pressing Cmd/Ctrl-, in a network window. These preferences are global settings that apply to all networks in the Simbrain workspace.
+The Network Preferences dialog can be opened from `File > Preferences > Network preferences...` in the Simbrain desktop, or by pressing <kbd>Cmd/Ctrl+,</kbd> in a network window. These preferences are global settings that apply to all networks in the Simbrain workspace.
 
 ## Colors
 

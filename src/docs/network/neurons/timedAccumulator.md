@@ -33,7 +33,7 @@ The neuron updates its state in discrete time steps. During each time step, the 
 The update rule for the neuron is as follows:
 
 1. If the neuron is in the refractory period, it cannot spike and will return without any change.
-2. If the neuron spikes spontaneously (with probability `baseProb`), the activation is set to 1, and it spikes.
+2. If the neuron spikes spontaneously (with the probability set by Spike prob.), the activation is set to 1, and it spikes.
 3. If the neuron does not spike spontaneously, it checks each synapse's softmax probability to determine if it should spike based on the incoming synapse strength and the softmax probability.
 4. The spike probability for each synapse is given by:
 

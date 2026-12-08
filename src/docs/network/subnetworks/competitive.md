@@ -75,9 +75,9 @@ Common right-click items are described on the [subnetwork](.) page.
 
 - **Add current pattern to training data:** Add the current input pattern to the training dataset.
 - **Train on current pattern...:** Opens a dialog to train the network on the current input pattern for a specified number of iterations.
-- **Train once on current pattern:** Train the network for one iteration on the current input pattern. Keyboard shortcut: `T`
+- **Train once on current pattern:** Train the network for one iteration on the current input pattern. Keyboard shortcut: <kbd>t</kbd>
 - **Train...:** Opens the training dialog to edit and train the competitive network.
-- **Randomize:** Randomize synapses connected to the competitive layer. Keyboard shortcut: `R`
+- **Randomize:** Randomize synapses connected to the competitive layer. Keyboard shortcut: <kbd>r</kbd>
 
 ## References
 

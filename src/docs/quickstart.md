@@ -13,9 +13,9 @@ If you are going to invest time in learning one thing, we suggest the [keyboard 
 
 ## Info Panels and Hints
 
-When you first launch Simbrain, hints suggest where to start, such as running a simulation and following the Activities section of its guide. Check Do not show again to hide it for good. To see hidden hints again, use `File > Reset hints`.
+When you first launch Simbrain, hints suggest where to start, such as running a simulation and following the Activities section of its guide. Check *Do not show again* to hide it for good. To see hidden hints again, use `File > Reset hints`.
 
-Many simulations include **sidebar info panels** that explain what the simulation demonstrates and how to interact with it. These panels appear on the side of the workspace and contain helpful documentation specific to each simulation. You can:
+Many simulations include sidebar info panels that explain what the simulation demonstrates and how to interact with it. These panels appear on the side of the workspace and contain helpful documentation specific to each simulation. You can:
 - Toggle the info panel visibility using `View > Show/hide info panel` or the info panel button in the toolbar
 - Control whether info panels appear by default in `File > Preferences > Workspace preferences > Show info dock by default`
 
@@ -27,39 +27,39 @@ Most of these operations require a [network](network/) window to be in focus (cl
 
 ### Creating and selecting objects
 
-- Press **P** to add [neurons](network/neurons/) one at a time. They appear where you last clicked.
-- Press **N** (capital) and enter a number to add multiple neurons at once via dialog.
-- Press **n** (lowercase) to select all neurons. Selected objects show green halos.
-- Press **w** to select all [weights](network/synapses/) (synapses).
-- Press **a** to select all objects (neurons and weights).
+- Press <kbd>p</kbd> to add [neurons](network/neurons/) one at a time. They appear where you last clicked.
+- Use `Insert > Add neurons...` to add multiple neurons at once via dialog.
+- Press <kbd>n</kbd> to select all neurons. Selected objects show green halos.
+- Press <kbd>w</kbd> to select all [weights](network/synapses/) (synapses).
+- Press <kbd>a</kbd> to select all objects (neurons and weights).
 - Use the mouse to lasso around objects to select them.
 
 ### Modifying objects
 
-- Press **r** to [randomize](utilities/randomizers) selected objects. Try this several times to see different random values. Note: Some subnetworks (like Hopfield) use their own built-in randomizers instead of the default network preference randomizers.
-- Press **arrow keys** (up/right to increment, down/left to decrement) to adjust activation values of selected neurons and synapse strengths.
-- Press **c** to clear selected neuron activations (set to zero). For weights, use **Shift-C**.
-- Press **Shift-F** to toggle [clamping](network/neurons/#clamping) on selected neurons. Clamped neurons don't update.
-- **Cmd/Ctrl-C** to copy, **Cmd/Ctrl-V** to paste, **Cmd/Ctrl-D** to duplicate.
-- **Delete** or **Backspace** to delete selected objects.
+- Press <kbd>r</kbd> to [randomize](utilities/randomizers) selected objects. Try this several times to see different random values. Some subnetworks (like Hopfield) use their own built-in randomizers instead of the default network preference randomizers.
+- Press the arrow keys (up or right to increment, down or left to decrement) to adjust activation values of selected neurons and synapse strengths.
+- Press <kbd>c</kbd> to clear selected neuron activations (set to zero). For weights, use <kbd>Shift+C</kbd>.
+- Press <kbd>Shift+F</kbd> to toggle [clamping](network/neurons/#clamping) on selected neurons. Clamped neurons don't update.
+- <kbd>Cmd/Ctrl+C</kbd> to copy, <kbd>Cmd/Ctrl+V</kbd> to paste, <kbd>Cmd/Ctrl+D</kbd> to duplicate.
+- Press <kbd>Delete</kbd> or <kbd>Backspace</kbd> to delete selected objects.
 
 ### Connecting neurons: the "1-2 and 1-3 tricks"
 
 This is one of the most useful techniques in Simbrain for quickly building networks. See [Building Basics](network/buildingBasics#quick-connect-1-2-and-1-3-tricks) for details. The basic workflow:
 
 1. Select one or more source neurons
-2. Press **1** to designate them as sources (red halos appear)
+2. Press <kbd>1</kbd> to designate them as sources (red halos appear)
 3. Select one or more target neurons
-4. Press **2** to connect all sources to all targets
-5. Press **Escape** to clear source designations when done
+4. Press <kbd>2</kbd> to connect all sources to all targets
+5. Press <kbd>Esc</kbd> to clear source designations when done
 
-**Quick recurrent network:** To create a fully connected recurrent network, press **n** to select all neurons, then **1**, then **2**. This connects all neurons to all others (including themselves). Try it with 9 neurons: press **N** to create them, then **n → 1 → 2**, then **w → r** to randomize weights and **n → r** to randomize activations. Press **spacebar** repeatedly to see the dynamics.
+To create a fully connected recurrent network, press <kbd>n</kbd> to select all neurons, then <kbd>1</kbd>, then <kbd>2</kbd>. This connects all neurons to all others (including themselves). Try it with 9 neurons: create them with `Insert > Add neurons...`, press <kbd>n</kbd>, <kbd>1</kbd>, <kbd>2</kbd>, then <kbd>w</kbd>, <kbd>r</kbd> to randomize weights and <kbd>n</kbd>, <kbd>r</kbd> to randomize activations. Press <kbd>Space</kbd> repeatedly to see the dynamics.
 
 ### Running networks
 
-- Press **spacebar** to iterate the network once (single step).
-- Use the play button to run continuously. Press stop or **Escape** to halt.
-- Press **k** to clear all neuron activations. This is useful combined with randomization: `k → r`
+- Press <kbd>Space</kbd> to iterate the network once (single step).
+- Use the play button to run continuously. Press stop or <kbd>Esc</kbd> to halt.
+- Press <kbd>k</kbd> to clear all neuron activations. This is useful combined with randomization: <kbd>k</kbd> then <kbd>r</kbd>.
 
 For more on how network updates work, see [Update Logic](network/updateLogic) and [Workspace Update](workspace/workspaceUpdate).
 
@@ -68,17 +68,17 @@ For more on how network updates work, see [Update Logic](network/updateLogic) an
 ### Editing neuron properties
 
 1. Select some neurons
-2. Press **Cmd/Ctrl-E** or double-click to open the property dialog
+2. Press <kbd>Cmd/Ctrl+E</kbd> or double-click to open the property dialog
 3. Try changing properties like the clamped setting or [activation function](network/neurons/)
 4. Click OK and iterate to see the effects
 
 ### Editing weight properties
 
-1. Press **w** to select all weights
-2. Press **Cmd/Ctrl-E** to open the weight properties dialog
+1. Press <kbd>w</kbd> to select all weights
+2. Press <kbd>Cmd/Ctrl+E</kbd> to open the weight properties dialog
 3. Try changing the [learning rule](network/synapses/) to Hebbian
-4. Press **a** then **r** to randomize everything
-5. Press play and periodically press **a** then **r**. Watch the weights change size as they learn.
+4. Press <kbd>a</kbd> then <kbd>r</kbd> to randomize everything
+5. Press play and periodically press <kbd>a</kbd> then <kbd>r</kbd>. Watch the weights change size as they learn.
 
 ## Connecting Components with Couplings
 
@@ -99,7 +99,7 @@ For better visualization, you can turn off auto-range in the time series prefere
 3. Open the [coupling manager](workspace/couplings) with `View > Open coupling manager`
 4. On the left, select your network and highlight the neurons
 5. On the right, select your bar chart and highlight the bars
-6. Click "Add Couplings"
+6. Click `Add coupling(s)`
 7. Run the workspace and observe the bar chart update with neuron activations
 
 ### Using projection plots
@@ -109,7 +109,7 @@ For better visualization, you can turn off auto-range in the time series prefere
 1. Create a projection plot from `Insert > New plot > Projection plot`
 2. Open the coupling manager
 3. Select neurons on the left and dimensions on the right
-4. Click "Add Couplings"
+4. Click `Add coupling(s)`
 
 Each network update creates a point in the projection plot. If you couple more than 25 neurons, use the add dimension button in the projection plot first.
 
@@ -117,9 +117,9 @@ Each network update creates a point in the projection plot. If you couple more t
 
 These combinations are especially powerful for quickly building and testing networks:
 
-- **n → c:** Clear all neurons (set them to 0)
-- **n → r:** Randomize all neurons
-- **w → r:** Randomize all weights
-- **a → r:** Randomize everything (neurons and weights)
-- **k → r:** Clear then randomize neurons (quick reset)
-- **n → 1 → 2:** Quick recurrent network (select all neurons, mark as sources, connect all-to-all)
+- <kbd>n</kbd> then <kbd>c</kbd>: Clear all neurons (set them to 0)
+- <kbd>n</kbd> then <kbd>r</kbd>: Randomize all neurons
+- <kbd>w</kbd> then <kbd>r</kbd>: Randomize all weights
+- <kbd>a</kbd> then <kbd>r</kbd>: Randomize everything (neurons and weights)
+- <kbd>k</kbd> then <kbd>r</kbd>: Clear then randomize neurons (quick reset)
+- <kbd>n</kbd> then <kbd>1</kbd> then <kbd>2</kbd>: Quick recurrent network (select all neurons, mark as sources, connect all-to-all)

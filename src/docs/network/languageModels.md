@@ -109,9 +109,9 @@ Right-click a language model's header to open its context menu. Both models prov
   - **Sampling strategy**: Chooses how the next token is selected. Greedy always selects the most likely token, Top K samples from the *k* most likely tokens, and Top P samples from the smallest group of tokens whose combined probability reaches *p*.
 - **Train...**: Opens the training dialog. `Train` runs repeated training iterations, `Stop` ends a running training session, and `Step` runs one iteration. The dialog also shows the iteration count, loss, accuracy when available, the number of training windows, and a loss plot.
 - **Reset weights**: Replaces the trained weights with new random ones so training starts over.
-- **Step forward pass one op**: Runs one operation in the current forward pass. The active glyph glows and tiles not yet computed are dimmed. Shortcut: `F`.
-- **Step training one op**: Walks one complete training step one operation at a time, first forward and then backward through the gradients. Shortcut: `B`.
-- **Finish current step walk**: Completes the remainder of an operation-by-operation forward or training walk. Shortcut: `Shift-B`.
+- **Step forward pass one op**: Runs one operation in the current forward pass. The active glyph glows and tiles not yet computed are dimmed. Shortcut: <kbd>f</kbd>.
+- **Step training one op**: Walks one complete training step one operation at a time, first forward and then backward through the gradients. Shortcut: <kbd>b</kbd>.
+- **Finish current step walk**: Completes the remainder of an operation-by-operation forward or training walk. Shortcut: <kbd>Shift+B</kbd>.
 - **Clear context window**: Clears the model's current token context. Also clear the coupled Text Inputs document for a full reset, because its text is supplied again on the next workspace step.
 - **Show last training gradients**: Replaces tiles with the gradients written during the most recent training step where available. It becomes available after a training step has calculated gradients.
 - **Clear trace**: Removes the [data-flow trace](#interior-tile-menu). Appears only while a trace is showing.
@@ -147,7 +147,7 @@ Right-click a language model's header to open its context menu. Both models prov
 
 Right-click a tile inside either model to open its menu. Double-clicking a tile opens its dialog.
 
-- **Clear**, **Randomize**, **Increase**, **Decrease** weights: Edit the weights of a weight tile, or of all selected weight tiles. The same edits are available from the keyboard with Shift-C, R, and the up and down arrows.
+- **Clear**, **Randomize**, **Increase**, **Decrease** weights: Edit the weights of a weight tile, or of all selected weight tiles. The same edits are available from the keyboard with <kbd>Shift+C</kbd>, <kbd>r</kbd>, and the up and down arrows.
 - **Restore original weights**: Re-reads edited weights from the weights file (pretrained model only).
 - **Plot**: Submenu for plotting the tile's values in a coupled plot. The label names the tile and the layer it reads from. Where the logit lens has a reading, the submenu also has **Projection plot labeled by logit lens**, which labels each point with the token the lens predicts.
 - **Record**: Records the tile's values in a coupled [Data World](../worlds/dataworld).

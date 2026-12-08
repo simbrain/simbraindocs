@@ -14,7 +14,7 @@ The wand tool provides a way to interact with neural networks by painting activa
 
 To activate wand mode:
 
-1. Press the `d` key, or
+1. Press <kbd>d</kbd>, or
 2. Click the wand button in the toolbar (shows the current action's letter in a circle)
 
 The cursor will change to a colored circle indicating the active wand action.
@@ -45,7 +45,7 @@ The wand uses a palette of configurable actions. Each action defines what happen
 
 ## Cycling Through Actions
 
-Press `d` repeatedly while in wand mode to cycle the primary action forward through available actions. Press `Shift+D` to cycle backward. The cursor color and the toolbar button letter change to reflect the current action.
+Press <kbd>d</kbd> repeatedly while in wand mode to cycle the primary action forward through available actions. Press <kbd>Shift+D</kbd> to cycle backward. The cursor color and the toolbar button letter change to reflect the current action.
 
 ## Common Properties
 
@@ -67,9 +67,9 @@ Click the dropdown arrow next to the wand toolbar button to open the palette pan
 
 ## Selecting Actions
 
-The palette has two tabs at the top, **Primary** and **Secondary (Shift)**. Select a tab, then click an action in the list to make it the primary or secondary action. The button between the tabs swaps them. A secondary action is optional; with none chosen, Shift does nothing.
+The palette has two tabs at the top, `Primary` and `Secondary (Shift)`. Select a tab, then click an action in the list to make it the primary or secondary action. The button between the tabs swaps them. A secondary action is optional; with none chosen, Shift does nothing.
 
-When the highlighted action has a natural opposite, such as set to zero for activate, its row offers a **Use for Shift** button that makes the opposite the secondary action, adding it to the palette if needed. The secondary action never changes on its own.
+When the highlighted action has a natural opposite, such as set to zero for activate, its row offers a `Use for Shift` button that makes the opposite the secondary action, adding it to the palette if needed. The secondary action never changes on its own.
 
 ## Adding Actions
 
@@ -88,7 +88,7 @@ Click the menu button (three dots) on an action's row and select `Delete`. Delet
 
 ## Importing and Exporting Palettes
 
-Use the Import and Export buttons to save and load custom wand palettes as XML files, and **Revert to default** to restore the default actions. This lets you:
+Use the `Import` and `Export` buttons to save and load custom wand palettes as XML files, and `Revert to default` to restore the default actions. This lets you:
 - Share palettes between projects
 - Create specialized palettes for different tasks
 - Backup custom configurations

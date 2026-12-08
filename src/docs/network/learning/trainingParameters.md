@@ -49,7 +49,7 @@ Uses learning rate and [momentum](https://en.wikipedia.org/wiki/Stochastic_gradi
 
 ## Effective Step Size
 
-When **Show effective step size** is checked in the trainer properties, training dialogs display Effective step size, the root mean square of the parameter changes applied during the most recent training iteration. It is computed after the optimizer has done its work, so effects of the learning rate, optimizer state, and current gradients are already included.
+When *Show effective step size* is checked in the trainer properties, training dialogs display Effective step size, the root mean square of the parameter changes applied during the most recent training iteration. It is computed after the optimizer has done its work, so effects of the learning rate, optimizer state, and current gradients are already included.
 
 Very small values mean training is making only tiny changes to the network. Large or rapidly growing values can indicate unstable learning, especially if the error is also increasing.
 

@@ -17,7 +17,7 @@ Simbrain tables are spreadsheet-style components used throughout Simbrain to dis
 
 ## Import and Export {#import-export}
 
-- **<span id="import-csv">Import csv...</span>**: Import data from a [comma-separated values](https://en.wikipedia.org/wiki/Comma-separated_values) (`.csv`) file. After choosing a file, a dialog shows a live preview of the table next to two options, **First row contains column names** and **First column contains row names**, which start from a guess based on the file. Cells that are empty or not numbers are marked in the preview and imported as 0. OK is disabled when the file's column count does not fit the table.
+- **<span id="import-csv">Import csv...</span>**: Import data from a [comma-separated values](https://en.wikipedia.org/wiki/Comma-separated_values) (`.csv`) file. After choosing a file, a dialog shows a live preview of the table next to two options, *First row contains column names* and *First column contains row names*, which start from a guess based on the file. Cells that are empty or not numbers are marked in the preview and imported as 0. OK is disabled when the file's column count does not fit the table.
 
 - **<span id="export-csv">Export csv</span>**: Export table data to a `.csv` file. Configure whether to include column/row names.
 
@@ -37,7 +37,7 @@ Simbrain tables are spreadsheet-style components used throughout Simbrain to dis
 
 - **<span id="fill">Fill</span>**: Fill selected cells with a specified value. A dialog prompts for the value, which must be compatible with the column's data type.
 
-- **<span id="zero-fill">Zero fill</span>** (**Z**): Fill selected cells with zero. Faster alternative to Fill when zeroing out cells.
+- **<span id="zero-fill">Zero fill</span>** (<kbd>z</kbd>): Fill selected cells with zero. Faster alternative to Fill when zeroing out cells.
 
 - **<span id="randomize">Randomize</span>** (**Ctrl/Cmd+R**): Randomize selected cells using the current randomizer distribution (default: uniform). Configure the distribution using Edit Randomizer.
 
@@ -68,7 +68,7 @@ Most table operations can be accessed via:
 
 **Selection tips:**
 - Click and drag to select a rectangular region of cells
-- **Shift+Click** to extend selection
+- <kbd>Shift</kbd>+click to extend selection
 - **Ctrl/Cmd+Click** to select multiple non-contiguous cells
 - Click on row/column headers to select entire rows or columns
 

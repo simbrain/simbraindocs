@@ -106,7 +106,7 @@ For [common properties](#common-properties) like Enabled and Name, see above.
 
 ## Pipeline Configuration Dialog
 
-Clicking the **Edit pipeline** button (wrench icon) opens the Pipeline Configuration Dialog, which provides a comprehensive interface for managing the operations in your pipeline. The dialog is non-modal, meaning you can keep it open while working with the Image World and see changes update in real-time.
+Clicking the `Edit pipeline` button (wrench icon) opens the Pipeline Configuration Dialog, which provides a comprehensive interface for managing the operations in your pipeline. The dialog is non-modal, meaning you can keep it open while working with the Image World and see changes update in real-time.
 
 **Dialog Layout:**
 
@@ -124,7 +124,7 @@ The dialog is divided into three main sections:
 
 To add an operation to your pipeline:
 1. Select an operation type from the "Available Operations" list on the left
-2. Either double-click it or click the **Add >>** button
+2. Either double-click it or click the `Add >>` button
 3. If the operation has configurable parameters (e.g., Resize dimensions, Threshold value), a configuration dialog will appear. Set the parameters and click OK.
 4. The operation will be added to the end of your pipeline
 
@@ -146,5 +146,5 @@ You can manage these operations using the control buttons:
 - Operations are applied in the order shown (top to bottom)
 - Changing the order can significantly affect the final result (e.g., resizing before thresholding vs. after)
 - Disabled operations remain in the pipeline but don't affect the image
-- The **Clear all** button removes all operations from the pipeline (with confirmation)
+- The `Clear all` button removes all operations from the pipeline (with confirmation)
 - Changes are applied immediately and you can see the result in the Image World window

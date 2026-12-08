@@ -20,9 +20,9 @@ You can inspect tensors slice by slice, scroll through filters in a convolution 
 
 Shapes are labeled channels first, as in PyTorch:
 
-- **Tensor layers** use `C x H x W`, meaning channels, height, and width. Example: `3x28x28`.
-- **Filter banks** use `O x I x H x W`, meaning output channels (filters), input channels, filter height, and filter width. Example: `8x3x3x3`.
-- **Pooling connectors** use `H x W` for the pooling window size. Example: `2x2`.
+- **Tensor layers** use C×H×W, meaning channels, height, and width. Example: 3×28×28.
+- **Filter banks** use O×I×H×W, meaning output channels (filters), input channels, filter height, and filter width. Example: 8×3×3×3.
+- **Pooling connectors** use H×W for the pooling window size. Example: 2×2.
 
 ## Creating a CNN
 
@@ -48,7 +48,7 @@ When zoomed in, tensor layers can display numeric activation values as overlays 
 
 Tensor layers can also be coupled to external components. A single channel can be coupled as a two-dimensional array, and a three-channel tensor can be used as an RGB image source or target.
 
-When [shape captions](ui/networkPreferences#gui) are on, the tensor's shape is shown below it in `C x H x W` notation.
+When [shape captions](ui/networkPreferences#gui) are on, the tensor's shape is shown below it in C×H×W notation.
 
 ### Parameters
 
@@ -71,7 +71,7 @@ Individual tensor cells and filter weights can be selected and edited like neuro
 - **Create convolutional neural network**: Wrap the pipeline from a source tensor layer to a target neuron array in a subnetwork
 - **Show thumbnail view** / **Show single channel view**: Switch between the thumbnail strip and a single channel
 - **Show RGB composite** / **Hide RGB composite**: For three-channel tensors, show the channels combined as a color image
-- **Randomize selection**: Randomize the tensor's values (R)
+- **Randomize selection**: Randomize the tensor's values (<kbd>r</kbd>)
 - **Clamp** / **Unclamp**: Toggle clamping
 - **Add Image World**: Couple an Image World to one channel, or to all three channels as RGB
 - **Create TensorLayer coupling**: Couple this tensor layer to other components. See [couplings](../workspace/couplings).
@@ -82,11 +82,11 @@ A ConvolutionConnector connects one tensor layer to another using a bank of lear
 
 Convolution is easiest to understand as a small window sliding across the source tensor. The filter size sets the window size, and the stride sets how far that window moves each time it steps left to right and top to bottom. When stride is smaller than the window, neighboring patches overlap; when it equals the window, they just touch; when it is larger, there are gaps between sampled regions. In Simbrain, [receptive field tracing](#receptive-field-tracing) lets you move the cursor across activations and see exactly which source patch contributes to each downstream value.
 
-[Padding](https://en.wikipedia.org/wiki/Convolutional_neural_network#Padding) is mainly used so features near the edges are not underrepresented and so the filter can still respond to patterns at border locations. Odd-sized filters are the standard because they have a natural center cell, which makes symmetric padding straightforward. For odd filters with `stride = 1`, `Same` padding adds about `(k - 1) / 2` cells on each side, so a `3x3` filter adds `1`, a `5x5` filter adds `2`, and a `7x7` filter adds `3`. Even-sized filters do not have a single center, so true "same" behavior usually requires different padding on opposite sides. Simbrain currently uses a symmetric approximation, so even filters still work but can produce unexpected output sizes. 
+[Padding](https://en.wikipedia.org/wiki/Convolutional_neural_network#Padding) is mainly used so features near the edges are not underrepresented and so the filter can still respond to patterns at border locations. Odd-sized filters are the standard because they have a natural center cell, which makes symmetric padding straightforward. For odd filters with stride 1, Same padding adds about $$(k-1)/2$$ cells on each side, so a 3×3 filter adds 1, a 5×5 filter adds 2, and a 7×7 filter adds 3. Even-sized filters do not have a single center, so true "same" behavior usually requires different padding on opposite sides. Simbrain currently uses a symmetric approximation, so even filters still work but can produce unexpected output sizes. 
 
 Forward tracing is especially useful here because the highlighted source region makes the effects of stride and padding visible immediately.
 
-The terminology is standard but not especially intuitive. `Same` is called "same" because when `stride = 1`, it is often used to preserve the same spatial size from input to output. More generally, it means that border padding is added so edge locations are still included. `Valid` means no padding is added, so only filter positions that stay fully inside the original input are used.
+The terminology is standard but not especially intuitive. Same is called "same" because when the stride is 1, it is often used to preserve the same spatial size from input to output. More generally, it means that border padding is added so edge locations are still included. Valid means no padding is added, so only filter positions that stay fully inside the original input are used.
 
 <div style="display:flex; align-items:flex-start; gap:24px; flex-wrap:wrap;">
   <img src="/assets/images/cnn/kernelview_single.png" alt="Single channel view" style="width:250px;"/>
@@ -95,7 +95,7 @@ The terminology is standard but not especially intuitive. `Same` is called "same
 
 The row labels in the grid correspond to filters, and the column labels correspond to input channels. In Single Channel View, arrow controls move through filters and channels.
 
-Convolution-connector interaction boxes use the full filter bank shape: `filters x inputChannels x filterH x filterW`.
+Convolution-connector interaction boxes use the full filter bank shape: filters × input channels × filter height × filter width.
 
 When zoomed in, filters can display their numeric weight values as overlays, just like tensor activations. This is controlled by the same [Show numeric overlays](ui/networkPreferences#gui) preference.
 
@@ -115,11 +115,11 @@ When zoomed in, filters can display their numeric weight values as overlays, jus
 
 A PoolingConnector downsamples a tensor layer without learned weights. Pooling preserves the number of channels and changes the spatial dimensions according to the pool size and stride.
 
-Pooling also works by moving a window across the tensor, but instead of applying learned weights it summarizes each visited region. Pool size sets the window size, and stride sets how far that window jumps as it moves across the source tensor. A common pattern is `poolSize = stride`, which creates non-overlapping downsampling regions. [Receptive field tracing](#receptive-field-tracing) helps here too: by moving the cursor across activations, you can see which source region each pooled value came from and how the stride spaces those regions.
+Pooling also works by moving a window across the tensor, but instead of applying learned weights it summarizes each visited region. Pool size sets the window size, and stride sets how far that window jumps as it moves across the source tensor. A common pattern is to set pool size equal to stride, which creates non-overlapping downsampling regions. [Receptive field tracing](#receptive-field-tracing) helps here too: by moving the cursor across activations, you can see which source region each pooled value came from and how the stride spaces those regions.
 
-In Simbrain, pooling is unpadded, so the pooling window must fit inside the source tensor. This is similar to `Valid` convolution: if the input dimensions do not divide evenly by the stride and pool size, leftover border rows or columns are dropped. Tracing makes these edge effects easier to understand because the highlight shows exactly where the pooling window can and cannot go.
+In Simbrain, pooling is unpadded, so the pooling window must fit inside the source tensor. This is similar to Valid convolution: if the input dimensions do not divide evenly by the stride and pool size, leftover border rows or columns are dropped. Tracing makes these edge effects easier to understand because the highlight shows exactly where the pooling window can and cannot go.
 
-Pooling-connector interaction boxes use only the pooling-window size, such as `2x2`.
+Pooling-connector interaction boxes use only the pooling-window size, such as 2×2.
 
 The pooling type can be changed dynamically on an existing pooling connector without rebuilding the network.
 

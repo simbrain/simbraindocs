@@ -9,11 +9,11 @@ nav_order: 30
 
 # Evolving Neural Networks
 
-Simbrain provides a comprehensive framework for evolving neural networks using [evolutionary algorithms](https://en.wikipedia.org/wiki/Evolutionary_algorithm), which is a form of [neuroevolution](https://en.wikipedia.org/wiki/Neuroevolution). To experience these in action, try the EvolveXOR simulation or one of the Odor World evolution simulations. Evolution simulations have rich graphical interfaces for running, inspecting, and expressing results, but the evolutionary system itself must currently be built programmatically using the [simulation framework](../../simulations/). There is not yet a point-and-click GUI for designing new evolutionary simulations from scratch. Instead, the framework provides a library for custom simulations that can evolve [networks](..), [odor worlds](../../worlds/odorworld), and other familiar Simbrain components.
+Simbrain provides a comprehensive framework for evolving neural networks using [evolutionary algorithms](https://en.wikipedia.org/wiki/Evolutionary_algorithm), which is a form of [neuroevolution](https://en.wikipedia.org/wiki/Neuroevolution). To experience these in action, try `Simulations > Evolution > Evolve XOR` or one of the Odor World evolution simulations. Evolution simulations have rich graphical interfaces for running, inspecting, and expressing results, but the evolutionary system itself must currently be built programmatically using the [simulation framework](../../simulations/). There is not yet a point-and-click GUI for designing new evolutionary simulations from scratch. Instead, the framework provides a library for custom simulations that can evolve [networks](..), [odor worlds](../../worlds/odorworld), and other familiar Simbrain components.
 
 Upon opening most evolutionary simulations, a trainer-style interface appears. It can run one generation at a time, run continuously, stop, open evolution properties, and in some simulations express the current best genome in the workspace. Each generation evaluates a population, scores the members, eliminates a portion of the population, and replaces them with mutated offspring of the survivors. This process continues until the maximum number of generations is reached or the target fitness/error is achieved.
 
-This is a sample which shows what the evolution interface looks like, from the `EvolveXOR` simulation.
+This is a sample which shows what the evolution interface looks like, from `Simulations > Evolution > Evolve XOR`.
 
 <img src="/assets/images/basicEvolutionControls.png" alt="Basic evolution interface" style="width:300px;"/>
 
@@ -52,7 +52,7 @@ Evolution simulations include a graphical display of the genes and chromosomes i
 
 <img src="/assets/images/evolutionTrainerGenomeGui.png" alt="Evolution trainer showing a fitness plot and graphical genome display" style="width:800px;"/>
 
-The display updates as evolution proceeds, so it can be used to inspect which traits are changing across generations. In simulations with an **Express current best** button, the displayed genome can also be expressed into visible Simbrain components, making it easier to connect the abstract gene values to the network or agent they produce.
+The display updates as evolution proceeds, so it can be used to inspect which traits are changing across generations. In simulations with an `Express current best` button, the displayed genome can also be expressed into visible Simbrain components, making it easier to connect the abstract gene values to the network or agent they produce.
 
 ## Example Simulations
 
@@ -63,9 +63,9 @@ Here are some example evolutionary simulations available in Simbrain:
 A classic demonstration of evolving a network to solve the [XOR problem](https://en.wikipedia.org/wiki/Exclusive_or). The fitness function rewards networks that correctly compute XOR for all input combinations.
 
 To run:
-- Open the EvolveXOR simulation from the simulations menu
+- Open `Simulations > Evolution > Evolve XOR`
 - Adjust parameters as desired
-- Click "Evolve" to start the evolutionary process
+- Click `Evolve` to start the evolutionary process
 - Watch as generations improve their ability to solve XOR
 
 ### Odor World Evolution

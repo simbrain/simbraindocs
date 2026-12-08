@@ -8,7 +8,7 @@ nav_order: 70
 
 # Synapse Adjustment Dialog
 
-This is the main dialog for adjusting collections of weights. The dialog is invoked by selecting a group of weights and clicking `ctrl/cmd-R` or in association with a [synapse group](../synapsegroups).
+This is the main dialog for adjusting collections of weights. The dialog is invoked by selecting a group of weights and pressing <kbd>Cmd/Ctrl+R</kbd> or in association with a [synapse group](../synapsegroups).
 
 The top part of this dialog shows a [statistics panel](#statistics-panel) for the selected set of synapses. The tabbed panels can be used to adjust the synapses in various ways, in each case by pressing an `Apply` button. Changes are shown immediately in the statistics panel.
 

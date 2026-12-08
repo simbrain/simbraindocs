@@ -45,7 +45,7 @@ The number of decimal places used in these overlays is controlled by the decimal
 
 ### Editing Individual Cells
 
-When an array, weight matrix, activation sequence, [tensor layer, or convolution filter](../convolutionalNeuralNetworks) is displayed as cells, click a cell to select it. Shift-click to add or remove cells from the selection. Clicking the node outside its cells selects the whole node and drops the cell selection. Opening the selected object's edit dialog then edits the selected values together instead of the whole object.
+When an array, weight matrix, activation sequence, [tensor layer, or convolution filter](../convolutionalNeuralNetworks) is displayed as cells, click a cell to select it. <kbd>Shift</kbd>+click to add or remove cells from the selection. Clicking the node outside its cells selects the whole node and drops the cell selection. Opening the selected object's edit dialog then edits the selected values together instead of the whole object.
 
 Selected cells can also be randomized with `Randomize selection`. The [wand](../wand/) can adjust selected array activations, matrix weights, or activation-sequence values directly on the canvas. These actions support undo and redo.
 
@@ -99,7 +99,7 @@ For square matrices, additional operations are available:
 An array can be inserted into a network window through two methods:
 
 1. `Insert > Add neuron array...`
-2. Pressing the keyboard shortcut `Y`
+2. Pressing the keyboard shortcut <kbd>y</kbd>
 
 Weight matrices can be added by connecting any two neuron arrays or neuron collections. The simplest way to connect two objects is using the [1-2 trick](../buildingBasics.html#quick-connect-1-2-and-1-3-tricks).
 
@@ -134,16 +134,16 @@ The PSR matrix can be processed by [spike responders](../spikeresponders.html) b
 - **Cut**, **Copy**, **Paste**, **Duplicate**, **Delete**: Standard clipboard and delete operations
 - **Edit neuron arrays**: Open the properties dialog, labeled with how many arrays are selected
 - **Connect selected objects...**: Creates weight matrix or synapse group between selected source and target entities
-- **Toggle line / grid**: Toggle line / grid style (G)
-- **Toggle horizontal / vertical layout**: Toggle horizontal / vertical layout (L or Alt-R)
-- **Toggle circle mode**: Toggle activation rendering mode between circle and image (O)
-- **Toggle bias visibility**: Toggle whether biases are visible (B)
+- **Toggle line / grid**: Toggle line / grid style (<kbd>g</kbd>)
+- **Toggle horizontal / vertical layout**: Toggle horizontal / vertical layout (<kbd>l</kbd> or <kbd>Alt+R</kbd>)
+- **Toggle circle mode**: Toggle activation rendering mode between circle and image (<kbd>o</kbd>)
+- **Toggle bias visibility**: Toggle whether biases are visible (<kbd>b</kbd>)
 - **Create supervised model**: Create supervised model using the current activation as target for immediate training
 - **Create convolutional neural network**: Create a [convolutional neural network](../convolutionalNeuralNetworks) from a source tensor layer to this array
 - **Add outgoing neuron array...**: Add a new neuron array connected to this one by a weight matrix
 - **Input data...**: Opens a dialog that can be used to send inputs to this layer
 - **Add current pattern to input data**: Add the current activation of this layer to the input data table
-- **Randomize selection**: Randomize selected elements (R)
+- **Randomize selection**: Randomize selected elements (<kbd>r</kbd>)
 - **Randomize biases**: Randomize biases of this neuron array
 - **Edit components...**: Edit the entries of the activation array in a table
 - **Plot activations** (or **Plot activations/spikes** for spiking neurons): Plot neuron activations across available graph types
@@ -159,7 +159,7 @@ The PSR matrix can be processed by [spike responders](../spikeresponders.html) b
 - **Cut**, **Copy**, **Paste**, **Duplicate**, **Delete**: Standard clipboard and delete operations
 - **Edit weight matrices**: Open the properties dialog, labeled with how many matrices are selected
 - **Diagonalize**: Create an identity-like diagonal matrix
-- **Randomize selection**: Randomize weights using the [default weight randomizer](../ui/networkPreferences#randomizers) (R)
+- **Randomize selection**: Randomize weights using the [default weight randomizer](../ui/networkPreferences#randomizers) (<kbd>r</kbd>)
 - **Randomize symmetric**: Randomize the matrix symmetrically using the [default weight randomizer](../ui/networkPreferences#randomizers), ensuring the matrix remains symmetric
 - **Histogram and custom randomization...**: Open the [weight matrix histogram dialog](#weight-matrix-histogram-dialog) to visualize weight distribution and apply initialization strategies
 - **Plot weight matrix**: Plot weight matrix across available graph types

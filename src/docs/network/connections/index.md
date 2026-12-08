@@ -14,14 +14,14 @@ Connection strategies are rules used to create patterns of connections between s
 
 The fastest way to create connections is using the [1-2 and 1-3 tricks](../buildingBasics#quick-connect-1-2-and-1-3-tricks). See the [Building Basics](../buildingBasics#quick-connect-1-2-and-1-3-tricks) page for a complete explanation.
 
-Tip: After creating connections, the newly created synapses remain selected, allowing you to immediately edit them with `Cmd/Ctrl-E`, randomize them with `R`, or open the [synapse adjustment panel](../synapses/synapseAdjustment) with `Cmd/Ctrl-R`.
+Tip: After creating connections, the newly created synapses remain selected, allowing you to immediately edit them with <kbd>Cmd/Ctrl+E</kbd>, randomize them with <kbd>r</kbd>, or open the [synapse adjustment panel](../synapses/synapseAdjustment) with `Cmd/Ctrl-R`.
 
 ## Connection Methods
 
 Connection strategies can be invoked in several ways:
 
 - [1-2 and 1-3 tricks](../buildingBasics#quick-connect-1-2-and-1-3-tricks): Quick keyboard shortcuts for connecting neurons
-- Right-click menu: Select neurons, right-click, and choose from the "Connect neurons" submenu
+- Right-click menu: Select neurons, right-click, and choose from the `Connect neurons` submenu
 - Synapse groups: Connection strategies are associated with synapse groups for organized connections
 
 ## Configurable Connection Strategy
@@ -68,7 +68,7 @@ Scales synapse weights based on the spatial distance between source and target n
 - **Decay function**: The [decay function](../../utilities/decayFunctions) that determines how weight strength decreases with distance
 - **Base strength**: The maximum weight strength at the peak distance (typically distance 0)
 
-For each synapse, the final weight is calculated as: `weight = baseStrength × decayFunction(distance)`. Common decay functions include Gaussian (smooth drop-off), Linear (linear decrease), and Step (constant within radius). Use distance-based initialization when modeling spatially organized networks where nearby neurons should have stronger influence.
+For each synapse, the final weight is calculated as: $$\text{weight} = \text{base strength} \times \text{decay}(\text{distance})$$. Common decay functions include Gaussian (smooth drop-off), Linear (linear decrease), and Step (constant within radius). Use distance-based initialization when modeling spatially organized networks where nearby neurons should have stronger influence.
 
 ## Excitatory/Inhibitory Ratio
 

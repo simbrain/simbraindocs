@@ -18,15 +18,15 @@ One of the advantage of Simbrain is that almost any object can talk to any other
 
 Most items are created using the `Insert`  menu in the menu bar or in the right-click context menu. The `add` button in the toolbar adds nodes. The `delete` button deletes any selected objects
 
-- **Creating a node**: Nodes are created by pressing `N` or by pressing the new node button in the toolbar. Any new nodes will be created at the last position clicked on-screen.
+- **Creating a node**: Nodes are created by pressing <kbd>p</kbd> or by pressing the new node button in the toolbar. Any new nodes will be created at the last position clicked on-screen.
 
-- **Creating a line of nodes**: Repeatedly pressing `N` or the new node button results in a line of nodes being created beginning at the last clicked position.
+- **Creating a line of nodes**: Repeatedly pressing <kbd>p</kbd> or the new node button results in a line of nodes being created beginning at the last clicked position.
  
 - **Creating specific types of neurons**: By default, new nodes are linear. To change one or a group just double click on them to edit them. 
  
-- **Add neurons dialog**: To create many nodes at once one can go to `Insert > Add neurons...` (keyboard shortcut `N`) and instantly create an arbitrary number of neurons specified in the Add Neurons window. You can determine what type of neurons will be created (this part of the dialog is the same as the neuron dialog) and how they will be laid out (see [layouts](ui/layouts)).
+- **Add neurons dialog**: To create many nodes at once one can go to `Insert > Add neurons...` and instantly create an arbitrary number of neurons specified in the Add Neurons window. You can determine what type of neurons will be created (this part of the dialog is the same as the neuron dialog) and how they will be laid out (see [layouts](ui/layouts)).
  
-- **Copy / Paste / Duplicate**: Create a node, set its type (as specified above), and then copy and paste or duplicate (Cmd/Ctrl-D) repeatedly.
+- **Copy / Paste / Duplicate**: Create a node, set its type (as specified above), and then copy and paste or duplicate (<kbd>Cmd/Ctrl+D</kbd>) repeatedly.
  
 - **Creating subnetworks or collections**: Subnetworks are created using `Insert > Add subnetwork`. Subnetworks and small groups of neurons can be created, copied, and repeatedly pasted to quickly create many sets of similar elements. Neuron collections can be created using the `g` command; existing free neurons can be added to a neuron collection with `Cmd/Ctrl-G`.
  
@@ -59,7 +59,7 @@ Note that most selection operations must be done in selection mode, the default 
 
 - **Shift key**: Once some items are selected, you can hold down the shift key to add more items to your selection. Hold down Shift while lassoing to add or remove groups of items; hold down Shift while single-clicking to add or remove single items.
 
-- **Key Shortcuts**: `N` to select all nodes; `W` to select all weights; `A` or `Cmd/Ctrl-A` to select all nodes and weights. These are super useful! (Also, once selected: `R` to randomize, `C` to clear, and arrows to increment activation.)
+- **Key Shortcuts**: <kbd>n</kbd> to select all nodes; <kbd>w</kbd> to select all weights; <kbd>a</kbd> or <kbd>Cmd/Ctrl+A</kbd> to select all nodes and weights. These are super useful! (Also, once selected: <kbd>r</kbd> to randomize, <kbd>c</kbd> to clear, and arrows to increment activation.)
 
 <a name="source-target"></a>
 # Source and Target Objects 
@@ -74,13 +74,13 @@ This technique is used in connecting neurons, neuron collections, and neuron arr
 
 Generally there are three things to do, which we call the "1-2 and 1-3 tricks"
 
-1. To designate objects as source select them and press the `1` key. They will be surrounded by a red border. You can also use menu commands like right click and select `Connect > Set source neurons`.
+1. To designate objects as source select them and press <kbd>1</kbd>. They will be surrounded by a red border. You can also use menu commands like right click and select `Connect > Set source neurons`.
 
 2. To designate objects as target select them as usual.
 
-3. Followup actions use number keys `2` or `3` to connect things (see below for the difference).
+3. Followup actions use number keys <kbd>2</kbd> or <kbd>3</kbd> to connect things (see below for the difference).
 
-4. To deselect source objects click on an empty space in the network and press `Esc` or `1`. You can also use menu commands like right click and select `Connect > Clear source neurons`.
+4. To deselect source objects click on an empty space in the network and press <kbd>Esc</kbd> or <kbd>1</kbd>. You can also use menu commands like right click and select `Connect > Clear source neurons`.
 
 # Interaction Boxes
 
@@ -119,17 +119,17 @@ The quick and easy way to connect neurons and groups is with the 1-2 and 1-3 tri
 
 ### 1-2 Trick: Quick Default Connections
 
-To use this method: Select your desired source neuron(s), designate them as source by pressing `1`. Select your desired target neuron(s) then press `2` to connect them. Press `Escape` to clear source designations when done.
+To use this method: Select your desired source neuron(s), designate them as source by pressing <kbd>1</kbd>. Select your desired target neuron(s) then press <kbd>2</kbd> to connect them. Press <kbd>Esc</kbd> to clear source designations when done.
 
 What the 1-2 trick does:
-- Free neurons: Connects with All-to-All, 100% excitatory, no self-connections. Press `Shift+2` to allow self-connections.
+- Free neurons: Connects with All-to-All, 100% excitatory, no self-connections. Press <kbd>Shift+2</kbd> to allow self-connections.
 - Neuron collections/arrays (Layers): Creates a [weight matrix](arraysMatrices) connection
 
-Note that when creating recurrent connections the same neurons will be both sources and targets. A quick way to make a recurrent network is to make a bunch of nodes and use keyboard commands: `N`, `1`, `Shift+2`, `A`, `R`
+Note that when creating recurrent connections the same neurons will be both sources and targets. A quick way to make a recurrent network is to make a bunch of nodes and use keyboard commands: <kbd>n</kbd>, <kbd>1</kbd>, <kbd>Shift+2</kbd>, <kbd>a</kbd>, <kbd>r</kbd>
 
 ### 1-3 Trick: Custom Strategy Connections
 
-To use this method: Select your desired source neuron(s), designate them as source by pressing `1`. Select your desired target neuron(s) then press `3` to connect them. Press `Escape` to clear source designations when done.
+To use this method: Select your desired source neuron(s), designate them as source by pressing <kbd>1</kbd>. Select your desired target neuron(s) then press <kbd>3</kbd> to connect them. Press <kbd>Esc</kbd> to clear source designations when done.
 
 What the 1-3 trick does:
 - Free neurons: Uses the [connection strategy](connections/) configured in [Network Preferences](ui/networkPreferences) (default: All-to-All with 50% excitatory/inhibitory)
@@ -156,7 +156,7 @@ Many properties are set using a [property dialog](../utilities/propertyEditor.ht
 
 1. Double-click on of the selected items
 2. Right-click and select the edit item in the popup menu, such as `Edit 3 neurons...`
-3. Press Cmd/Ctrl-E or select `Edit > Edit selected models`
+3. Press <kbd>Cmd/Ctrl+E</kbd> or select `Edit > Edit selected models`
 
 This works for single or in some cases multiple objects of the same type. 
 
@@ -166,9 +166,9 @@ Examples:
 
 - Set activation values for nodes: The activation value (and hence color) of neurons and the excitatory or inhibitory strength (and hence color and size) of weights can be manually adjusted. To do so, select one or more neurons and weights (both can be adjusted at the same time), and press the arrow keys (up/right to increase, down/left to decrease). The amount changed is set by the "increment" field.
 - Clearing and randomizing values: Note that while screen items are selected, neuron values can also be set to zero by pressing "C" on the keyboard (weight values are not then set to zero, because this is equivalent to deleting them, which can be done with the delete key). Pressing "R" will randomize all selected screen items, neurons and weights.
-- To clear nodes you select them and press `C`
-- To clear weights you select them and press `Shift-C` (this prevents accidentally clearing them)
-- To clamp nodes or weights use `Shift-F`
+- To clear nodes you select them and press <kbd>c</kbd>
+- To clear weights you select them and press <kbd>Shift+C</kbd> (this prevents accidentally clearing them)
+- To clamp nodes or weights use <kbd>Shift+F</kbd>
 
 # Wand Tool
 

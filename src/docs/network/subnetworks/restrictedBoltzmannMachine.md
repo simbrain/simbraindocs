@@ -23,7 +23,7 @@ RBMs are particularly useful for:
 
 The network uses a contrastive divergence algorithm for training, which alternates between positive and negative phases to adjust weights and biases.
 
-To see an RBM in action, try the `Restricted Boltzmann machine` simulation in the simulations folder (`Simulations > Associative memory > Restricted Boltzmann machine`).
+To see an RBM in action, try `Simulations > Associative memory > Restricted Boltzmann machine`.
 
 ## Structure
 
@@ -61,7 +61,7 @@ where $$ v $$ are visible units, $$ h $$ are hidden units, and $$ w $$ are weigh
 
 ## Training
 
-RBMs implement the `UnsupervisedNetwork` interface and can be trained on datasets loaded into the network. The general process is covered in [Unsupervised Learning](../learning/unsupervisedLearning). Double-click the interaction box to open the training dialog.
+RBMs implement the unsupervised network interface and can be trained on datasets loaded into the network. The general process is covered in [Unsupervised Learning](../learning/unsupervisedLearning). Double-click the interaction box to open the training dialog.
 
 RBMs use the contrastive divergence algorithm for training. The interaction box displays the current energy state of the network, which should generally decrease during training to indicate convergence.
 
@@ -123,6 +123,6 @@ Common right-click items are described on the [subnetwork](.) page.
 
 - **Add current pattern to training data:** Add the current visible layer activations to the training dataset.
 - **Train on current pattern...:** Opens a dialog to train the RBM on the current visible layer activations for a specified number of iterations.
-- **Train once on current pattern:** Train the RBM on the current visible layer activations for one iteration. Keyboard shortcut: `T`
+- **Train once on current pattern:** Train the RBM on the current visible layer activations for one iteration. Keyboard shortcut: <kbd>t</kbd>
 - **Train...:** Opens the training dialog to edit and train the RBM.
-- **Randomize:** Randomize weights, biases, and neuron activations. Keyboard shortcut: `R`. Uses the RBM's built-in randomizers (configurable in the network's properties), not the default randomizers from network preferences.
+- **Randomize:** Randomize weights, biases, and neuron activations. Keyboard shortcut: <kbd>r</kbd>. Uses the RBM's built-in randomizers (configurable in the network's properties), not the default randomizers from network preferences.

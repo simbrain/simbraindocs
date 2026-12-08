@@ -83,9 +83,9 @@ Common right-click items are described on the [subnetwork](.) page.
 
 - **Add current pattern to training data:** Add the current input pattern to the training dataset.
 - **Train on current pattern...:** Opens a dialog to train the network on the current input pattern for a specified number of iterations.
-- **Train once on current pattern:** Train the network for one iteration on the current input pattern. Keyboard shortcut: `T`
+- **Train once on current pattern:** Train the network for one iteration on the current input pattern. Keyboard shortcut: <kbd>t</kbd>
 - **Train...:** Opens the training dialog to train the SOM network.
-- **Randomize:** Randomize synapses connected to the SOM layer. Keyboard shortcut: `R`
+- **Randomize:** Randomize synapses connected to the SOM layer. Keyboard shortcut: <kbd>r</kbd>
 - **Reset SOM network:** Reset the learning rate and neighborhood size to their initial values.
 - **Recall SOM memory:** Set the input layer activations to match the weights of the most active SOM neuron.
 

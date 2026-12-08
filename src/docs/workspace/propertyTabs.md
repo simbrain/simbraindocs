@@ -8,7 +8,7 @@ nav_order: 50
 
 # Property Tabs
 
-At the bottom of the Simbrain desktop is a dock panel (invisible by default; to view it go to View > Bottom dock or use the toolbar button) that contains tabs for monitoring and controlling the workspace.
+At the bottom of the Simbrain desktop is a dock panel (invisible by default; to view it go to `View > Bottom dock` or use the toolbar button) that contains tabs for monitoring and controlling the workspace.
 
 ## Terminal
 

@@ -22,35 +22,35 @@ This page describes the menu items, keyboard shortcuts, and toolbar actions avai
 
 ## Edit Menu
 
-- **Undo**: Undo the last [structural change](../buildingBasics#undoredo-capabilities) (Cmd/Ctrl-Z)
-- **Redo**: Redo the last undone action (Cmd/Ctrl-Y or Cmd/Ctrl-Shift-Z)
+- **Undo**: Undo the last [structural change](../buildingBasics#undoredo-capabilities) (<kbd>Cmd/Ctrl+Z</kbd>)
+- **Redo**: Redo the last undone action (<kbd>Cmd/Ctrl+Y</kbd> or <kbd>Cmd/Ctrl+Shift+Z</kbd>)
 - **Undo history**: Show all undo and redo operations, allowing you to jump to any previous state
-- **Cut**: Cut selected network elements (Cmd/Ctrl-X)
-- **Copy**: Copy selected network elements (Cmd/Ctrl-C)
-- **Paste**: Paste network elements from the clipboard (Cmd/Ctrl-V)
-- **Duplicate**: Duplicate selected elements (Cmd/Ctrl-D)
-- **Delete**: Delete selected elements (Backspace or Delete)
-- **Edit selected models**: Edit properties of the current selection (Cmd/Ctrl-E). The menu is named for what is selected. Its submenu has **All**, which edits everything selected at once, followed by one item per type of selected object, such as 5 neurons or 2 weight matrices.
+- **Cut**: Cut selected network elements (<kbd>Cmd/Ctrl+X</kbd>)
+- **Copy**: Copy selected network elements (<kbd>Cmd/Ctrl+C</kbd>)
+- **Paste**: Paste network elements from the clipboard (<kbd>Cmd/Ctrl+V</kbd>)
+- **Duplicate**: Duplicate selected elements (<kbd>Cmd/Ctrl+D</kbd>)
+- **Delete**: Delete selected elements (<kbd>Backspace</kbd> or <kbd>Delete</kbd>)
+- **Edit selected models**: Edit properties of the current selection (<kbd>Cmd/Ctrl+E</kbd>). The menu is named for what is selected. Its submenu has **All**, which edits everything selected at once, followed by one item per type of selected object, such as 5 neurons or 2 weight matrices.
 - **Select**: Submenu with selection options
-  - Select all (A or Cmd/Ctrl-A)
-  - Select all weights (W)
-  - Select all excitatory synapses (Cmd/Ctrl-Shift-E): Select synapses with positive strength
-  - Select all inhibitory synapses (Cmd/Ctrl-Shift-I): Select synapses with negative strength
-  - Select all neurons (N)
+  - Select all (<kbd>a</kbd> or <kbd>Cmd/Ctrl+A</kbd>)
+  - Select all weights (<kbd>w</kbd>)
+  - Select all excitatory synapses (<kbd>Cmd/Ctrl+Shift+E</kbd>): Select synapses with positive strength
+  - Select all inhibitory synapses (<kbd>Cmd/Ctrl+Shift+I</kbd>): Select synapses with negative strength
+  - Select all neurons (<kbd>n</kbd>)
   - Select incoming weights
   - Select outgoing weights
 
 ## Insert Menu
 
-- **Add neuron**: Add a single neuron to the network (P)
+- **Add neuron**: Add a single neuron to the network (<kbd>p</kbd>)
 - **Add neurons**: Add multiple neurons with configurable layout and update rule
-- **Add neuron collection**: Add a [neuron collection](../neuroncollections) (G)
-- **Add neuron array**: Add a [neuron array](../arraysMatrices) (Y)
-- **Add tensor layer**: Add a tensor layer (Shift-T)
+- **Add neuron collection**: Add a [neuron collection](../neuroncollections)
+- **Add neuron array**: Add a [neuron array](../arraysMatrices) (<kbd>y</kbd>)
+- **Add tensor layer**: Add a tensor layer (<kbd>Shift+T</kbd>)
 - **Add classifier**: Add a [classifier](../subnetworks/classifier)
 - **Add activation sequence**: Add an activation sequence
-- **Add language model**: Add a pretrained [language model](../languageModels) (Shift-L)
-- **Add tiny language model**: Add a small trainable [language model](../languageModels) (Shift-M)
+- **Add language model**: Add a pretrained [language model](../languageModels) (<kbd>Shift+L</kbd>)
+- **Add tiny language model**: Add a small trainable [language model](../languageModels) (<kbd>Shift+M</kbd>)
 - **Add subnetwork**: Submenu of [subnetwork](../subnetworks) types
   - Backprop
   - [BPTT (backprop through time)](../subnetworks/bptt)
@@ -61,12 +61,12 @@ This page describes the menu items, keyboard shortcuts, and toolbar actions avai
   - Restricted Boltzmann machine
   - SOM network
   - SRN (simple recurrent network)
-- **Add text**: Add a text annotation (T)
+- **Add text**: Add a text annotation (<kbd>t</kbd>)
 
 The last section builds models from the current selection. These items stay disabled until the needed objects are selected.
 
-- **Create neuron collection from selection**: Group the selected neurons into a new [neuron collection](../neuroncollections) (Cmd/Ctrl-G)
-- **Create supervised model**: Create a [supervised model](../learning/supervisedModels) from a source layer to a selected target layer (Cmd/Ctrl-M)
+- **Create neuron collection from selection**: Group the selected neurons into a new [neuron collection](../neuroncollections) (<kbd>Cmd/Ctrl+G</kbd>)
+- **Create supervised model**: Create a [supervised model](../learning/supervisedModels) from a source layer to a selected target layer (<kbd>Cmd/Ctrl+M</kbd>)
 - **Create convolutional neural network**: Create a [convolutional neural network](../convolutionalNeuralNetworks) from a source tensor layer to a selected neuron array
 
 ## Connect Menu
@@ -88,8 +88,8 @@ Connections go from source neurons to target neurons. Mark the source neurons fi
 
 ## Actions Menu
 
-- **Randomize selection**: Randomize selected elements (R)
-- **Weight randomization dialog**: Open the [synapse adjustment](../synapses/synapseAdjustment) dialog for the selected weights (Cmd/Ctrl-R)
+- **Randomize selection**: Randomize selected elements (<kbd>r</kbd>)
+- **Weight randomization dialog**: Open the [synapse adjustment](../synapses/synapseAdjustment) dialog for the selected weights (<kbd>Cmd/Ctrl+R</kbd>)
 - **Add 100 nodes**: Quickly add 100 neurons
 - **Add layered free neurons**: Add layers of free neurons, given the number of neurons in each layer
 - **Apply grid layout to selected nodes**: Lay out selected neurons in a grid
@@ -103,9 +103,9 @@ Connections go from source neurons to target neurons. Mark the source neurons fi
 ## View Menu
 
 - **Zoom**: Submenu for zoom controls
-  - Zoom in (Cmd/Ctrl-Plus)
-  - Zoom out (Cmd/Ctrl-Minus)
-  - Reset zoom (Cmd/Ctrl-0): Set zoom scale to 100% without fitting content
+  - Zoom in (<kbd>Cmd/Ctrl++</kbd>)
+  - Zoom out (<kbd>Cmd/Ctrl+-</kbd>)
+  - Reset zoom (<kbd>Cmd/Ctrl+0</kbd>): Set zoom scale to 100% without fitting content
   - Auto-zoom: Continuously fit the network to the window as objects are added, moved, or removed
 - **Toolbars**: Submenu to toggle the main toolbar and edit toolbar
 - **Toggle weight visibility**: Show or hide free weights, those not in synapse groups (5)
@@ -132,7 +132,7 @@ Right-clicking in the network panel opens a menu that depends on what was clicke
 ### Neuron Context Menu
 
 - Cut, Copy, Paste, Duplicate, Delete
-- **Edit neurons**: Edit properties of the selected neurons, labeled with how many are selected (Cmd/Ctrl-E)
+- **Edit neurons**: Edit properties of the selected neurons, labeled with how many are selected (<kbd>Cmd/Ctrl+E</kbd>)
 - The [Connect](#connect-menu) and [Arrange](#arrange-menu) submenus
 - **Create neuron collection from selection**: Group the selected neurons into a new neuron collection
 - **Select**: Select incoming or outgoing weights
@@ -145,7 +145,7 @@ Right-clicking in the network panel opens a menu that depends on what was clicke
 ### Synapse Context Menu
 
 - Cut, Copy, Paste, Duplicate, Delete
-- **Edit synapses**: Edit properties of the selected synapses, labeled with how many are selected (Cmd/Ctrl-E)
+- **Edit synapses**: Edit properties of the selected synapses, labeled with how many are selected (<kbd>Cmd/Ctrl+E</kbd>)
 - **Time series plot**: Create a time series plot coupled to the selected synapses' strengths
 - **Create Synapse coupling**: Couple this synapse to other components (shown when one synapse is selected)
 
@@ -157,8 +157,8 @@ Toolbars can be toggled on and off using the `View > Toolbars` menu.
 
 The main toolbar controls the edit mode and zoom level:
 
-- **Select**: Select nodes and weights by clicking or lassoing (S). This is the default mode.
-- **Pan**: Pan the view by clicking and dragging (H)
+- **Select**: Select nodes and weights by clicking or lassoing (<kbd>s</kbd>). This is the default mode.
+- **Pan**: Pan the view by clicking and dragging (<kbd>h</kbd>)
 - **Wand palette**: Choose a [wand](../wand/) action. Press D to enter wand mode; press D again to cycle through wand actions.
 - **Zoom in** and **Zoom out**
 - **Auto-zoom**: Toggle continuous fit-to-window behavior. This is different from Reset zoom, which sets a fixed 100% scale. Also available from `View > Zoom > Auto-zoom`.
@@ -167,21 +167,21 @@ The main toolbar controls the edit mode and zoom level:
 
 The edit toolbar provides quick access to common editing operations:
 
-- **Undo**: Undo the last [structural change](../buildingBasics#undoredo-capabilities) (Cmd/Ctrl-Z)
-- **Redo**: Redo the last undone action (Cmd/Ctrl-Y or Cmd/Ctrl-Shift-Z)
-- **Add neuron**: Create a neuron at the last clicked position (P)
-- **Delete**: Delete currently selected items (Backspace or Delete)
-- **Clear**: Set all selected object activations to 0 (C). Works on neurons, neuron collections, and subnetworks. For weights, use Shift-C
-- **Randomize**: Randomize selected objects (R). Works on neurons, weights, neuron collections, and subnetworks. Some subnetworks (like Hopfield and restricted Boltzmann machine) use their own built-in randomizers; others use the default randomizers from [network preferences](networkPreferences#randomizers)
+- **Undo**: Undo the last [structural change](../buildingBasics#undoredo-capabilities) (<kbd>Cmd/Ctrl+Z</kbd>)
+- **Redo**: Redo the last undone action (<kbd>Cmd/Ctrl+Y</kbd> or <kbd>Cmd/Ctrl+Shift+Z</kbd>)
+- **Add neuron**: Create a neuron at the last clicked position (<kbd>p</kbd>)
+- **Delete**: Delete currently selected items (<kbd>Backspace</kbd> or <kbd>Delete</kbd>)
+- **Clear**: Set all selected object activations to 0 (<kbd>c</kbd>). Works on neurons, neuron collections, and subnetworks. For weights, use <kbd>Shift+C</kbd>
+- **Randomize**: Randomize selected objects (<kbd>r</kbd>). Works on neurons, weights, neuron collections, and subnetworks. Some subnetworks (like Hopfield and restricted Boltzmann machine) use their own built-in randomizers; others use the default randomizers from [network preferences](networkPreferences#randomizers)
 
 ## Additional Keyboard Shortcuts
 
 Beyond the shortcuts listed above, the following keyboard shortcuts are available:
 
-- **Arrow keys**: Increment or decrement selected neuron activations
-- **Shift-arrow keys**: Nudge selected objects in the arrow direction
-- **Escape**: Clear all selections and clear source neurons
-- **Shift-F**: Toggle clamping on selected neurons
-- **Alt-R**: Toggle vertical/horizontal layout for selected neuron arrays
+- Arrow keys: Increment or decrement selected neuron activations
+- <kbd>Shift</kbd>+arrow keys: Nudge selected objects in the arrow direction
+- <kbd>Esc</kbd>: Clear all selections and clear source neurons
+- <kbd>Shift+F</kbd>: Toggle clamping on selected neurons
+- <kbd>Alt+R</kbd>: Toggle vertical/horizontal layout for selected neuron arrays
 
 For a complete reference of all network shortcuts and shortcuts for other components, see the [Keyboard Shortcuts](../../shortcuts) page.

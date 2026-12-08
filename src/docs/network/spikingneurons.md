@@ -22,7 +22,7 @@ When synapses are visible in the network panel, they turn yellow when their sour
 
 For better performance while still observing spike activity, you have several options:
 
-- **Toggle synapse visibility**: Press `5` or use `View > Toggle weight visibility` to hide synapses entirely. This significantly improves performance in large networks.
+- **Toggle synapse visibility**: Press <kbd>5</kbd> or use `View > Toggle weight visibility` to hide synapses entirely. This significantly improves performance in large networks.
 - **Show only when spiking**: Enable [Only show synapses when spiking](ui/networkMenu.html#only-show-synapses-when-spiking) to hide synapses by default and only display them briefly when they transmit a spike. This provides an intermediate option between full visibility and complete hiding.
 
 See the [network menus](ui/networkMenu.html) page for more visibility options.

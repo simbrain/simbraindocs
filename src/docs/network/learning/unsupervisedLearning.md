@@ -22,6 +22,6 @@ These [subnetwork](../subnetworks) types learn without supervision:
 - [Hopfield networks](../subnetworks/hopfield): Networks that learn to store and retrieve patterns, functioning as associative memory
 - [Restricted Boltzmann machines](../subnetworks/restrictedBoltzmannMachine): Energy-based models that learn probability distributions over input data using contrastive divergence
 
-Competitive networks and SOMs learn whenever the network runs. Hopfield networks and Boltzmann machines learn only when trained. Any of them can be trained on its current input from its context menu, with `Train once on current pattern` (`T`) or `Train on current pattern...` for a set number of iterations.
+Competitive networks and SOMs learn whenever the network runs. Hopfield networks and Boltzmann machines learn only when trained. Any of them can be trained on its current input from its context menu, with `Train once on current pattern` (<kbd>t</kbd>) or `Train on current pattern...` for a set number of iterations.
 
 You can also train on a table of input patterns, one per row, using `Train...` in the context menu. `Add current pattern to training data` adds the current input to the table.

@@ -12,11 +12,11 @@ nav_order: 30
 
 - **Open workspace file (.zip)...**: Opens a workspace from a stored .zip file. That is, open a configuration of workspace components (networks, worlds, plots, etc.), couplings, and update actions. Keyboard shortcut: Cmd/Ctrl-O.
 
-- **Save workspace**: Save the current workspace as a .zip file. All components, couplings, and update actions are saved. Keyboard shortcut: Cmd/Ctrl-S.
+- **Save workspace**: Save the current workspace as a .zip file. All components, couplings, and update actions are saved. Keyboard shortcut: <kbd>Cmd/Ctrl+S</kbd>.
 
 - **Save workspace as...**: Save the current workspace and specify a name for the file.
 
-- **Clear desktop**: Remove all components and couplings from current workspace, and remove any additional windows from the desktop. Keyboard shortcut: Cmd/Ctrl-K.
+- **Clear desktop**: Remove all components and couplings from current workspace, and remove any additional windows from the desktop. Keyboard shortcut: <kbd>Cmd/Ctrl+K</kbd>.
 
 - **Edit update sequence...**: Open the Edit Update Sequence dialog; see [update](update).
 
@@ -24,7 +24,7 @@ nav_order: 30
 
 - **Reset hints**: Hints hidden with Do not show again will appear again.
 
-- **Quit Simbrain**: Exit the application. Keyboard shortcut: Cmd/Ctrl-Q.
+- **Quit Simbrain**: Exit the application. Keyboard shortcut: <kbd>Cmd/Ctrl+Q</kbd>.
 
 ## View
 
@@ -42,7 +42,7 @@ nav_order: 30
 
 ## Insert
 
-- **Network**: Insert a new [Network](../network/) component into the workspace. Keyboard shortcut: Cmd/Ctrl-N.
+- **Network**: Insert a new [Network](../network/) component into the workspace. Keyboard shortcut: <kbd>Cmd/Ctrl+N</kbd>.
 
 - **New plot > Bar chart**: Insert a new [Bar Chart](../plots/barChart).
 
@@ -74,7 +74,7 @@ nav_order: 30
 
 ## Simulations
 
-The Simulations menu is automatically populated with available simulations from the simulation framework. These are organized simulations that demonstrate various neural network concepts and can be invoked by selecting them from the menu. See [simulations](../simulations) for more information on creating and using simulations.
+The `Simulations` menu is automatically populated with available simulations from the simulation framework. These are organized simulations that demonstrate various neural network concepts and can be invoked by selecting them from the menu. See [simulations](../simulations) for more information on creating and using simulations.
 
 ## Help
 
@@ -84,7 +84,7 @@ The Simulations menu is automatically populated with available simulations from 
 
 - **Keyboard shortcuts**: Open the [Keyboard Shortcuts](../shortcuts.html) page with a comprehensive reference of all keyboard shortcuts organized by component.
 
-- **Show/hide info panel**: Toggle visibility of the info panel. Same as the View menu option.
+- **Show/hide info panel**: Toggle visibility of the info panel. Same as `View > Show/hide info panel`.
 
 - **Credits**: Open the Simbrain credits page.
 

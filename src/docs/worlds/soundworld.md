@@ -11,7 +11,7 @@ published: false
 
 Sound World is an experimental component that generates audio output in response to signals from neural networks and other components via [couplings](../workspace/couplings). It provides a way to sonify network activity and create simple audio feedback for simulations.
 
-The component currently supports a **Beeper** sound generator that produces sine wave tones with configurable frequency, duration, and volume. Sound World allows networks to control these parameters dynamically, making it useful for experiments in sensory feedback, auditory learning, and real-time audio synthesis.
+The component currently supports a Beeper sound generator that produces sine wave tones with configurable frequency, duration, and volume. Sound World allows networks to control these parameters dynamically, making it useful for experiments in sensory feedback, auditory learning, and real-time audio synthesis.
 
 # Creating a Sound World
 

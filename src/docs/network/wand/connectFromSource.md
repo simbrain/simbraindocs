@@ -30,11 +30,11 @@ For [common properties](.#common-properties) like Letter, Color, and Radius, see
 # Using Connect From Selection
 
 1. Select source neurons in the network (these will be the pre-synaptic neurons)
-2. Press `1` to designate them as source neurons (they will turn red)
+2. Press <kbd>1</kbd> to designate them as source neurons (they will turn red)
 3. Select the Connect From Selection action in the wand palette
 4. Activate wand mode if not already active
 5. Paint over target neurons to create connections from source neurons to each touched neuron
-6. Press `Esc` to clear source neuron designation when done
+6. Press <kbd>Esc</kbd> to clear source neuron designation when done
 
 # Use Cases
 

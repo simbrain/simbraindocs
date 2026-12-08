@@ -34,7 +34,7 @@ You can adjust the excitatory/inhibitory ratio through the connection strategy p
 
 <!-- TODO: Show some pics -->
 
-Synapse groups are created in the same way synapses are. See [building basics](buildingBasics). You can select a source neuron collection and press `1` and target neuron collection and press `3` or use appropriate menu commands.
+Synapse groups are created in the same way synapses are. See [building basics](buildingBasics). You can select a source neuron collection and press <kbd>1</kbd> and target neuron collection and press <kbd>3</kbd> or use appropriate menu commands.
 
 ## Synapse Group Properties
 
@@ -70,7 +70,7 @@ The synapse group dialog contains four tabs, each of which links to another comp
 
 - **Disable synapses / Enable synapses**: Enables or disables all synapses in this group. When disabled, they stop passing information along (functionally equivalent to temporarily removing the group).
 
-- **Toggle visibility of selected synapse groups**: Toggles whether individual synapses in the group are visible (Cmd/Ctrl-T)
+- **Toggle visibility of selected synapse groups**: Toggles whether individual synapses in the group are visible (<kbd>Cmd/Ctrl+T</kbd>)
 
 - **Create SynapseGroup coupling**: Create couplings to send or receive data from other Simbrain components (see [couplings](../../workspace/couplings.html))
 

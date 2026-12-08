@@ -9,7 +9,7 @@ nav_order: 10
 
 # Grid Movement and Mazes
 
-Odor world entities move in one of two modes, set by **Movement mode** in the [entity dialog](odorworld#entity-parameters). In continuous mode an entity moves by speed and heading, with pixel-level collision. In grid mode the world is divided into square cells and the entity travels one cell at a time, turning in right angles and coming to rest at cell centers. Grid mode suits tasks where an agent's positions and actions should be discrete, such as mazes and grid-world reinforcement learning. A maze adds walls between cells.
+Odor world entities move in one of two modes, set by *Movement mode* in the [entity dialog](odorworld#entity-parameters). In continuous mode an entity moves by speed and heading, with pixel-level collision. In grid mode the world is divided into square cells and the entity travels one cell at a time, turning in right angles and coming to rest at cell centers. Grid mode suits tasks where an agent's positions and actions should be discrete, such as mazes and grid-world reinforcement learning. A maze adds walls between cells.
 
 To get a feel for this, use `Simulations > Reinforcement learning > Actor critic`, which moves a mouse in grid mode and can generate a maze for it to learn.
 
@@ -21,19 +21,19 @@ Switching an entity to grid mode moves it to the center of its cell and turns it
 
 ## Moving in Grid Mode
 
-A new step can only begin at a cell center. Between cells the entity moves at its **Grid speed** in pixels per update, and at or above the cell size a step takes a single update. An entity with an [NPC behavior](npcbehaviors) uses the behavior's max speed instead.
+A new step can only begin at a cell center. Between cells the entity moves at its *Grid speed* in pixels per update, and at or above the cell size a step takes a single update. An entity with an [NPC behavior](npcbehaviors) uses the behavior's max speed instead.
 
-The arrow keys and `WASD` move a selected grid-mode entity in fixed directions, up for north and left for west, one cell after another for as long as the key is held.
+The arrow keys and <kbd>w</kbd> <kbd>a</kbd> <kbd>s</kbd> <kbd>d</kbd> move a selected grid-mode entity in fixed directions, up for north and left for west, one cell after another for as long as the key is held.
 
 Effectors work differently in grid mode. For a [straight movement effector](sensorseffectors#straight-movement-effector) only the sign of the movement matters: positive steps forward one cell and negative steps back. [Turning effectors](sensorseffectors#turning-effector) build up turning until it reaches 45 degrees in one direction, then the entity makes a quarter turn, so a stronger turning signal turns the entity more often.
 
-A step is refused when a maze wall lies across it, when it would leave the map, when the next cell holds a blocking tile, or when another entity is there and objects block movement. Grid steps wrap around the map edge when **Map boundary wraps around** is on and there is no maze.
+A step is refused when a maze wall lies across it, when it would leave the map, when the next cell holds a blocking tile, or when another entity is there and objects block movement. Grid steps wrap around the map edge when *Map boundary wraps around* is on and there is no maze.
 
 ## NPC Behaviors in Grid Mode
 
 [NPC behaviors](npcbehaviors) switch to cell-based rules in grid mode. Pursue finds the nearest target it can reach through open cells and takes one step along the shortest path to it each update, so it solves mazes. When the target sits in the next cell and objects block movement, the pursuer stops and turns to face it, and when no target can be reached it stays put.
 
-Evade steps to the neighboring cell that is furthest from the nearest threat by path length, or stays put when no neighbor is better, so it enters a dead end only when that really is the furthest place to be. Wander walks corridors. It keeps going straight, turns into another open direction with probability **Grid turn chance** when one exists, and turns back only at a dead end.
+Evade steps to the neighboring cell that is furthest from the nearest threat by path length, or stays put when no neighbor is better, so it enters a dead end only when that really is the furthest place to be. Wander walks corridors. It keeps going straight, turns into another open direction with probability *Grid turn chance* when one exists, and turns back only at a dead end.
 
 In continuous mode the behaviors instead treat walls as obstacles to steer around rather than planning a path.
 
@@ -47,7 +47,7 @@ The Add maze dialog has these settings, which start from the world's current gri
 - **Rows**: Number of maze cells down
 - **Cell size (tiles)**: Side length of one cell in tiles
 - **Use seed**: Generate the same maze every time from the seed
-- **Seed**: Random seed for the maze layout. Enabled when **Use seed** is on.
+- **Seed**: Random seed for the maze layout. Enabled when *Use seed* is on.
 
 When the tile map does not already hold the chosen number of cells, it is resized to fit.
 

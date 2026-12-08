@@ -8,7 +8,7 @@ has_children: false
 
 # Force Spike Action
 
-Forces touched spiking neurons to spike by setting `isSpike` to true. Non-spiking neurons are ignored.
+Forces touched spiking neurons to spike. Non-spiking neurons are ignored.
 
 # Parameters
 

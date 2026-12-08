@@ -26,10 +26,10 @@ To display an agent's sensors or effectors, double click on the agent in Odor Wo
 
 To edit a sensor effector, right click on any part of the row and select `Edit effector...`
 
-To add an effectoror sensor, click on the "Add" button at the bottom of the panel. Then select the effector type and input the appropriate parameters.
+To add an effectoror sensor, click on the `Add` button at the bottom of the panel. Then select the effector type and input the appropriate parameters.
 
 To delete an effector or sensor, select the effectors to be deleted in the list
-and click on the "Delete" button at the bottom of the panel.
+and click on the `Delete` button at the bottom of the panel.
 # Sensors
 
 <!-- -   Explain how to set dispersion on object sensors. It's kind of
@@ -54,7 +54,7 @@ Here are some generic properties of multiple sensor types
 
 Objects in Odor World can emit smells that smell sensors can detect. See [smell sources and stimulus vectors](odorworld#smell-sources-and-stimulus-vectors) for more details on how smell vectors and sensor vectors work, and how they can be used in couplings.
 
-By default agents have three smell sensors: a left whisker, a central sensor, and a right whisker. The left and right whiskers shoot off symmetrically from the center perspective of the agent at an angle determined by the parameter `Sensor angle`, denoted by theta in the image below, which is in degrees.
+By default agents have three smell sensors: a left whisker, a central sensor, and a right whisker. The left and right whiskers shoot off symmetrically from the center perspective of the agent at an angle determined by the parameter Sensor angle, denoted by theta in the image below, which is in degrees.
 
 ![Odor World](/assets/images/agentSensors.gif)
 
@@ -145,7 +145,7 @@ Agents are able to sense specific tile types in a [tile map](tilemaps). The sens
 
 ## 3D View Sensor
 
-Odor World includes a `View3DSensor` that provides a pseudo-3D first-person render from an agent perspective.
+Odor World includes a View3DSensor that provides a pseudo-3D first-person render from an agent perspective.
 
 See [3D World](3dworld) for setup details, parameters, coupling outputs, and related 3D simulations.
 
@@ -164,7 +164,7 @@ Agents in Simbrain can emit speech via speech effectors. These simulate simple s
 
 - **Characters per row:** The maximum number of characters that can be displayed in one row of the hearing bubble. This only affects visual presentation/display and has no effect on activation parameters.
 
-- **Dispersion tab:** How far away the utterance can be heard (a radius in pixels). Only uses the `dispersion` field of the [decay function](../utilities/decayFunctions) it is associated with.
+- **Dispersion tab:** How far away the utterance can be heard (a radius in pixels). Only uses the Dispersion field of the [decay function](../utilities/decayFunctions) it is associated with.
 
 ## Straight Movement Effector
 

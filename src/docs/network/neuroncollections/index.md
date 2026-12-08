@@ -12,7 +12,7 @@ A neuron collection is a lightweight grouping of free neurons. The term "collect
 
 <img src="/assets/images/neuronCollections.png" alt="neuron collections" style="width:300px;"/>
 
-Collections are flexible: neurons can belong to multiple collections simultaneously, and neurons within a collection can use different update rules. Create a collection by pressing `g` to add a new collection from scratch, or select existing neurons and press `Cmd/Ctrl+G` to wrap them in a collection. Collections have a green interaction box. Deleting a collection leaves the neurons intact.
+Collections are flexible: neurons can belong to multiple collections simultaneously, and neurons within a collection can use different update rules. Create a collection from scratch with `Insert > Add neuron collection...`, or select existing neurons and press <kbd>Cmd/Ctrl+G</kbd> to wrap them in a collection. Collections have a green interaction box. Deleting a collection leaves the neurons intact.
 
 Neuron collections can be connected to other collections, neuron arrays, and subnetworks using [weight matrices](../arraysMatrices) or [synapse groups](../synapsegroups). Synapse groups connect neuron collections using individual synapses; weight matrices provide a faster matrix-based connection. Use the [1-2 trick](../buildingBasics.html#quick-connect-1-2-and-1-3-tricks) for matrix-based connections or the [1-3 trick](../buildingBasics.html#quick-connect-1-2-and-1-3-tricks) for individual synapse management.
 
@@ -34,7 +34,7 @@ Additional tabs provide access to:
 - **Edit...**: Opens the collection properties dialog
 - **Rename neuron collection...**: Change the display name
 - **Remove neuron collection**: Remove the collection wrapper (neurons remain)
-- **Apply layout...**: Rearrange neurons using layout algorithms (keyboard shortcut: `Cmd/Ctrl+L`)
+- **Apply layout...**: Rearrange neurons using layout algorithms (keyboard shortcut: <kbd>Cmd/Ctrl+L</kbd>)
 - **Select neurons**: Select all neurons in the collection
 - **Edit neurons...**: Open an editor for all neurons in the collection
 - **Select incoming synapses**: Select synapses targeting this collection
@@ -43,7 +43,7 @@ Additional tabs provide access to:
 - **Connect selected objects with weight matrix**: Connect to other layers using a weight matrix
 - **Connect selected neuron groups with synapse group**: Connect using a synapse group
 - **Set as source / Clear source**: Mark or clear this collection as source for connection operations
-- **Create supervised model**: Set up supervised learning (keyboard shortcut: `Cmd/Ctrl+M`)
+- **Create supervised model**: Set up supervised learning (keyboard shortcut: <kbd>Cmd/Ctrl+M</kbd>)
 - **Input data...**: Open the input data dialog
 - **Add current pattern to input data...**: Add current activations to the input data table
 - **Plot**: Create a plot of the collection's activations over time

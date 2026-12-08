@@ -39,7 +39,7 @@ A [recurrence plot](https://en.wikipedia.org/wiki/Recurrence_plot) shows when a 
 
 Use the `View` menu or the toolbar to show the time series only, the time series with recurrence plots below it, or the recurrence plots only. With more than one series, each gets its own tab. Recurrence plots cover the same window as the time series.
 
-These settings are on the Recurrence tab of the plot's properties:
+These settings are on the `Recurrence` tab of the plot's properties:
 
 - **Mode**: Threshold marks pairs of times whose states are within the threshold distance, in the series' color. Spectrum colors every pair by its distance and adds a colorbar.
 - **Threshold**: Fraction of the largest pairwise distance within which two states count as recurrent. Enabled in threshold mode.
@@ -62,7 +62,7 @@ These settings are on the Recurrence tab of the plot's properties:
 
 ## View
 
-Choose what the window shows: **Time series only**, **Time series and recurrence**, or **Recurrence only**.
+Choose what the window shows: *Time series only*, *Time series and recurrence*, or *Recurrence only*.
 
 ## Help
 

@@ -112,7 +112,7 @@ The dialog for the Izhikevich neuron shows where each category is in the dialog.
 
 ## Data Holders and State Variables
 
-Each update rule creates its own **data holder** object to store the state variables it needs. For example, the Naka-Rushton neuron rule uses an adaptation variable `a`, while the Izhikevich rule uses a recovery variable `v`. When you change the update rule, Simbrain automatically creates the appropriate data holder for that rule.
+Each update rule creates its own **data holder** object to store the state variables it needs. For example, the Naka-Rushton neuron rule uses an adaptation variable $$a$$, while the Izhikevich rule uses a recovery variable $$v$$. When you change the update rule, Simbrain automatically creates the appropriate data holder for that rule.
 
 Data holders serve different purposes for scalar and matrix-based components:
 
@@ -198,7 +198,7 @@ Notice that unlike with buffered update, we have a single loop rather than two l
 
 ### Setting Up Priority Update
 
-To use priority-based update, go to `File > Edit update sequence...`, remove the "Buffered update" action, and add "Priority update" action. Then set priorities for your network models using the priority table (`View > Show priority table...`) or the property editor. For example, in a feed-forward network you might set input layer neurons to priority 0, hidden layer neurons to priority 1, and output layer neurons to priority 2.
+To use priority-based update, go to `File > Edit update sequence...`, remove the `Buffered update` action, and add the `Priority update` action. Then set priorities for your network models using the priority table (`View > Show priority table...`) or the property editor. For example, in a feed-forward network you might set input layer neurons to priority 0, hidden layer neurons to priority 1, and output layer neurons to priority 2.
 
 ### Setting Priorities
 
@@ -210,7 +210,7 @@ The easiest way to view and manage priorities is through the priority table. Go 
 
 This table shows all network models with their current priorities. You can view all models, edit priorities by clicking on any priority value in the Priority column, sort the table by clicking on column headers, and save changes by clicking OK to apply your priority changes to the network.
 
-Priorities can also be set individually in the property editor for any network model (select the model and press `Cmd/Ctrl+E`, then edit the Update priority field).
+Priorities can also be set individually in the property editor for any network model (select the model and press <kbd>Cmd/Ctrl+E</kbd>, then edit the Update priority field).
 
 Priority update is useful when you need sequential processing where information flows in one direction through layers. However, in practice, it's often not needed because relevant subnetworks already update in this way. 
 

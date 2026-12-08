@@ -13,7 +13,7 @@ nav_order: 20
 
 A backprop network is a [feed forward](feedForward) network that can be trained using the backpropagation learning algorithm, one of the most widely used methods for training neural networks. The network learns to map inputs to outputs by adjusting weights to minimize the difference between predicted and target outputs.
 
-Backprop networks are created using Insert > Add subnetwork > Backprop. They can then be trained using the training dialog, and then either used by themselves or linked to other Simbrain components. Once a backprop network has been trained, data can be validated using the validation tab of the training dialog.
+Backprop networks are created using `Insert > Add subnetwork > Backprop`. They can then be trained using the training dialog, and then either used by themselves or linked to other Simbrain components. Once a backprop network has been trained, data can be validated using the validation tab of the training dialog.
 
 ## Creation Dialog
 
