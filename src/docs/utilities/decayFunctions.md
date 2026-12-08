@@ -21,7 +21,7 @@ The function evaluates at any distance value (including negative distances, thou
 
 The figure below illustrates the four decay function types with peak distance = 5 and dispersion = 3. However, in most applications peak distance will be 0, meaning the decay simply falls off from the source location according to one of these patterns.
 
-![Decay Functions Comparison]({{ site.baseurl }}/assets/images/decay_functions.png)
+<img src="/assets/images/decayFunctions.svg" alt="Step, linear, exponential, and Gaussian decay curves, each centered on the same peak" style="width:560px;"/>
 
 ## Common Properties
 
@@ -54,6 +54,6 @@ For a desired decay rate lambda, set dispersion to $$5/\lambda$$.
 
 ## Gaussian Decay Function
 
-The Gaussian Decay function models influence using a bell curve, making it ideal for simulating natural falloff patterns such as those found in biology or physics. The function creates a symmetric bell curve centered at peakDistance with smooth, continuous decay within the dispersion range, then truncates to 0 beyond that range.
+The Gaussian Decay function models influence using a bell curve, making it ideal for simulating natural falloff patterns such as those found in biology or physics. The function creates a symmetric bell curve centered at peakDistance with smooth, continuous decay. Unlike the other functions, it is not cut off at dispersion, so it stays slightly above 0 beyond that range.
 
 For a desired standard deviation σ, set dispersion to $$2\sigma$$. At distance peakDistance + dispersion, the scaling factor is approximately 0.135 (13.5% of peak). At distance peakDistance + dispersion/2 (1 standard deviation), the scaling factor is approximately 0.606 (60.6% of peak).

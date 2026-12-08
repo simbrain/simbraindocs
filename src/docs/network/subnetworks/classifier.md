@@ -108,9 +108,9 @@ To see updated training data, new classifications of existing data, or updated c
 
 # Support Vector Machine (SVM)
 
-A [support vector machine](https://en.wikipedia.org/wiki/Support_vector_machine) is a binary classifier (that only ever has two output nodes) that separates data into one of two classes by projecting inputs into a higher dimensional space. The model finds a hypersurface that separates the two kinds of inputs in the higher dimensional space using the largest margin possible, as in this image:
+A [support vector machine](https://en.wikipedia.org/wiki/Support_vector_machine) is a binary classifier (that only ever has two output nodes) that separates data into one of two classes by projecting inputs into a higher dimensional space. The model finds a hypersurface that separates the two kinds of inputs in the higher dimensional space using the largest margin possible. The figure shows decision regions for a polynomial kernel of degree 1 and degree 2, drawn as in Simbrain's [decision region plot](#visualizing-the-classifier): filled points are training data and hollow points are test data.
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/Svm_separating_hyperplanes_%28SVG%29.svg" alt="SVM" style="width:300px;"/>
+<img src="/assets/images/svmKernelDegree.svg" alt="Decision regions for two classes: a straight boundary with kernel degree 1, and an elliptical boundary enclosing one class with degree 2" style="width:370px;"/>
 
 SVM only supports two output classes. Internally, class labels are encoded using a bipolar scheme (-1 and 1).
 
@@ -124,7 +124,7 @@ SVM only supports two output classes. Internally, class labels are encoded using
 
 The [logistic regression classifier](https://en.wikipedia.org/wiki/Logistic_regression) fits a model that outputs probabilities for each class based on the input features. It uses the statistical technique of maximum likelihood estimation to find the parameters of either a sigmoid or a softmax function, depending on whether the task involves two classes (two output nodes in Simbrain) or more (three or more output nodes in Simbrain). These parameters are optimized so that the predicted outputs match the training labels as closely as possible. This is easiest to visualize in the binary (two-category, two output node) case, where a sigmoid function is fit. For example, in the figure below, the input might be the number of hours studied (this would be a case of just one input node), and the target indicates whether each person passed an exam:
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/c/cb/Exam_pass_logistic_curve.svg" alt="logistic regression" style="width:300px;"/>
+<img src="/assets/images/logisticRegression.svg" alt="Students who failed plotted at 0 and who passed at 1 against hours studied, with a fitted sigmoid curve rising between them" style="width:280px;"/>
 
 
 Thus the raw output of logistic regression is a probability distribution, which can be shown in Simbrain, and which can often be useful to look at. The input is classified by selecting the class with the highest predicted probability.
@@ -135,9 +135,9 @@ Thus the raw output of logistic regression is a probability distribution, which 
 
 # K Nearest Neighbors (KNN)
 
-The [KNN Classifier](https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm) assigns a class label to an input based on the most common label among the $$ K $$ closest inputs in the training set. The idea is illustrated in this figure. The green dot corresponds to the current input or feature vector. The 3 nearest neighbors are found in the dataset (here $$ K=3 $$) and the green dot is classified with the triangles since most of the neighbors are triangles. 
+The [KNN Classifier](https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm) assigns a class label to an input based on the most common label among the $$ K $$ closest inputs in the training set. The idea is illustrated in this figure. The hollow point is the current input or feature vector. Its 3 nearest neighbors are found in the training set (here $$ K=3 $$), and since two of them are blue, it is classified as blue. The shading shows the class assigned at each point of the plane, and its irregular boundary is typical of KNN.
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/KnnClassification.svg" alt="KNN" style="width:300px;"/>
+<img src="/assets/images/knn.svg" alt="Patchy KNN decision regions, with a hollow test point whose three nearest neighbors, circled, are two blue points and one orange point" style="width:200px;"/>
 
 The method works well for small datasets. 
 
@@ -150,6 +150,10 @@ Note that the classifier does not need to be trained, it simply finds nearby poi
 # Random Forest
 
 A [random forest](https://en.wikipedia.org/wiki/Random_forest) is a collection of [decision trees](https://en.wikipedia.org/wiki/Decision_tree_learning). Each tree is a series of yes/no questions about the inputs, such as "is input 1 greater than 0.4?", ending in a class label. Each tree is trained on its own random resample of the training data, and the forest classifies an input by majority vote across its trees. With two inputs, the decision regions are made of axis-aligned rectangles, which become blockier as trees get shallower.
+
+The figure shows one tree and the decision regions it produces. Each split cuts the plane along one input, so tree regions are made of rectangles.
+
+<img src="/assets/images/decisionTree.svg" alt="A tree that tests input 1 and then input 2, with leaves Class 1, Class 2, and Class 1, next to the rectangular decision regions those tests produce" style="width:460px;"/>
 
 To see how the forest decides, right-click it and select `Show trees...`. This shows one tree at a time as nested if/then/else rules, using the input and output neuron labels as names. Arrow buttons step through the trees. **Show leaf counts** shows, after each prediction, how many training points that reach it have each class.
 

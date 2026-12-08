@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 202" width="370" height="202" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="none" stroke="#222" stroke-width="1.5">
+  <rect x="10" y="10" width="160" height="160" fill="#F8E2B2" stroke="none"/>
+  <polygon points="10,10 170,10 10,170" fill="#B2D5E8" stroke="none"/>
+  <rect x="10" y="10" width="160" height="160" stroke="#999" stroke-width="1"/>
+  <circle cx="61.7" cy="87.5" r="4.5" fill="#0072B2" stroke="none"/>
+  <circle cx="43.2" cy="82.9" r="4.5" fill="#0072B2" stroke="none"/>
+  <circle cx="55.3" cy="60.3" r="4.5" fill="#0072B2" stroke="none"/>
+  <circle cx="59.2" cy="78.1" r="4.5" fill="#0072B2" stroke="none"/>
+  <circle cx="80.3" cy="64.4" r="4.5" fill="#0072B2" stroke="none"/>
+  <circle cx="70.6" cy="47.5" r="4.5" fill="#0072B2" stroke="none"/>
+  <circle cx="53.4" cy="57.1" r="4.5" fill="#0072B2" stroke="none"/>
+  <circle cx="92.7" cy="113.7" r="4.5" fill="#E69F00" stroke="none"/>
+  <circle cx="118.9" cy="112.2" r="4.5" fill="#E69F00" stroke="none"/>
+  <circle cx="123.2" cy="94.0" r="4.5" fill="#E69F00" stroke="none"/>
+  <circle cx="120.6" cy="122.3" r="4.5" fill="#E69F00" stroke="none"/>
+  <circle cx="135.5" cy="102.8" r="4.5" fill="#E69F00" stroke="none"/>
+  <circle cx="80.0" cy="72.0" r="4.5" fill="#fff" stroke="#0072B2" stroke-width="2"/>
+  <circle cx="110.0" cy="130.0" r="4.5" fill="#fff" stroke="#E69F00" stroke-width="2"/>
+  <text x="90.0" y="192" text-anchor="middle" fill="#666" stroke="none">Degree 1</text>
+  <rect x="200" y="10" width="160" height="160" fill="#F8E2B2" stroke="none"/>
+  <ellipse cx="280" cy="90" rx="48" ry="36" fill="#B2D5E8" stroke="none"/>
+  <rect x="200" y="10" width="160" height="160" stroke="#999" stroke-width="1"/>
+  <circle cx="260.1" cy="105.4" r="4.5" fill="#0072B2" stroke="none"/>
+  <circle cx="249.2" cy="101.2" r="4.5" fill="#0072B2" stroke="none"/>
+  <circle cx="284.6" cy="85.6" r="4.5" fill="#0072B2" stroke="none"/>
+  <circle cx="286.4" cy="97.4" r="4.5" fill="#0072B2" stroke="none"/>
+  <circle cx="294.6" cy="86.8" r="4.5" fill="#0072B2" stroke="none"/>
+  <circle cx="271.7" cy="81.5" r="4.5" fill="#0072B2" stroke="none"/>
+  <circle cx="266.2" cy="89.4" r="4.5" fill="#0072B2" stroke="none"/>
+  <circle cx="269.0" cy="105.0" r="4.5" fill="#0072B2" stroke="none"/>
+  <circle cx="253.8" cy="74.7" r="4.5" fill="#0072B2" stroke="none"/>
+  <circle cx="351.8" cy="94.5" r="4.5" fill="#E69F00" stroke="none"/>
+  <circle cx="340.5" cy="125.3" r="4.5" fill="#E69F00" stroke="none"/>
+  <circle cx="315.0" cy="133.9" r="4.5" fill="#E69F00" stroke="none"/>
+  <circle cx="285.8" cy="152.7" r="4.5" fill="#E69F00" stroke="none"/>
+  <circle cx="254.7" cy="143.9" r="4.5" fill="#E69F00" stroke="none"/>
+  <circle cx="237.2" cy="129.2" r="4.5" fill="#E69F00" stroke="none"/>
+  <circle cx="216.2" cy="108.1" r="4.5" fill="#E69F00" stroke="none"/>
+  <circle cx="220.1" cy="94.5" r="4.5" fill="#E69F00" stroke="none"/>
+  <circle cx="219.5" cy="54.8" r="4.5" fill="#E69F00" stroke="none"/>
+  <circle cx="227.8" cy="49.2" r="4.5" fill="#E69F00" stroke="none"/>
+  <circle cx="264.2" cy="38.5" r="4.5" fill="#E69F00" stroke="none"/>
+  <circle cx="289.9" cy="30.0" r="4.5" fill="#E69F00" stroke="none"/>
+  <circle cx="323.9" cy="54.6" r="4.5" fill="#E69F00" stroke="none"/>
+  <circle cx="335.1" cy="69.6" r="4.5" fill="#E69F00" stroke="none"/>
+  <circle cx="292.0" cy="80.0" r="4.5" fill="#fff" stroke="#0072B2" stroke-width="2"/>
+  <circle cx="340.0" cy="50.0" r="4.5" fill="#fff" stroke="#E69F00" stroke-width="2"/>
+  <text x="280.0" y="192" text-anchor="middle" fill="#666" stroke="none">Degree 2</text>
+</svg>
