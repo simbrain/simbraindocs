@@ -17,14 +17,10 @@ Feedforward networks provide a flexible base structure for building custom neura
 
 ## Creation Dialog
 
-A feedforward network's topology is specified using a creation dialog with these fields:
-
-**Number of layers:** Sets the number of layers in the network. Enter a value in the text field and press the change button. When you do, the dialog updates to allow you to specify the number of neurons and neuron type separately for each layer. Layer 1 is the input layer.
-
-**Number of neurons:** Sets the number of neurons for each layer.
-
-**Neuron type:** Sets the neuron type for each layer. By default, layers use variants of a [discrete sigmoidal](../neurons/sigmoidal) neuron.
+- **Number of layers:** Enter a number and press the change button to show fields for each layer. Layer 1 is the input layer.
+- **Number of neurons:** Size of each layer
+- **Neuron type:** Update rule of each layer. By default, layers use variants of a [discrete sigmoidal](../neurons/sigmoidal) neuron.
 
 ## Right Click Menu
 
-Common right-click items are described on the [subnetwork](.) page. The basic feedforward network has only the standard menu items (Cut, Copy, Rename, Remove, Edit).
+Only the [common items](.#common-menu-items).

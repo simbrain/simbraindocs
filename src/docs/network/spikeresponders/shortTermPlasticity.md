@@ -21,7 +21,7 @@ The model implemented here captures two primary biological mechanisms that opera
 
 **Facilitation** models calcium accumulation in the presynaptic terminal. Each action potential causes calcium ions to flow into the terminal. While most of this calcium is quickly removed, some residual calcium remains for hundreds of milliseconds. This residual calcium makes it easier for neurotransmitter vesicles to fuse with the presynaptic membrane during subsequent spikes. When calcium levels are elevated from recent activity, vesicles bind to the membrane more readily and release their contents more efficiently. This causes the postsynaptic response to strengthen with repeated firing, making the synapse temporarily more effective.
 
-These two mechanisms operate simultaneously but through independent cellular processes. Depression reflects resource limitation (running out of neurotransmitter), while facilitation reflects enhanced release machinery (more efficient vesicle fusion). The balance between these opposing forces determines whether a synapse shows net depression or facilitation during repetitive activity. Synapses with slow neurotransmitter replenishment and fast calcium clearance tend to be depressing, while those with fast replenishment and slow calcium clearance tend to be facilitating. Note that other biological mechanisms can also contribute to short-term plasticity, but these two capture the most prominent effects observed at many synapses.
+The two mechanisms operate at the same time, through independent processes. The balance between them determines whether a synapse shows net depression or facilitation during repetitive activity. Synapses with slow neurotransmitter replenishment and fast calcium clearance tend to be depressing, while those with fast replenishment and slow calcium clearance tend to be facilitating. Note that other biological mechanisms can also contribute to short-term plasticity, but these two capture the most prominent effects observed at many synapses.
 
 ## Mathematical Model
 
@@ -55,9 +55,7 @@ where $$ISI$$ is the inter-spike interval (time since last spike), $$U$$ is the 
 
 - **Spike responder**: The underlying spike responder whose jump height is modulated by STP. Currently only Jump and Decay is supported. The STP mechanism sets the maximum response of this responder.
 
-- **u**: Use/Facilitation variable. This state variable tracks the current facilitation level and is visible in the synapse property editor.
-
-- **R**: Depression variable. This state variable tracks the current resource availability and is visible in the synapse property editor.
+Each synapse also shows its current facilitation $$u$$ and resource availability $$R$$.
 
 ## Recommended Settings
 

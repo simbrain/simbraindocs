@@ -21,6 +21,6 @@ Where:
 - $$x$$ is the input to the neuron,
 - $$a$$ is the resulting activation.
 
-The function smoothly interpolates between linear behavior for negative inputs and identity for positive inputs, with the transition controlled by the Gaussian cumulative distribution function. This provides better gradient flow than ReLU while maintaining computational efficiency.
+It is close to 0 for large negative inputs and close to the identity for large positive inputs, with a smooth transition in between shaped by the Gaussian cumulative distribution function. This gives better gradient flow than ReLU while staying cheap to compute.
 
 GELU has no configurable parameters beyond the [common neuron properties](/docs/network/neurons/index#common-neuron-properties).

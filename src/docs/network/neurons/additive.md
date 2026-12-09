@@ -8,9 +8,7 @@ has_children: false
 
 # Additive (Continuous Hopfield) Neuron
 
-This neuron model is based on the continuous [Hopfield](https://en.wikipedia.org/wiki/Hopfield_network) network described in Haykin (2002) and originally described in [this paper](https://www.pnas.org/doi/10.1073/pnas.81.10.3088). It features decay-based dynamics and a sigmoidal transfer function, and is useful in networks where smooth, continuous changes in activation are desired.
-
-The neuron's activation changes over time as a function of its current activation and total input, modified by a sigmoidal function. It can optionally include noise at each update step.
+This neuron model is based on the continuous [Hopfield](https://en.wikipedia.org/wiki/Hopfield_network) network described in Haykin (2002) and originally described in [this paper](https://www.pnas.org/doi/10.1073/pnas.81.10.3088). Its activation decays over time and is driven by its input passed through a sigmoid, so it changes smoothly. It is useful for continuous-time Hopfield networks, energy-minimizing dynamics, and other networks that need graded rather than binary responses.
 
 The update rule is governed by the following differential equation:
 
@@ -29,12 +27,7 @@ $$
 y = (2 / \pi) * \mbox{arctan}((\pi * \lambda * I) / 2)
 $$
 
-This neuron is ideal for:
-- Modeling continuous-time Hopfield networks
-- Exploring energy-minimizing dynamics
-- Systems requiring graded response neurons instead of binary outputs
-
-# Parameters
+## Parameters
 
 - **Lambda**: controls the steepness of the sigmoid function used to transform input. A larger value makes the function more like a step function, while a smaller value smooths it out.
 

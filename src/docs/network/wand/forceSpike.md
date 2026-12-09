@@ -8,17 +8,6 @@ has_children: false
 
 # Force Spike Action
 
-Forces touched spiking neurons to spike. Non-spiking neurons are ignored.
+Makes each spiking neuron the wand touches spike. Non-spiking neurons are ignored. Watch the spikes spread in the network or in a [raster plot](../../plots/rasterPlot).
 
-# Parameters
-
-This action has no action-specific parameters.
-
-For [common properties](.#common-properties) like Letter, Color, and Radius, see the main wand tool page.
-
-# Using Force Spike
-
-1. Select the Force Spike action in the wand palette
-2. Activate wand mode if not already active
-3. Paint over spiking neurons to force spikes
-4. Use the raster plot or spike highlighting to observe the spike propagation through the network
+It has only the [common properties](.#common-properties) like Letter, Color, and Radius.

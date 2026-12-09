@@ -36,8 +36,8 @@ Most of these operations require a [network](network/) window to be in focus (cl
 
 ### Modifying objects
 
-- Press <kbd>r</kbd> to [randomize](utilities/randomizers) selected objects. Try this several times to see different random values. Some subnetworks (like Hopfield) use their own built-in randomizers instead of the default network preference randomizers.
-- Press the arrow keys (up or right to increment, down or left to decrement) to adjust activation values of selected neurons and synapse strengths.
+- Press <kbd>r</kbd> to [randomize](utilities/randomizers) selected objects. Try it several times.
+- Press the up or right arrow to increase, and the down or left arrow to decrease, the activations of selected neurons and the strengths of selected synapses.
 - Press <kbd>c</kbd> to clear selected neuron activations (set to zero). For weights, use <kbd>Shift+C</kbd>.
 - Press <kbd>Shift+F</kbd> to toggle [clamping](network/neurons/#clamping) on selected neurons. Clamped neurons don't update.
 - <kbd>Cmd/Ctrl+C</kbd> to copy, <kbd>Cmd/Ctrl+V</kbd> to paste, <kbd>Cmd/Ctrl+D</kbd> to duplicate.
@@ -45,7 +45,7 @@ Most of these operations require a [network](network/) window to be in focus (cl
 
 ### Connecting neurons: the "1-2 and 1-3 tricks"
 
-This is one of the most useful techniques in Simbrain for quickly building networks. See [Building Basics](network/buildingBasics#quick-connect-1-2-and-1-3-tricks) for details. The basic workflow:
+This is one of the most useful techniques for building networks quickly. See [Building Basics](network/buildingBasics#quick-connect-1-2-and-1-3-tricks) for details.
 
 1. Select one or more source neurons
 2. Press <kbd>1</kbd> to designate them as sources (red halos appear)
@@ -59,9 +59,7 @@ To create a fully connected recurrent network, press <kbd>n</kbd> to select all 
 
 - Press <kbd>Space</kbd> to iterate the network once (single step).
 - Use the play button to run continuously. Press stop or <kbd>Esc</kbd> to halt.
-- Press <kbd>k</kbd> to clear all neuron activations. This is useful combined with randomization: <kbd>k</kbd> then <kbd>r</kbd>.
-
-For more on how network updates work, see [Network Update](network/updateLogic) and [Workspace Update](workspace/workspaceUpdate).
+- Press <kbd>k</kbd> to clear all neuron activations.
 
 ## Useful Network Examples
 
@@ -82,15 +80,13 @@ For more on how network updates work, see [Network Update](network/updateLogic) 
 
 ## Connecting Components with Couplings
 
-[Couplings](workspace/couplings) allow you to connect different components together, such as linking network activations to plot visualizations.
+[Couplings](workspace/couplings) connect components, for example sending network activations to a plot.
 
 ### Plotting neuron activation over time
 
 1. Create a network and add some neurons
 2. Select the neurons, right-click one, and select `Time series plot of ...`. This creates a [time series plot](plots/timeSeries) coupled to the neurons.
 3. Run the network and watch the plot track the neuron's activation
-
-For better visualization, you can turn off auto-range in the time series preferences and manually set bounds.
 
 ### Visualizing network state in a bar chart
 
@@ -114,8 +110,6 @@ For better visualization, you can turn off auto-range in the time series prefere
 Each network update creates a point in the projection plot. If you couple more than 25 neurons, use the add dimension button in the projection plot first.
 
 ## Useful Key Sequences
-
-These combinations are especially powerful for quickly building and testing networks:
 
 - <kbd>n</kbd> then <kbd>c</kbd>: Clear all neurons (set them to 0)
 - <kbd>n</kbd> then <kbd>r</kbd>: Randomize all neurons

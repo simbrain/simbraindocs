@@ -9,7 +9,7 @@ nav_order: 60
 
 # Oja's Rule
 
-**[Hebbian learning](https://en.wikipedia.org/wiki/Hebbian_theory)** rules suffer from the tendency for weights to grow without bound. Several modifications have been introduced to address this, with **[Oja's rule](https://en.wikipedia.org/wiki/Oja%27s_rule)** being one of the most prominent.  Oja's rule stabilizes synaptic growth by slowing learning as the sum of squared incoming weights approaches a target normalization factor. For example, if the normalization factor is 4, and there is a single weight, its value should approach 2 or -2.
+[Hebbian learning](hebbian) rules suffer from the tendency for weights to grow without bound. Several modifications have been introduced to address this, with [Oja's rule](https://en.wikipedia.org/wiki/Oja%27s_rule) being one of the most prominent.  Oja's rule stabilizes synaptic growth by slowing learning as the sum of squared incoming weights approaches a target normalization factor. For example, if the normalization factor is 4, and there is a single weight, its value should approach 2 or -2.
 
 Here is the rule:
 
@@ -25,7 +25,7 @@ where:
 - *w* is the weight strength  
 - $$N$$ is a normalization factor which determines the value the weight will tend to. To maintain this normalization effect, all weights attached to a neuron should use this rule with the same *N* value.
 
-Note that the strength of this synapse is **clipped** within its specified lower and upper bounds. Clipping may interfere with the intended normalization effect. Similarly, clipping the target neuron’s activation value could also interfere.
+Note that the strength of this synapse is clipped within its specified lower and upper bounds. Clipping may interfere with the intended normalization effect. Similarly, clipping the target neuron’s activation value could also interfere.
 
 See Peter Dayan and Larry Abbott, *Theoretical Neuroscience,* Cambridge, MA: MIT Press, pp. 290-291.
 

@@ -34,18 +34,13 @@ The weight update rules are:
   \Delta w = r_1 (A2+ + A3+ \cdot o_2)
   $$
 
-The decay of each trace is calculated as:
+Between spikes, each trace decays with its own time constant:
+
 $$
-r_1 \leftarrow r_1 - r_1 \cdot \frac{1}{\tau_+} \cdot dt
-$$
-$$
-r_2 \leftarrow r_2 - r_2 \cdot \frac{1}{\tau_x} \cdot dt
-$$
-$$
-o_1 \leftarrow o_1 - o_1 \cdot \frac{1}{\tau_-} \cdot dt
-$$
-$$
-o_2 \leftarrow o_2 - o_2 \cdot \frac{1}{\tau_y} \cdot dt
+\begin{align*}
+r_1 &\leftarrow r_1 - r_1 \frac{dt}{\tau_+} & r_2 &\leftarrow r_2 - r_2 \frac{dt}{\tau_x} \\[2mm]
+o_1 &\leftarrow o_1 - o_1 \frac{dt}{\tau_-} & o_2 &\leftarrow o_2 - o_2 \frac{dt}{\tau_y}
+\end{align*}
 $$
 
 This model is based on:

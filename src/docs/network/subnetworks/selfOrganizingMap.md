@@ -11,19 +11,13 @@ nav_order: 70
 
 A [self-organizing map](https://en.wikipedia.org/wiki/Self-organizing_map) (SOM) is a type of [competitive network](competitive) that learns to represent the structure of input data in a spatially organized way. For example, an SOM exposed to a dataset of different smells will learn to distinguish those smells over time. Importantly, the positions of neurons in the SOM are significant: nearby neurons come to represent similar inputs. In a smell network, one group of neighboring neurons might come to represent different cheese smells, while another group might represent different flower smells.
 
-SOMs serve dual roles in computational neuroscience and machine learning. As a biological model, they illustrate how spatially organized maps representing input space can develop in the brain through unsupervised learning, similar to [topographic maps](https://en.wikipedia.org/wiki/Topographic_map_(neuroanatomy)) found in sensory cortices. As an ML tool, SOMs were historically popular for dimensionality reduction and data visualization, particularly for their ability to preserve topological relationships in the data. While modern deep learning approaches like [autoencoders](https://en.wikipedia.org/wiki/Autoencoder) and [t-SNE](https://en.wikipedia.org/wiki/T-distributed_stochastic_neighbor_embedding) have largely superseded SOMs for many applications, SOMs remain valuable for their interpretability and continue to be used in domains where understanding the spatial organization of learned representations is important.
+As a biological model, an SOM shows how maps of an input space could develop in the brain through unsupervised learning, like the [topographic maps](https://en.wikipedia.org/wiki/Topographic_map_(neuroanatomy)) in sensory cortex. In machine learning, SOMs were once popular for dimensionality reduction and visualization because they preserve the topology of the data. Methods like [autoencoders](https://en.wikipedia.org/wiki/Autoencoder) and [t-SNE](https://en.wikipedia.org/wiki/T-distributed_stochastic_neighbor_embedding) have largely replaced them, but SOMs remain valued for their interpretability.
 
 <img src="/assets/images/somNetwork.png" alt="A trained SOM next to its Odor World: cheeses and flowers map to separate regions of the SOM, and the mouse near the gouda activates a node in the cheese region" style="width:600px;"/>
 
 From the `Simulations > Competitive > SOM network (smell)` simulation. This SOM has been trained to distinguish different smells. Notice that the cheese sensors are near each other and the flower sensors are also grouped together.
 
-## Structure
-
-The SOM network consists of:
-- An input layer (clamped)
-- A SOM layer (a neuron collection) arranged in a hexagonal grid
-- All-to-all connections from input to SOM layer
-- Training data management for unsupervised learning
+The network has a clamped input layer connected all to all to the SOM layer, a [neuron collection](../neuroncollections) laid out in a hexagonal grid. The layout matters, because learning spreads to a winner's neighbors. Initial weights should be small, or sampled evenly from the plane of the data's first two [principal components](https://en.wikipedia.org/wiki/Principal_component_analysis).
 
 ## Algorithm
 
@@ -49,22 +43,9 @@ where $$ \alpha $$ is the current learning rate.
 
 3. Diminish learning rate and neighborhood size.
 
-The effect of the algorithm is that the SOM neurons become characteristic of the trends of input patterns.
-
-## Initialization
-
-SOMs are initialized by specifying a number of neurons and a layout. The layout is important because the SOM works by updating a winning neuron and neighboring neurons. By default, SOMs use a hexagonal grid layout.
-
-Input connections should be fully connected to the SOM layer. The synapses should be either small or sampled evenly from the subspace spanned by the two largest [principal component](https://en.wikipedia.org/wiki/Principal_component_analysis) eigenvectors.
-
-## Creation
-
-When creating an SOM network, you specify:
-
-- **Number of SOM neurons:** Number of neurons in the SOM layer. These are laid out in a spatial grid.
-- **Number of inputs:** Number of input neurons that will be fully connected to the SOM layer.
-
 ## Parameters
+
+- **Number of SOM neurons** and **Number of inputs:** Set when the network is created
 
 - **Initial learning rate:** The starting learning rate from which all future learning rates are derived. This decreases over time during training.
 - **Initial neighborhood size:** The starting radius around the winning neuron within which learning takes place. This decreases over time during training.
@@ -73,19 +54,17 @@ When creating an SOM network, you specify:
 
 ## Training
 
-Training an SOM network involves specifying a set of input data and then running the algorithm. The general process is covered in [Unsupervised Learning](../learning/unsupervisedLearning). Double-click the interaction box to open the training dialog.
-
-The SOM learns by repeatedly finding the winning neuron (closest to each input) and updating weights in a neighborhood around the winner. Over time, the learning rate and neighborhood size decrease to zero, allowing the map to stabilize. The decreasing learning rate and neighborhood size are shown in the interaction box.
+Double-click the interaction box to open the training dialog. The general process is covered in [unsupervised learning](../learning/unsupervisedLearning). The interaction box shows the current learning rate and neighborhood size as they shrink.
 
 ## Right Click Menu
 
 Common right-click items are described on the [subnetwork](.) page.
 
 - **Add current pattern to training data:** Add the current input pattern to the training dataset.
-- **Train on current pattern...:** Opens a dialog to train the network on the current input pattern for a specified number of iterations.
-- **Train once on current pattern:** Train the network for one iteration on the current input pattern. Keyboard shortcut: <kbd>t</kbd>
-- **Train...:** Opens the training dialog to train the SOM network.
-- **Randomize:** Randomize synapses connected to the SOM layer. Keyboard shortcut: <kbd>r</kbd>
+- **Train on current pattern...:** Train on the current input for a given number of iterations
+- **Train once on current pattern** (<kbd>t</kbd>)
+- **Train...:** Open the training dialog
+- **Randomize** (<kbd>r</kbd>): Randomize the weights into the SOM layer
 - **Reset SOM network:** Reset the learning rate and neighborhood size to their initial values.
 - **Recall SOM memory:** Set the input layer activations to match the weights of the most active SOM neuron.
 

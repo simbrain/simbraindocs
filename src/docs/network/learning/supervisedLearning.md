@@ -9,56 +9,32 @@ nav_order: 10
 
 # Supervised Learning
 
-Supervised learning involves training networks using input and output data pairs. An input vector is fed into a network and compared with the output vector that results. The errors that occur are propagated backwards through the network, updating the weights using algorithms like [backpropagation](https://en.wikipedia.org/wiki/Backpropagation).
+In supervised learning, a network is trained on pairs of inputs and target outputs. Each input is fed to the network, its output is compared with the target, and the error is used to update the weights, for example by [backpropagation](https://en.wikipedia.org/wiki/Backpropagation).
 
-## Training Interface
+The main ways to do supervised learning in Simbrain are:
 
-Most supervised learning in Simbrain is handled through a training dialog with a common structure:
-
-<img src="/assets/images/trainingDialog.png" style="width:500px;"/>
-
-Notice that the testing error is smoother. This is discussed in the discussion of [Testing](#testing) below. 
-
-The dialog contains three main areas:
-
-1. **Training controls and parameters** at the top for configuring the training algorithm. See [Training Parameters](trainingParameters) for details on loss functions, optimizers, stopping conditions, and other settings. The iteration counter shows training progress and can be reset to 0 by double-clicking on it.
-
-2. **Run controls and statistics** in the middle: buttons to run, stop, step, and initialize parameters, a list of statistics (iteration count, training error, and, when enabled, testing error and accuracy), and an error plot. See [Toolbar Actions](trainingParameters#toolbar-actions).
-
-3. **Data tables** at the bottom showing the training data, which can be edited and analyzed using Simbrain [data tables](/docs/utilities/tables)
-
-The run button initiates training, which continues until a stopping condition is reached or training is manually stopped.
-
-This dialog appears when training various types of [subnetwork](../subnetworks/) or when using [supervised models](supervisedModels) created on the fly.
-
-## Supervised Learning Methods
-
-In Simbrain, the main approaches for supervised learning are:
-
-- [Supervised Models](supervisedModels): A flexible framework for training arbitrary collections of neuron arrays and groups connected by weight matrices or synapse groups
-- [Backprop Networks](../subnetworks/backprop): Traditional feedforward networks trained with backpropagation
+- [Supervised models](supervisedModels): Train any collection of neuron arrays and groups connected by weight matrices or synapse groups
+- [Backprop networks](../subnetworks/backprop): Traditional feedforward networks trained with backpropagation
 - [Classifiers](../subnetworks/classifier): Trained in one go rather than iteratively
+
+## Training Dialog
+
+These all use a training dialog with a common layout:
+
+<img src="/assets/images/trainingDialog.png" alt="Training dialog with parameters at the top, run controls, statistics, and an error plot in the middle, and input and target tables at the bottom" style="width:500px;"/>
+
+- **Parameters**, at the top: See [training parameters](trainingParameters) for loss functions, optimizers, stopping conditions, and other settings. Double-click the iteration counter to reset it.
+- **Run controls and statistics**, in the middle: Run, stop, step, and initialize, with the iteration, training error, and, when enabled, testing error and accuracy, and an error plot. See [toolbar actions](trainingParameters#toolbar-actions). Run trains until a stopping condition is met or you stop it.
+- **Data tables**, at the bottom: The training data, in [tables](../../utilities/tables) that can be edited and analyzed
 
 ## Training Data
 
-[Training set data](https://en.wikipedia.org/wiki/Training,_validation,_and_test_data_sets) is displayed in two tables:
+The [training data](https://en.wikipedia.org/wiki/Training,_validation,_and_test_data_sets) is in two tables, input data and target data, also called samples and labels. Each row is one training example: an input vector and the output the network should produce for it. Columns correspond to neurons, so a network with 3 inputs and 2 outputs has an input table with 3 columns and a target table with 2. Both tables have the same number of rows.
 
-1. **Input data** (also called sample or test data): Patterns fed into the network
-2. **Target data** (also called labels or desired values): The outputs the network should produce
-
-The training dataset should contain examples of all patterns you want the network to learn. For example, if you are building a classifier for different types of fruit images, you need many images of each type of fruit in the dataset.
-
-Columns correspond to neurons and rows correspond to training examples. If a network has 3 input nodes and 2 output nodes, then the input table will have three columns and the target table will have 2 columns. The input and target tables must have the same number of rows, and each input/target row pair is a single training example.
-
-Each row of the input data table is an input vector, and the corresponding row of the target data table is the desired output vector that should be produced for that input if training is successful.
-
-The training data is viewed in a [table](../../utilities/tables), which provides operations for editing, analyzing, and visualizing training data.
+The data should include examples of everything the network should learn. A classifier for images of fruit needs many images of each kind of fruit.
 
 ## Testing
 
-Testing data is used to evaluate how well the network generalizes to unseen examples during training. When test data is provided and [test configuration](trainingParameters#test-configuration) is enabled, the network is periodically evaluated on the test set and the results are displayed in the testing tab.
+Testing data measures how well the network generalizes to examples it was not trained on. When [test configuration](trainingParameters#test-configuration) is enabled, the network is evaluated on the test set at regular intervals, and the results appear in the testing tab.
 
-Testing always evaluates the entire test set in an epoch-based manner, averaging over all test examples. In contrast, training error depends on the selected [update type](trainingParameters#update-type). When training uses batch or stochastic updates, only a subset of examples is processed per iteration, making the training error appear more jagged as it fluctuates based on which examples were selected
-
-The testing error curve typically appears smoother than the training error curve. This happens due to the the fact that testing occurs at regular intervals (controlled by the test frequency parameter), and due to epoch-based update, noted above. This smoothness difference is normal and expected. The smooth test curve provides a stable, reliable measure of generalization performance, while the noisier training curve reflects the iterative nature of the learning process.
-
+The testing error is usually smoother than the training error, as in the image above. Testing always averages over the whole test set, while training error depends on the [update type](trainingParameters#update-type). With batch or stochastic updates, each iteration uses only some examples, so the training error jumps around depending on which were chosen. This is normal. The smooth test curve is a stable measure of generalization, while the noisier training curve reflects the iterative nature of learning.

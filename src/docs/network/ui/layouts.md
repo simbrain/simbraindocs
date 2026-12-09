@@ -9,40 +9,21 @@ nav_order: 30
 
 # Neuron Layouts
 
-Layouts are used to organize neurons spatially in a Simbrain network window. They can be applied in several ways:
-
-1. To arrange a group of free neurons by selecting them and choosing a layout from the right-click context menu or the `Arrange > Layout neurons...` menu
-2. To specify the layout for a neuron collection when creating it
-3. To rearrange existing neurons in a neuron collection using the collection's property dialog
-
-The initial position for a layout corresponds to the last position clicked on screen, or the center of the selected neurons if no position has been set.
+Layouts arrange neurons in a line or grid. Apply one to selected free neurons from the right-click menu or `Arrange > Layout neurons...`, choose one when creating a [neuron collection](../neuroncollections), or change one in a collection's properties. A layout starts at the last position clicked, or at the center of the selected neurons.
 
 ## Grid Layout
 
-Neurons are laid out in a grid pattern, beginning at an initial position and proceeding left-to-right, top-to-bottom.
+Neurons are laid out left to right and top to bottom.
 
-- **Horizontal spacing**: Distance between neurons from left to right
-- **Vertical spacing**: Distance between neurons from top to bottom
-- **Auto columns**: If true, the number of columns is set automatically to create a square or nearly-square grid. If false, you can manually specify the number of columns
-- **Number of columns**: Number of columns in the grid when Auto columns is disabled
-
-When Auto columns is enabled with more than 3 neurons, the number of columns is automatically set to the square root of the total number of neurons. For 3 or fewer neurons, 2 columns are used for better visual appearance.
+- **Horizontal spacing** and **Vertical spacing**: Distance between neurons
+- **Auto columns**: Choose the number of columns automatically, to make the grid about square
+- **Number of columns**: Used when *Auto columns* is off
 
 ## Line Layout
 
-Neurons are laid out in a single line, either horizontal or vertical.
-
-- **Orientation**: Whether neurons are arranged horizontally or vertically (options: Horizontal, Vertical)
-- **Spacing**: Distance between adjacent neurons
+- **Orientation**: Horizontal or Vertical
+- **Spacing**: Distance between neurons
 
 ## Hexagonal Grid Layout
 
-Neurons are laid out in a hexagonal grid pattern, with alternating rows offset to create a honeycomb appearance. This layout is particularly useful for self-organizing maps and spatial topologies.
-
-- **Horizontal spacing**: Distance between neurons from left to right
-- **Vertical spacing**: Distance between neurons from top to bottom
-- **Auto columns**: If true, the number of columns is set automatically to create a square or nearly-square grid. If false, you can manually specify the number of columns
-- **Number of columns**: Number of columns in the grid when Auto columns is disabled
-
-In hexagonal layouts, alternating rows are offset by half the horizontal spacing to create the hexagonal pattern.
-
+A grid with every other row offset by half a space, like a honeycomb, useful for self-organizing maps and other spatial topologies. It has the same parameters as the [grid layout](#grid-layout).

@@ -9,24 +9,16 @@ nav_order: 20
 
 # Backprop Network
 
-A backprop network is a [feed forward](feedForward) network that can be trained using the backpropagation learning algorithm, one of the most widely used methods for training neural networks. The network learns to map inputs to outputs by adjusting weights to minimize the difference between predicted and target outputs.
+A backprop network is a [feed forward](feedForward) network trained with backpropagation, one of the most widely used methods for training neural networks. It learns to map inputs to targets by adjusting its weights to reduce the error between its outputs and the targets. Once trained, it can be used on its own or linked to other Simbrain components.
 
-Backprop networks are created using `Insert > Add subnetwork > Backprop`. They can then be trained using the training dialog, and then either used by themselves or linked to other Simbrain components. Once a backprop network has been trained, data can be validated using the validation tab of the training dialog.
-
-## Creation Dialog
-
-The backprop creation dialog allows you to specify the network topology and neuron types. See the [feed forward](feedForward) creation dialog documentation for details on these settings.
-
-By default, the input layer uses linear neurons while hidden and output layers use logistic sigmoid neurons, which is appropriate for many classification and regression tasks.
+Create one with `Insert > Add subnetwork > Backprop`. The creation dialog sets the layers and neuron types, as for a [feed forward](feedForward) network. By default the input layer is linear and the hidden and output layers are logistic sigmoids, which suits many classification and regression tasks.
 
 ## Training
 
-Training a backprop network involves specifying input data, target data, and then running the backpropagation algorithm. The general process is covered in [Supervised Learning](../learning/supervisedLearning). To open the training dialog, double-click on the interaction box labeled "Backprop".
-
-Once the network is trained to perform a particular input-output mapping, it can be linked to other networks or components in Simbrain, or used on its own with the validation tab to test new patterns.
+Double-click the interaction box to open the training dialog. Training follows the general [supervised learning](../learning/supervisedLearning) process. The validation tab tests the trained network on new patterns.
 
 ## Right Click Menu
 
 Common right-click items are described on the [subnetwork](.) page.
 
-- **Train...:** Opens the training dialog to edit and train the backprop network.
+- **Train...:** Open the training dialog

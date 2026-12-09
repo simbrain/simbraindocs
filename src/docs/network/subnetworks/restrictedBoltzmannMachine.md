@@ -9,120 +9,56 @@ nav_order: 65
 
 # Restricted Boltzmann Machine
 
-A [Restricted Boltzmann Machine](https://en.wikipedia.org/wiki/Restricted_Boltzmann_machine) (RBM) is an unsupervised learning model that can learn hidden representations of data. RBMs are a type of generative neural network that can model the probability distribution of input data and generate new samples similar to the training data. They consist of two layers: a visible layer (representing the input data) and a hidden layer (representing learned features), with connections only between layers (no connections within a layer).
+A [restricted Boltzmann machine](https://en.wikipedia.org/wiki/Restricted_Boltzmann_machine) (RBM) is a generative network that learns, without supervision, to model the probability distribution of its inputs, and can generate new samples like them. It has a visible layer, for the data, and a hidden layer, which learns features, connected only to each other and not within a layer. RBMs are used for feature learning and dimensionality reduction, pre-training deep networks, pattern completion, and denoising.
 
-<img src="/assets/images/rbmNetwork.png" alt="Restricted Boltzmann Machine" style="width: 49%;" />
+<img src="/assets/images/rbmNetwork.png" alt="A restricted Boltzmann machine: a grid of visible units, a grid of hidden units, and the weight matrix between them, with the energy in the interaction box" style="width: 49%;" />
 
-Example RBM showing the visible layer, hidden layer, and weight matrix connecting them. The interaction box displays the current energy value of the network.
-
-RBMs are particularly useful for:
-- Feature learning and dimensionality reduction
-- Pre-training deep neural networks
-- Generative modeling and pattern completion
-- Data compression and denoising
-
-The network uses a contrastive divergence algorithm for training, which alternates between positive and negative phases to adjust weights and biases.
+The interaction box shows the network's current energy.
 
 To see an RBM in action, try `Simulations > Associative memory > Restricted Boltzmann machine`.
 
-## Structure
-
-The RBM consists of:
-- A visible layer (input neurons arranged in a grid)
-- A hidden layer (feature neurons arranged in a grid)
-- A weight matrix with full connectivity between visible and hidden layers (no connections within layers)
-- Bias terms for both visible and hidden layers
-- Training data management for unsupervised learning
-
 ## Algorithm
 
-The RBM implements a two-phase learning algorithm based on the energy function:
-
-**Energy Function:**
+The network's energy is
 
 $$
-E = -\sum_i (v_i \cdot \text{bias}_{v_i}) - \sum_j (h_j \cdot \text{bias}_{h_j}) - \sum_i \sum_j (v_i \cdot w_{ij} \cdot h_j)
+E = -\sum_i v_i b_{v_i} - \sum_j h_j b_{h_j} - \sum_i \sum_j v_i w_{ij} h_j
 $$
 
-where $$ v $$ are visible units, $$ h $$ are hidden units, and $$ w $$ are weights.
+where $$v$$ are the visible units, $$h$$ the hidden units, $$b$$ their biases, and $$w$$ the weights. Units are stochastic and binary: each unit's sigmoid output is the probability that it is set to 1.
 
-**Training Process:**
+Training uses contrastive divergence:
 
-1. Positive Phase: Given visible data, compute hidden unit probabilities using sigmoid activation, then sample binary values from these probabilities.
-
-2. Negative Phase: From the sampled hidden states, reconstruct the visible layer and then re-compute hidden states (this gives "reconstructed" or "negative" samples).
-
-3. Weight Updates: Update weights and biases based on the difference between positive and negative phases:
-   ```
-   Δw = learning_rate * (positive_gradient - negative_gradient)
-   ```
-
-4. Sampling: Both visible and hidden units use stochastic binary sampling, where sigmoid outputs are treated as probabilities for setting units to 1 or 0.
+1. Positive phase: from the data on the visible layer, compute hidden probabilities and sample hidden states.
+2. Negative phase: from the hidden states, reconstruct the visible layer, then recompute the hidden states.
+3. Update the weights and biases by the learning rate times the difference between the positive and negative phases.
 
 ## Training
 
-RBMs implement the unsupervised network interface and can be trained on datasets loaded into the network. The general process is covered in [Unsupervised Learning](../learning/unsupervisedLearning). Double-click the interaction box to open the training dialog.
+Double-click the interaction box to open the training dialog. The general process is covered in [unsupervised learning](../learning/unsupervisedLearning). Unlike a Hopfield network, an RBM needs many passes through the data, how many depending on the patterns. The energy should generally fall as it trains.
 
-RBMs use the contrastive divergence algorithm for training. The interaction box displays the current energy state of the network, which should generally decrease during training to indicate convergence.
+A random dataset is generated when the network is created. To train on your own patterns, an [Image World](../../worlds/imageworld) is a convenient way to make them:
 
-The training dialog provides a step button to train once through the dataset. Unlike SOM and Competitive networks which use iterative learning with decaying parameters, RBMs typically process the dataset in discrete training passes.
+1. Right-click the visible layer and select `Add Image World`. This creates and couples an Image World and clamps the layer. If you later remove the Image World, you may need to unclamp the layer. The coupling can also be made by hand with [Add inputs](../../workspace/couplings#add-inputs-and-set-activation).
+2. Load or draw patterns in the Image World.
+3. Show each pattern in turn, right-click the RBM, and select `Add current pattern to training data`.
+4. Open the training dialog and press `Show matrix plot` to see how the patterns correlate. See [matrix plots](../../utilities/tables#matrix-plot). RBMs cope with correlated patterns better than Hopfield networks do.
 
-### Training Multiple Patterns
+To use a trained RBM for pattern completion, set some visible units and let the network fill in the rest. Because it is stochastic, the same input can give slightly different outputs. Inputs work best scaled between 0 and 1.
 
-A common workflow for training an RBM is to create a series of patterns and add them to the training dataset before training. Since the visible layer is a neuron array, you can use an [Image World](../../worlds/imageworld) to create and load patterns:
+## Parameters
 
-1. Create the RBM network
-2. Right-click on the visible layer and select `Add Image World` (this automatically creates and couples an Image World, and clamps the layer so it can display the image input).
-
-   **Note:** If you later remove the image world, you may need to unclamp the array. You can also create the coupling manually using [Add inputs](../../workspace/couplings#add-inputs-and-set-activation).
-3. Load or create patterns in the Image World (e.g., load images or draw patterns)
-4. For each pattern you want to train on:
-   - Display the pattern in the Image World (it will automatically update the visible layer)
-   - Right-click on the RBM network and select `Add current pattern to training data` from the context menu
-5. Once all patterns are added, open the training dialog (double-click the interaction box or use `Edit / Train RBM` from the context menu)
-6. In the training dialog, press the `Show matrix plot` button to visualize the correlation matrix of your training patterns
-
-The matrix plot shows pairwise correlations between all training patterns (see [Tables](../../utilities/tables#matrix-plot) for more on matrix plots). Unlike Hopfield networks, RBMs can handle more correlated patterns, but examining the correlation structure can still provide insight into the relationships between your training data.
-
-### Training Parameters
-
-RBMs typically require multiple training iterations per pattern. Unlike Hopfield networks which often train with a single iteration, RBMs use iterative gradient descent with contrastive divergence. The number of training iterations depends on the complexity of your patterns and how well you want the network to learn them.
-
-The **learning rate** controls the step size for weight updates during training. Typical values range from 0.01 to 0.1. A higher learning rate leads to faster learning but may cause instability, while a lower learning rate is more stable but requires more training iterations. The learning rate can be adjusted in the network's properties or through the training dialog.
-
-## Creation / Editing
-
-When creating an RBM, you specify:
-
-- **Number of visible inputs**: The number of input neurons, corresponding to the dimensionality of your input data (e.g., 784 for 28x28 pixel images).
-
-- **Number of hidden units neurons**: The number of hidden neurons that will learn feature representations. This is typically smaller than the visible layer for compression tasks or larger for feature extraction.
-
-### Initial Data
-By default, a random dataset is generated for initial training. You can replace this with your own data through the training interface.
-
-## Properties and Parameters
-
-- Grid mode: Both layers are displayed in grid format for better visualization
-- Bias Display: Bias values can be shown or hidden in the GUI
-- Stochastic Sampling: Units use probabilistic binary activation rather than continuous values
-- Randomization: Weights and biases can be randomized using network preferences
-- Training Data: Supports loading custom datasets for training
-
-## Usage Tips
-
-- Start with a smaller hidden layer for basic feature extraction
-- Monitor the energy function - it should generally decrease during training
-- The network can be used for pattern completion by setting some visible units and letting the network fill in missing values
-- For best results, normalize input data to the range [0,1]
-- The stochastic nature means identical inputs may produce slightly different outputs
+- **Number of visible inputs:** Size of the visible layer, the dimension of the data, such as 784 for 28×28 images. Set when the network is created.
+- **Number of hidden units:** Size of the hidden layer. Smaller than the visible layer for compression, larger for feature extraction. Set when the network is created.
+- **Learning rate:** Step size of each update. Higher is faster but less stable. Values from 0.01 to 0.1 are typical.
+- **RBM weight randomizer** and **RBM bias randomizer:** [Randomizers](../../utilities/randomizers) used by Randomize
 
 ## Right Click Menu
 
 Common right-click items are described on the [subnetwork](.) page.
 
-- **Add current pattern to training data:** Add the current visible layer activations to the training dataset.
-- **Train on current pattern...:** Opens a dialog to train the RBM on the current visible layer activations for a specified number of iterations.
-- **Train once on current pattern:** Train the RBM on the current visible layer activations for one iteration. Keyboard shortcut: <kbd>t</kbd>
-- **Train...:** Opens the training dialog to edit and train the RBM.
-- **Randomize:** Randomize weights, biases, and neuron activations. Keyboard shortcut: <kbd>r</kbd>. Uses the RBM's built-in randomizers (configurable in the network's properties), not the default randomizers from network preferences.
+- **Add current pattern to training data:** Add the visible layer's activations
+- **Train on current pattern...:** Train on the visible layer's activations for a given number of iterations
+- **Train once on current pattern** (<kbd>t</kbd>)
+- **Train...:** Open the training dialog
+- **Randomize** (<kbd>r</kbd>): Randomize weights, biases, and activations, using the RBM's own randomizers

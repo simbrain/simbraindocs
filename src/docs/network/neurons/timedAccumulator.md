@@ -28,43 +28,19 @@ Where:
 
 ## How It Works
 
-The neuron updates its state in discrete time steps. During each time step, the model first checks if the neuron is in the refractory period. If not, it calculates the softmax probabilities for each incoming synapse and decides whether to spike based on these probabilities and a random draw. If the neuron spikes, it enters the refractory period for a predefined time. If no spike occurs, the neuron remains inactive.
-
-The update rule for the neuron is as follows:
-
-1. If the neuron is in the refractory period, it cannot spike and will return without any change.
-2. If the neuron spikes spontaneously (with the probability set by Spike prob.), the activation is set to 1, and it spikes.
-3. If the neuron does not spike spontaneously, it checks each synapse's softmax probability to determine if it should spike based on the incoming synapse strength and the softmax probability.
-4. The spike probability for each synapse is given by:
+On each time step, a neuron in its refractory period does nothing. Otherwise it may spike spontaneously, with probability *Spike prob.*, setting its activation to 1. If it does not, each incoming synapse may make it spike, with probability
 
 $$
 P(\text{spike}) = \frac{\kappa \cdot \text{PSR}}{\text{expSum}}
 $$
 
-Where:
-- **PSR** is the **Post-synaptic response** for the synapse,
-- **expSum** is the sum of the exponentiated synaptic weights.
+where PSR is the synapse's post-synaptic response and expSum is the sum of the exponentiated weights. After a spike the neuron enters its refractory period.
 
 ## Parameters
 
-### Ref. Period
+- **Ref. period**: Time after a spike before the neuron can spike again
+- **Spike prob.**: Probability of spiking spontaneously, regardless of input
+- **Shape parameter** ($$b$$): Steepness of the softmax, which sets how sharply the neuron distinguishes stronger from weaker weights
+- **Gain** ($$\kappa$$): Scales the overall probability of spiking
 
-The refractory period defines how long it takes before the neuron can spike again after a spike. Controls the duration of inactivity after each spike.
-
-### Spike Prob.
-
-The probability that the neuron will spike spontaneously regardless of input. Raising this allows for spontaneous firing in the absence of significant inputs.
-
-### Shape Parameter (b)
-
-The parameter that controls the steepness of the softmax function. Affects how dramatically the neuron responds to varying synaptic weights.
-
-### Gain ($$ \kappa $$)
-
-Scales the probability of spikes based on the synaptic weights. Allows for adjustment of overall spiking probability, influencing the strength of the neuron's response.
-
-
-For other adjustable properties like noise and sigmoid function type, see [common neuron properties](/docs/network/neurons/index#common-neuron-properties)
-
-
-
+For all other parameters, see [common neuron properties](/docs/network/neurons/index#common-neuron-properties)

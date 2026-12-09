@@ -9,18 +9,19 @@ nav_order: 20
 
 # Jump and Decay
 
-This response function produces an instantaneous jump in the post-synaptic response equal to the synaptic strength, followed by an exponential decay back to a baseline response at a rate proportional to the time constant.
+When a spike arrives, the post-synaptic response jumps to the synaptic strength, then decays exponentially back to a baseline:
 
 $$
-\large PSR(t)_{ij} = w_{ij}e ^ \left({\Delta_t} / {\tau} \right) + b
+PSR_{ij}(t) = (w_{ij} - b)\, e^{-\Delta_t / \tau} + b
 $$
 
-Where $$PSR(t)_{ij}$$ is the post-synaptic response of the synapse connecting neuron $$j$$ to $$i$$, $$w_{ij}$$ is the synaptic strength, $$\Delta_t$$ is the difference between time of the last spike at neuron $$j$$ and the current time, $$\tau$$ is the decay time constant, and $$b$$ is the baseline value that $$PSR_{ij}$$ decays to over time.
+where $$w_{ij}$$ is the strength of the synapse from neuron $$j$$ to $$i$$, $$\Delta_t$$ is the time since neuron $$j$$ last spiked, $$\tau$$ is the time constant, and $$b$$ is the baseline.
 
-All spike responders use the incoming synaptic strength as the jump height.
+## Parameters
 
-- **Base-Line**: The post-synaptic response value when no spikes have occurred. Alternatively, the post-synaptic response to which the spike responder decays over time.
 
-- **Time constant**: Time constant of decay (ms). Roughly the time it takes to decay to near-baseline. Larger time constants produce slower decay.
+- **Base-Line**: The response with no recent spikes, which it decays toward
 
-- **Use convolution**: If true the current spike response adds the PSR from the previous iteration, which smoothes out the response.
+- **Time constant**: Time constant of the decay in ms. Larger values decay more slowly.
+
+- **Use convolution**: Add each new jump to the current response instead of replacing it, so closely spaced spikes build on each other

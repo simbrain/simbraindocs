@@ -8,7 +8,7 @@ has_children: false
 
 # Random
 
-The Random rule is an activity generator that assigns a new random activation value to the neuron at each time step. Values are sampled from a specified probability distribution, typically uniform by default. This rule is useful for producing stochastic inputs or modeling spontaneous fluctuations in neural activity.
+The Random rule is an activity generator that assigns a new random activation value to the neuron at each time step. Values are sampled from a specified probability distribution. This rule is useful for producing stochastic inputs or modeling spontaneous fluctuations in neural activity.
 
 At each step:
 
@@ -25,8 +25,6 @@ This generator produces uncorrelated outputs across time steps, and it ignores a
 
 ## Parameters
 
-- **Noise Generator**: A probability distribution used to sample random values.
-
-Random activity generators produce a random value at each update over time; they have their activation set by noise generators. For details how the noise generator works, click **[here](/docs/utilities/randomizers)**.
+- **Noise Generator**: The [randomizer](/docs/utilities/randomizers) values are drawn from
 
 For all other parameters, see [common neuron properties](/docs/network/neurons/index#common-neuron-properties)

@@ -8,11 +8,11 @@ has_children: false
 
 # Prune Weights Action
 
-Removes synapses with weak connection strengths by deleting any synapse where the absolute value of its weight is below a specified threshold. This action is useful for cleaning up networks with many near-zero weights, simplifying network structure, or implementing weight pruning strategies.
+Deletes each touched synapse whose absolute strength is below a threshold, for example to clear out near-zero weights.
 
 # Parameters
 
-- **Threshold**: The minimum absolute weight value to keep. Any synapse with `|strength| < threshold` will be deleted. Default is 0.5.
+- **Threshold**: Smallest absolute strength to keep
 
 For [common properties](.#common-properties) like Letter, Color, and Radius, see the main wand tool page.
 

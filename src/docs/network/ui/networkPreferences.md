@@ -9,11 +9,9 @@ nav_order: 20
 
 # Network Preferences
 
-The Network Preferences dialog can be opened from `File > Preferences > Network preferences...` in the Simbrain desktop, or by pressing <kbd>Cmd/Ctrl+,</kbd> in a network window. These preferences are global settings that apply to all networks in the Simbrain workspace.
+Network preferences apply to all networks. Open them from `File > Preferences > Network preferences...` in the Simbrain desktop, or with <kbd>Cmd/Ctrl+,</kbd> in a network window.
 
 ## Colors
-
-The Colors tab allows customization of all visual color elements in the network display:
 
 - **Network background color**: Background color of the network canvas
 - **Node hot color**: Color for neurons with high positive activation or excitatory polarity  
@@ -31,13 +29,10 @@ The Colors tab allows customization of all visual color elements in the network 
 
 ## GUI
 
-The GUI tab controls visual display settings and interface behavior:
-
 - **Nudge amount**: Distance in pixels to move selected objects when using Shift + arrow keys
 - **Neuron activation decimal places**: Number of decimal places to display in neuron activation text
 - **Tooltip decimal places**: Number of decimal places to display in neuron tooltips
-- **Min synapse size**: Minimum visual diameter for synapse circles in pixels
-- **Max synapse size**: Maximum visual diameter for synapse circles in pixels
+- **Min synapse size** and **Max synapse size**: Smallest and largest synapse disc, in pixels
 - **Visibility threshold**: Hide individual synapses when [synapse groups](../synapsegroups) exceed this number of synapses
 - **Weight matrix target-source format**: If yes, each row of a [weight matrix](../arraysMatrices) corresponds to an output and each column corresponds to an input. If no (source-target format), each row corresponds to an input and each column corresponds to an output
 - **Matrix image max width/height**: Maximum size of the weight matrix image in pixels in either dimension (width or height)
@@ -50,8 +45,6 @@ The GUI tab controls visual display settings and interface behavior:
 
 ## Model
 
-The Model tab contains parameters that affect network simulation behavior:
-
 - **Default network time step**: Default time step for network simulation in milliseconds. Neurons that numerically integrate differential equations use this as their integration time step. When the network is in continuous mode, each iteration advances by this value
 - **Default learning rate**: Default learning rate for [learning algorithms](../learning/)
 
@@ -61,21 +54,10 @@ The Model tab contains parameters that affect network simulation behavior:
 
 ## Randomizers
 
-The Randomizers tab configures the [probability distributions](../../utilities/randomizers) used when randomizing network elements:
+The [randomizers](../../utilities/randomizers) used when randomizing network elements:
 
-- **Weight randomizer**: Default randomizer for all free weights and [weight matrices](../arraysMatrices), regardless of polarity. Used by:
-  - `Randomize selection` menu item (keyboard shortcut R)
-  - `Randomize symmetric` menu item for weight matrices
-  - Quick randomization operations throughout the network
-  
-  This randomizer can produce both positive and negative values, potentially changing the polarity of connections. For weight matrices, consider using the [weight matrix histogram dialog](../arraysMatrices#weight-matrix-histogram-dialog) for more specialized initialization strategies.
+- **Weight randomizer**: Used to randomize free weights and [weight matrices](../arraysMatrices), as with <kbd>r</kbd> and `Randomize symmetric`. It can produce positive and negative values, so it can change the sign of weights. For weight matrices, the [weight matrix histogram dialog](../arraysMatrices#weight-matrix-histogram-dialog) offers more initialization strategies.
 
-- **Excitatory randomizer**: Randomizer for all weights from excitatory neurons. Applying this will not change the polarity constraint of a neuron
-
-- **Inhibitory randomizer**: Randomizer for all weights from inhibitory neurons. Applying this will not change the polarity constraint of a neuron  
-
-- **Activation randomizer**: Randomizer for initial neuron activation values
-
-- **Bias randomizer**: Randomizer for all neuron biases
-
-Each randomizer can be configured with different probability distributions (Normal, Uniform, Log-Normal, etc.) and their parameters. Click the details button to configure distribution-specific settings.
+- **Excitatory randomizer** and **Inhibitory randomizer**: Used for weights from excitatory and inhibitory neurons, keeping their sign
+- **Activation randomizer**: Used for neuron activations
+- **Bias randomizer**: Used for neuron biases

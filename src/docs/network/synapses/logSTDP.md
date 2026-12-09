@@ -10,16 +10,9 @@ nav_order: 95
 
 # Log-STDP Rule
 
-An implementation of Log-STDP (Logarithmic Spike-Timing Dependent Plasticity) as introduced by Gilson and Fukai (2011). Log-STDP is a variant of [STDP](stdp) that pushes weight values toward a log-normal distribution, addressing weight divergence issues common in standard STDP implementations.
+Log-STDP is a variant of [STDP](stdp), introduced by Gilson and Fukai (2011), that pushes weights toward a log-normal distribution. Standard STDP tends to drive weights apart without limit. Log-STDP keeps them stable while still letting individual synapses specialize, and the long-tailed distribution it produces fits experimental data on synaptic strengths.
 
-## Overview
-
-Log-STDP helps with weight stability while allowing for synaptic specialization. Unlike standard additive or multiplicative STDP, Log-STDP:
-
-- Prevents weight divergence by pushing weights toward a log-normal distribution
-- Allows for specialization of synapses
-- Fits well with experimental data concerning synaptic efficacy
-- Uses different LTD rules depending on weight magnitude
+Like STDP, it works only between spiking neurons.
 
 ## How It Works
 
@@ -34,26 +27,22 @@ The weight change depends on the spike timing difference $$ \Delta t = t_{\text{
 
 When $$ \Delta t < 0 $$ (pre before post, LTP):
 $$
-\Delta w = \eta \cdot c_+ \cdot e^{-|\Delta t|/\tau_+} \cdot e^{-|w|/(\beta J_0)} \cdot (1 + \text{noise})
+\Delta w = \eta \cdot c_+ \cdot e^{-\lvert \Delta t \rvert/\tau_+} \cdot e^{-\lvert w \rvert/(\beta J_0)} \cdot (1 + \text{noise})
 $$
 
 When $$ \Delta t > 0 $$ (post before pre, LTD):
 $$
-\Delta w = -\eta \cdot c_- \cdot e^{-|\Delta t|/\tau_-} \cdot f(|w|) \cdot (1 + \text{noise})
+\Delta w = -\eta \cdot c_- \cdot e^{-\lvert \Delta t \rvert/\tau_-} \cdot f(\lvert w \rvert) \cdot (1 + \text{noise})
 $$
 
-where $$ f(|w|) $$ depends on weight magnitude relative to $$ J_0 $$.
+where $$ f(\lvert w \rvert) $$ depends on weight magnitude relative to $$ J_0 $$.
 
 **For negative weights:** 
 The rule uses a simplified anti-hebbian approach.
 
-## Requirements
-
-Log-STDP only works with spiking neurons. Both the source and target neurons must use spiking update rules for the learning rule to function properly.
-
 ## Parameters
 
-Log-STDP inherits the standard STDP parameters:
+It has the same parameters as [STDP](stdp):
 
 - **Tau plus**: Time constant for LTP.
 - **Tau minus**: Time constant for LTD.
@@ -61,15 +50,6 @@ Log-STDP inherits the standard STDP parameters:
 - **W-**: Learning rate constant for LTD ($$ c_- $$)
 - **Learning rate**: Global learning rate $$ \eta $$.
 - **Hebbian**: If true, use hebbian learning, else anti-hebbian
-
-## Applications
-
-Log-STDP is particularly useful for:
-
-- Long-term stable learning without weight divergence
-- Networks requiring specialized synapses with diverse strengths
-- Models attempting to match biological weight distributions
-- Avoiding the instability common in standard STDP implementations
 
 ## Reference
 

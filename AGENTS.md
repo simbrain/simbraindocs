@@ -86,6 +86,7 @@ Write what people look up or could not guess, and cut what the UI shows on its o
 - Keep a plain sentence saying what a feature is good for, such as watching a group of neurons' relative activations in a bar chart
 - Keep human-written passages with some personality, such as a framing question ("Conceptually, the sensor asks: ...") or a rationale for a design. Trim around them, cut them lightly, and keep their voice rather than flattening them into spec prose
 - Short subsections, one per kind of input or option, often read more easily than one compressed paragraph
+- Cut generic bullet lists of uses or benefits ("useful for: feature learning, pre-training, ...") and vague catch-all sections ("Properties and Parameters", "Usage Tips") that list things without saying anything specific. Fold any real content into prose, and check listed settings against the code, since such sections often describe settings that don't exist
 - Don't describe UI positions ("from left to right"), which change
 - Reference pages (menus, shortcuts, parameters) stay complete but terse. Walkthrough and feature pages can be cut harder
 

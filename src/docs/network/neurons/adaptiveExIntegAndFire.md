@@ -41,8 +41,6 @@ When $$v$$ crosses a fixed peak voltage, the neuron emits a spike:
 - $$v \leftarrow v_{reset}$$  
 - $$w \leftarrow w + b$$
 
-Refractory period can be optionally enforced to avoid consecutive spiking too close in time.
-
 ## Parameters
 
 **Membrane voltage**

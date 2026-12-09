@@ -8,37 +8,41 @@ has_children: false
 
 # Morris-Lecar Neuron
 
-The [Morris Lecar](https://en.wikipedia.org/wiki/Morris%E2%80%93Lecar_model) neuron model (also see this [Scholarpedia](http://www.scholarpedia.org/article/Morris-Lecar_model) article) is a 2-dimensional neuron model which models neural dynamics based on calcium and potassium conductances. A simplification of Hodgkin-Huxley dynamics without the sodium channels. Potassium and calcium can capture many of the core dynamics.
+The [Morris-Lecar](https://en.wikipedia.org/wiki/Morris%E2%80%93Lecar_model) model (see also [Scholarpedia](http://www.scholarpedia.org/article/Morris-Lecar_model)) is a two-variable neuron model based on calcium and potassium conductances. It simplifies [Hodgkin-Huxley](hodgkinHuxley) dynamics by leaving out the sodium channels, since potassium and calcium capture many of the core dynamics. In the family tree of two-variable models, Hodgkin-Huxley came first, then [FitzHugh-Nagumo](fitzhughNagumo), then Morris-Lecar.
 
-Part of a family of 2-variable neuron activation models.
+Activation is the membrane potential. The parameters are described below, but it may help to simply think of them as the parameters of a complex dynamical system. Similar parameters are described in more detail on the [AdEx](adaptiveExIntegAndFire) page.
 
-As a family tree, Hodgkin-Huxley came first, then FitzHugh-Nagumo, then Morris-Lecar.
-
-Membrane potential is what shows as activation.
-
-Parameter descriptions are given here though it may help to simply think of these as the parameters of a complex dynamical system. More detailed description of similar parameters are in the **[AdEx](adaptiveExIntegAndFire.md)** docs.
-
-The model tracks membrane voltage $$V$$ and a potassium gating variable $$w_K$$:
+The model tracks the membrane voltage $$V$$ and a potassium gating variable $$w_K$$, the fraction of potassium channels open:
 
 $$
-\frac{dV}{dt} = \frac{I_{bg} - I_{ion} + I_{syn} + I_{noise}}{C}
+\begin{align*}
+C \frac{dV}{dt} &= I_{bg} + I_{syn} + I_{noise} - I_{ion} \\[2mm]
+\frac{dw_K}{dt} &= \phi \, \lambda(V) \left(K_{\infty}(V) - w_K\right)
+\end{align*}
 $$
 
+The ionic current is the sum of calcium, potassium, and leak currents, each pulling the voltage toward its own equilibrium potential:
+
 $$
-\frac{dw_K}{dt} = \phi \cdot \lambda(V) \cdot \left(K_{\infty}(V) - w_K\right)
+\begin{align*}
+I_{ion} &= I_{Ca} + I_K + I_L \\[2mm]
+I_{Ca} &= g_{Ca} \, m_{\infty}(V) (V - V_{Ca}) \\[2mm]
+I_K &= g_K \, w_K (V - V_K) \\[2mm]
+I_L &= g_L (V - V_L)
+\end{align*}
 $$
 
-Where:
+Calcium channels open at once as the voltage rises, to the level $$m_{\infty}(V)$$. Potassium channels move more slowly toward their own level $$K_{\infty}(V)$$, at a rate set by $$\lambda(V)$$:
 
-- $$I_{ion} = I_{Ca} + I_K + I_L$$ is the total ionic current.
-- $$I_{Ca} = g_{Ca} \cdot m_{\infty}(V) \cdot (V - V_{Ca})$$
-- $$I_K = g_K \cdot w_K \cdot (V - V_K)$$
-- $$I_L = g_L \cdot (V - V_L)$$
-- $$m_{\infty}(V) = 0.5 \cdot (1 + \tanh((V - V_{m1}) / V_{m2}))$$
-- $$K_{\infty}(V) = 0.5 \cdot (1 + \tanh((V - V_{w1}) / V_{w2}))$$
-- $$\lambda(V) = \cosh((V - V_{w1}) / 2V_{w2})$$
+$$
+\begin{align*}
+m_{\infty}(V) &= \tfrac{1}{2}\left(1 + \tanh\frac{V - V_{m1}}{V_{m2}}\right) \\[2mm]
+K_{\infty}(V) &= \tfrac{1}{2}\left(1 + \tanh\frac{V - V_{w1}}{V_{w2}}\right) \\[2mm]
+\lambda(V) &= \cosh\frac{V - V_{w1}}{2V_{w2}}
+\end{align*}
+$$
 
-A spike is recorded if the membrane potential exceeds a fixed **threshold**.
+A spike is recorded when the voltage exceeds the threshold.
 
 ## Parameters
 

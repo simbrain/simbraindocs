@@ -15,7 +15,7 @@ Let $$a$$ be the current activation and $$b$$ the baseline. The decay behavior f
 - Relative decay:
 
   $$
-  \Delta a = \text{decayFraction} \cdot |a - b|
+  \Delta a = \text{decayFraction} \cdot \lvert a - b \rvert
   $$
 
 - Absolute decay:

@@ -9,22 +9,17 @@ nav_order: 40
 
 # Convolutional Neural Network
 
-Convolutional neural networks are documented in the main [Convolutional Neural Networks](../convolutionalNeuralNetworks) page, which covers tensor layers, filters, pooling, flattening, receptive field tracing, training, and CNN shape notation used in node labels.
+A convolutional neural network subnetwork wraps a CNN, so one network update runs a full forward pass through its tensor layers, flattening, and dense layers. CNNs themselves are covered on the [convolutional neural networks](../convolutionalNeuralNetworks) page.
 
-A ConvolutionalNeuralNetwork subnetwork wraps a CNN pipeline so one network update performs a full forward pass through the tensor stages, flatten connector, and dense layers.
+## Creating a CNN
 
-## Creation Dialog
+`Insert > Add subnetwork > Convolutional neural network` opens a dialog that builds the network from top to bottom. Set the input tensor shape, add convolution and pooling stages and any dense layers, and set the number of outputs. The dialog shows the shape after each stage, so it is usually the simplest way to build a CNN from scratch.
 
-Create a new CNN using `Insert > Add subnetwork > Convolutional neural network`. This opens a creation dialog that builds the pipeline from top to bottom. Specify the input tensor shape, add convolution and pooling stages, add dense layers if needed, and set the output neuron count.
-
-The dialog computes the output shape after each tensor stage, so it is usually the simplest way to create a complete CNN from scratch. Each convolution stage creates a new tensor layer and a convolution connector. Each pooling stage creates a new tensor layer and a pooling connector. The final tensor is flattened to a NeuronArray and then connected to the dense and output layers.
-
-You can also create the same structure manually from the network canvas. Start with a tensor layer, use its right-click menu to add convolution, pooling, and flatten layers outward, then wrap the completed input-to-output pipeline with `Create convolutional neural network`.
+A CNN can also be built by hand on the canvas. Start with a tensor layer, use its right-click menu to add convolution, pooling, and flatten layers, then wrap the finished pipeline with `Create convolutional neural network`.
 
 ## Right Click Menu
 
 Common right-click items are described on the [subnetwork](.) page.
 
-- **Train...**: Opens the CNN training dialog.
-- **Add current data to training set**: Adds the current input tensor activations and output array activations to the CNN training set.
-- **Add current data to testing set**: Adds the current input tensor activations and output array activations to the CNN testing set.
+- **Train...**: Open the CNN training dialog
+- **Add current data to training set** and **Add current data to testing set**: Add the current input and output activations to the training or testing set

@@ -8,26 +8,15 @@ nav_order: 130
 
 # Subnetworks
 
-Subnetworks are a special kind of network model that can encompass multiple [neuron collections](../neuroncollections), [synapse groups](../synapsegroups), [neuron arrays](../arraysMatrices), [weight matrices](../arraysMatrices), and custom update rules. They appear in the network with an outline around their components and a custom interaction box that shows the subnetwork name.
+A subnetwork groups [neuron collections](../neuroncollections), [synapse groups](../synapsegroups), [neuron arrays](../arraysMatrices), and [weight matrices](../arraysMatrices) into one model, often with its own update and training algorithm, such as backprop, a self-organizing map, or a restricted Boltzmann machine. It is drawn with an outline around its parts and an interaction box with its name. Deleting the interaction box deletes everything inside. Each type has its own page.
 
-Subnetworks provide a way to organize complex network structures and implement specialized algorithms like backpropagation, self-organizing maps, and restricted Boltzmann machines. Some subnetworks include built-in training capabilities accessible through their interaction box.
-
-For more information on specific types of subnetwork, see the items in the menu on the right.
-
-The input nodes of many subnetworks are, by default, clamped. This makes it easier to manually set and test their values. However, if you want to connect other neurons to the input nodes of a subnetwork, you should unclamp the input neurons.
+The input neurons of many subnetworks are clamped, which makes it easy to set and test their values by hand. To drive them from other neurons, unclamp them.
 
 # Common Menu Items
 
-Right-click on a subnetwork's interaction box to access these common menu items. Specific subnetworks may have additional menu items described on their individual pages.
+Right-clicking a subnetwork's interaction box shows these items, along with any described on its own page:
 
-- **Clear (<kbd>c</kbd>):** Clear all activations in the subnetwork (set to 0).
-- **Randomize (<kbd>r</kbd>):** Randomize the subnetwork using its specific randomization logic. Some subnetworks (like Hopfield and Restricted Boltzmann Machine) have their own built-in randomizers that are used instead of the network preference randomizers. Other subnetworks use the default randomizers configured in [network preferences](../ui/networkPreferences#randomizers).
-- **Cut:** Copy the subnetwork and delete it.
-- **Copy:** Copy the subnetwork to buffer so it can be pasted.
-- **Rename:** Rename the subnetwork.
-- **Remove network:** Delete the subnetwork.
-- **Edit:** Open the editor dialog for the subnetwork.
-
-
-
-
+- **Clear** (<kbd>c</kbd>): Set all activations to 0
+- **Randomize** (<kbd>r</kbd>): Randomize the subnetwork. Some, such as Hopfield and restricted Boltzmann machine, use their own randomizers. Others use the randomizers in [network preferences](../ui/networkPreferences#randomizers)
+- **Edit**: Edit the subnetwork's properties
+- **Cut**, **Copy**, **Rename**, **Remove network**

@@ -8,45 +8,27 @@ nav_order: 60
 
 # Spiking Neurons
 
-Some types of neuron [update rule](neurons)s produce discrete "spikes" (instantaneous firing events). When they do, the neuron and the lines leading out from it (the "axon") turn a different color (by default yellow). This framework is used to create more biologically realistic simulations. In these models, activation (the number shown in the neuron) is usually interpreted as a voltage potential, and when that number passes a threshold the neuron "fires," and sends a signal to other neurons.
+Some neuron [update rules](neurons) produce "spikes", instantaneous firing events. These are used for more biologically realistic simulations. Activation, the number shown in the neuron, is usually a membrane potential, and when it passes a threshold the neuron fires and signals the neurons it connects to.
 
-Since spikes are discrete events without a numerical value, some way of converting them into numbers is required when a spike arrives at a synapse. This is handled using [spike responders](spikeresponders).
+Since a spike has no numerical value, it has to be turned into a number when it reaches a synapse. [Spike responders](spikeresponders) do this.
 
-<img src="/assets/images/spikingNonSpiking.gif" alt="spiking vs. nonspiking" style="width:500px; border: 2px solid black;"/>
+<img src="/assets/images/spikingNonSpiking.gif" alt="A spiking neuron firing, and the neuron it connects to responding with a jump that decays" style="width:500px; border: 2px solid black;"/>
 
-To see a [spike responder](spikeresponders) in action and get a sense of how PSRs work, try `Simulations > Feature demos > Network > Spike responders`.
+To see spike responders in action, try `Simulations > Feature demos > Network > Spike responders`. For a larger spiking network, try `Simulations > Neuroscience > Networks > Spiking network`.
 
 ## Visualizing Spikes
 
-When synapses are visible in the network panel, they turn yellow when their source neuron spikes, creating a visual effect that makes it easy to see signal propagation through the network (To see spikees in action, try the spiking network [simulation](../simulations/) (`Simulations > Neuroscience > Networks > Spiking network`). However, displaying many synapses can slow down the simulation.
+When a neuron spikes, it and its outgoing synapses turn the spiking color, yellow by default, so you can watch signals spread through the network. Drawing many synapses slows a simulation, so in large networks you can press <kbd>5</kbd> or use `View > Toggle weight visibility` to hide them, or use [Only show synapses when spiking](ui/networkMenu#only-show-synapses-when-spiking) to show each one only briefly as it carries a spike.
 
-For better performance while still observing spike activity, you have several options:
+## Spike Times
 
-- **Toggle synapse visibility**: Press <kbd>5</kbd> or use `View > Toggle weight visibility` to hide synapses entirely. This significantly improves performance in large networks.
-- **Show only when spiking**: Enable [Only show synapses when spiking](ui/networkMenu.html#only-show-synapses-when-spiking) to hide synapses by default and only display them briefly when they transmit a spike. This provides an intermediate option between full visibility and complete hiding.
-
-See the [network menus](ui/networkMenu.html) page for more visibility options.
-
-
-## Spike Timing / Implementation Notes
-
-When a spiking neuron fires, two key pieces of information are tracked:
-
-- **Spike state**: A boolean indicating whether the neuron spiked in the current time step
-- **Last spike time**: The simulation time when the neuron most recently spiked
-
-The last spike time is initialized to negative infinity, indicating the neuron has never spiked. This value is updated each time the neuron fires and is used by learning rules like STDP to calculate spike timing differences.
-
-You can access spike information in [scripts](../simulations/):
+Each spiking neuron records whether it spiked on the current time step and the time of its last spike, which learning rules like [STDP](synapses/stdp) use. In [scripts](../simulations/):
 
 ```kotlin
 if (neuron.isSpike) {
     println("Neuron spiked at time ${neuron.lastSpikeTime}")
 }
 ```
-
-For neuron arrays, spike data is stored as arrays that can be accessed through the array's data holder.
-
 
 # Historical Comments
 
@@ -76,13 +58,11 @@ These models include recovery variables that simulate the depletion and replenis
 
 ## Background Currents
 
-Without some background current, a neuron requires a significant amount of input to reach the threshold needed to fire a spike, which is unrealistic. Excessive input can push the neuron into an unstable state, leading to seizure-like activity.
+Without some background current, a neuron needs a lot of input to reach threshold, which is unrealistic, and too much input can push it into unstable, seizure-like activity.
 
 Neurons naturally maintain a sub-threshold excited state due to the averaged activity from other neurons. This background activity keeps them close to the boundary between quiescence and excitability, facilitating synaptic transmission.
 
 ## Avoiding Instability
-
-Some tips to avoid instability in neuron models:
 
 - The time step should be small, but 0.1 is usually sufficient.
 - Be careful with time constants: they must be positive and non-zero.
@@ -91,13 +71,11 @@ Some tips to avoid instability in neuron models:
 
 # List of Spiking Neurons
 
-The following spiking neuron update rules are available in Simbrain:
-
-- [Adaptive Exponential Integrate and Fire](/docs/network/neurons/adaptiveExIntegAndFire.html)
-- [FitzHugh-Nagumo](/docs/network/neurons/fitzhughNagumo.html)
-- [Hodgkin-Huxley](/docs/network/neurons/hodgkinHuxley.html)
-- [Integrate-and-Fire](/docs/network/neurons/integrateAndFire.html)
-- [Izhikevich](/docs/network/neurons/izhikevich.html)
-- [Morris-Lecar](/docs/network/neurons/morrisLecar.html)
-- [Spiking Threshold](/docs/network/neurons/spikingThreshold.html)
-- [Stochastic Spike Generator](/docs/network/neurons/stochastic.html)
+- [Adaptive Exponential Integrate and Fire](neurons/adaptiveExIntegAndFire)
+- [FitzHugh-Nagumo](neurons/fitzhughNagumo)
+- [Hodgkin-Huxley](neurons/hodgkinHuxley)
+- [Integrate-and-Fire](neurons/integrateAndFire)
+- [Izhikevich](neurons/izhikevich)
+- [Morris-Lecar](neurons/morrisLecar)
+- [Spiking Threshold](neurons/spikingThreshold)
+- [Stochastic Spike Generator](neurons/stochastic)

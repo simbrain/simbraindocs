@@ -10,7 +10,7 @@ has_children: false
 
 The softmax rule converts a vector of values (logits) into a probability distribution. It is primarily used in classification tasks where outputs represent class probabilities.
 
-Softmax is only available for neuron arrays (matrix type). It cannot be applied to individual free neurons, as softmax requires knowledge of all inputs in a group to normalize them into a probability distribution. Attempting to apply it to free neurons will result in an error.
+It is available only for [neuron arrays](.), since it needs all the inputs in a layer at once.
 
 ## Algorithm
 
@@ -23,20 +23,14 @@ $$
 where:
 
 - $$T$$ is the temperature parameter
-- $$\max(x)$$ is used for numerical stability to prevent overflow
+- $$\max(x)$$ is subtracted to prevent numerical overflow
 
-The output activations sum to 1 and lie in the range [0, 1], making them interpretable as probabilities.
+The activations lie between 0 and 1 and sum to 1, so they can be read as probabilities.
 
 ## Temperature Parameter
 
-The temperature parameter controls the "sharpness" of the probability distribution:
-
-- **$$T > 1$$:** "Hotter" distribution, more uniform and chaotic. Higher temperatures flatten the distribution, making all options more equally likely.
-- **$$T = 1$$:** Standard softmax with no temperature scaling.
-- **$$0 < T < 1$$:** "Cooler" distribution, sharper and more peaked. Lower temperatures make the highest value dominate more strongly.
-
-As temperature approaches 0, softmax approaches argmax (selecting only the maximum value). As temperature increases, the distribution becomes more uniform.
+Temperature sets how sharp the distribution is. At 1 it is standard softmax. Higher temperatures are "hotter", flattening the distribution so all options become more equally likely. Lower temperatures are "cooler", letting the largest value dominate, and as the temperature approaches 0, softmax approaches argmax, which picks only the largest.
 
 ## Parameters
 
-- **Temperature:** Controls the entropy of the output distribution. See the temperature section above for detailed explanation.
+- **Temperature:** $$T$$, described above
