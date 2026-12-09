@@ -7,15 +7,6 @@ nav_order: 200
 
 # Simulations and Scripting
 
-<details closed markdown="block">
-  <summary>
-    Table of contents
-  </summary>
-  {: .text-delta }
-1. TOC
-{:toc}
-</details>
-
 Custom simulations in Simbrain allow you to create sophisticated setups with custom behaviors, update patterns, visualizations, and interactions. You can implement:
 
 - Custom update logic (e.g., specific ordering of component updates)
@@ -24,7 +15,7 @@ Custom simulations in Simbrain allow you to create sophisticated setups with cus
 - Custom logging and analysis
 - Interactive demonstrations and experiments
 
-The best way to understand what's possible is to explore existing simulations using the `simulations` menu. Run several to see different capabilities, then examine their Kotlin source code and modify simple parameters to understand how they work.
+The best way to understand what's possible is to explore existing simulations using the `Simulations` menu. Run several to see different capabilities, then examine their Kotlin source code and modify simple parameters to understand how they work.
 
 Here is an example of a custom simulation built using the framework: `Simulations > Cognitive maps > Agent trails`. It was built using many of the tools and techniques described on this page, including a custom control panel, sidebar documentation, explicit GUI component placement, a network connected to an Odor World and projection plot, couplings between components, and a custom network update action for training the predictor.
 

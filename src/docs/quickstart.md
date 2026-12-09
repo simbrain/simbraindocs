@@ -7,19 +7,19 @@ nav_order: 7
 
 # Quick Start
 
-The fastest way to see Simbrain in action is to run pre-built [simulations](simulations/) from the `Simulations` menu. Open one and press play in the workspace toolbar to watch it run. This guide covers basic workflows for building and running networks. For more details on building networks, see [Building Basics](network/buildingBasics). For a comprehensive list of keyboard shortcuts across all components, see the [Keyboard Shortcuts](shortcuts) reference page.
+The best way to learn Simbrain is to run its pre-built [simulations](simulations/). Most come with a guide that walks you through them.
 
-If you are going to invest time in learning one thing, we suggest the [keyboard shortcuts](shortcuts). They are extremely useful and a preferred way to do things in Simbrain.
+1. Choose a simulation from the `Simulations` menu.
+2. Read the guide in the sidebar panel that opens beside the workspace. If it is hidden, click the info panel button in the toolbar or use `View > Show/hide info panel`.
+3. Scroll down to the Activities section of the guide and follow the steps. Many simulations start with pressing play in the workspace toolbar, but some are driven by buttons or other controls instead.
 
-## Info Panels and Hints
+Throughout these docs, simulations are shown as menu paths like `Simulations > Backprop > Three object detector`. Look for them to find a simulation that demonstrates the topic of a page.
 
-When you first launch Simbrain, hints suggest where to start, such as running a simulation and following the Activities section of its guide. Check *Do not show again* to hide it for good. To see hidden hints again, use `File > Reset hints`.
+Hints point to each of these steps the first time you see them. Check *Do not show again* to hide a hint, and use `File > Reset hints` to see hidden hints again. To keep the sidebar closed until you open it, uncheck *Show info dock by default* in `File > Preferences > Workspace preferences`.
 
-Many simulations include sidebar info panels that explain what the simulation demonstrates and how to interact with it. These panels appear on the side of the workspace and contain helpful documentation specific to each simulation. You can:
-- Toggle the info panel visibility using `View > Show/hide info panel` or the info panel button in the toolbar
-- Control whether info panels appear by default in `File > Preferences > Workspace preferences > Show info dock by default`
+For a conceptual picture of how Simbrain runs, see [Workspace Update](workspace/workspaceUpdate) and [Network Update](network/updateLogic).
 
-You can keep these sidebar panels visible when exploring simulations; they provide useful context and instructions for understanding what you're seeing.
+The rest of this page covers building and running networks by hand. For more on that, see [Building Basics](network/buildingBasics). If you are going to invest time in learning one thing, we suggest the [keyboard shortcuts](shortcuts). They are extremely useful and a preferred way to do things in Simbrain.
 
 ## Working with Networks
 
