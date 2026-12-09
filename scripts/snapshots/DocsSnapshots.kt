@@ -275,6 +275,8 @@ class DocsSomSnapshot : UiSnapshotDef {
                         mouse.location = point(mouse.location.x + dx * 3 / d, mouse.location.y + dy * 3 / d)
                         scope.workspace.iterateSuspend()
                     }
+                    // Auto tour stops on each object for 50 updates
+                    scope.workspace.iterateSuspend(50)
                 }
             }
             val gouda = objects.first { it.entityType == org.simbrain.world.odorworld.entities.EntityType.Gouda }

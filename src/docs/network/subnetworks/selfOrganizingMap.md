@@ -52,6 +52,8 @@ where $$ \alpha $$ is the current learning rate.
 - **Learning decay rate:** The rate at which the learning rate decreases after each iteration.
 - **Neighborhood decay rate:** The amount that the neighborhood size decreases after each iteration.
 
+Kohonen trains a map in two phases. In the ordering phase the neighborhood covers more than half the map and shrinks to about one neuron, which arranges similar inputs near each other. In the convergence phase the neighborhood stays small while learning continues at a low rate, which spreads the inputs across the neurons. A new SOM's defaults give both phases: its neighborhood starts at a size based on the map's width and reaches zero well before the learning rate becomes small. When changing these parameters, have the neighborhood reach zero while the learning rate is still around a quarter of its starting value.
+
 ## Training
 
 Double-click the interaction box to open the training dialog. The general process is covered in [unsupervised learning](../learning/unsupervisedLearning). The interaction box shows the current learning rate and neighborhood size as they shrink.
