@@ -1,5 +1,6 @@
 """Generate feedForward.svg (network/subnetworks/feedForward.md), synapseConventions.svg (network/synapses/index.md),
 neuronConventions.svg (network/neurons/index.md),
+polarity.svg (the polarity section of network/neurons/index.md),
 and oneToOneVertical/Horizontal/Bidirectional.svg (network/connections/oneToOne.md).
 """
 import math
@@ -83,3 +84,19 @@ pairs('oneToOneVertical.svg', [(x, 120) for x in xs], [(x, 30) for x in xs], 220
 ys = [30, 80, 130]
 pairs('oneToOneHorizontal.svg', [(30, y) for y in ys], [(150, y) for y in ys], 180, 160)
 pairs('oneToOneBidirectional.svg', [(30, y) for y in ys], [(150, y) for y in ys], 180, 160, both=True)
+
+# Polarity: border color of the source (Simbrain's hot and cool node colors) and the sign of its outgoing weights
+R = 16; body = []
+for cx, border, discs, name in [(60, '#D5584F', ['#C0392B', '#C0392B'], 'excitatory'),
+                                (190, '#5082C4', ['#2C6FB5', '#2C6FB5'], 'inhibitory'),
+                                (320, '#222', ['#C0392B', '#2C6FB5'], 'none')]:
+    src = (cx, 125)
+    for (tx, d) in zip((cx - 30, cx + 30), discs):
+        s_, e = edge(src, (tx, 35), R, R + 5)
+        body.append(f'  <line x1="{f(s_[0])}" y1="{f(s_[1])}" x2="{f(e[0])}" y2="{f(e[1])}" stroke="#444" stroke-width="1"/>')
+        body.append(f'  <circle cx="{f(e[0])}" cy="{f(e[1])}" r="5" fill="{d}" stroke="none"/>')
+        body.append(f'  <circle cx="{tx}" cy="35" r="{R}" fill="#fff"/>')
+    width = '' if border == '#222' else ' stroke-width="2.5"'
+    body.append(f'  <circle cx="{cx}" cy="125" r="{R}" fill="#fff" stroke="{border}"{width}/>')
+    body.append(f'  <text x="{cx}" y="172" text-anchor="middle" fill="#666" stroke="none" font-size="13">{name}</text>')
+write('polarity.svg', 380, 182, body)

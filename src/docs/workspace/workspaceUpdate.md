@@ -22,6 +22,8 @@ To avoid the delay, or to update things in a particular order, open `File > Edit
 
 Remove actions with `Remove`, and reorder them by dragging or with the arrow buttons. To make a change reach a plot in the same iteration, for example, replace the default action with actions that update the network, then the coupling to the plot, then the plot.
 
+<img src="/assets/images/workspaceUpdate.svg" alt="The default action updates all couplings and then all components, so a plot shows the previous iteration. Updating the network, its coupling, and then the plot shows the current one" style="max-width: 90%;"/>
+
 An action can appear more than once, to update a component twice per iteration. Once the default action is removed, components and couplings added later are not updated until their actions are added.
 
 [Simulations](../simulations) can also add custom actions. The Performance tab in the [bottom dock](propertyTabs) shows how long each action takes.

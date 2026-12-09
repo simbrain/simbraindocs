@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 160" width="220" height="160" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="none" stroke="#222" stroke-width="1.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#222" stroke="none"/>
+    </marker>
+    <marker id="garrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#888" stroke="none"/>
+    </marker>
+  </defs>
+  <line x1="40" y1="116" x2="40" y2="46" marker-end="url(#arrow)"/>
+  <line x1="48" y1="118.5" x2="100.8" y2="43.1" marker-end="url(#arrow)"/>
+  <line x1="51.4" y1="121.9" x2="167" y2="39.3" marker-end="url(#arrow)"/>
+  <line x1="102" y1="118.5" x2="49.2" y2="43.1" marker-end="url(#arrow)"/>
+  <line x1="110" y1="116" x2="110" y2="46" marker-end="url(#arrow)"/>
+  <line x1="118" y1="118.5" x2="170.8" y2="43.1" marker-end="url(#arrow)"/>
+  <line x1="168.6" y1="121.9" x2="53" y2="39.3" marker-end="url(#arrow)"/>
+  <line x1="172" y1="118.5" x2="119.2" y2="43.1" marker-end="url(#arrow)"/>
+  <line x1="180" y1="116" x2="180" y2="46" marker-end="url(#arrow)"/>
+  <circle cx="40" cy="130" r="14" fill="#fff"/>
+  <circle cx="110" cy="130" r="14" fill="#fff"/>
+  <circle cx="180" cy="130" r="14" fill="#fff"/>
+  <circle cx="40" cy="30" r="14" fill="#fff"/>
+  <circle cx="110" cy="30" r="14" fill="#fff"/>
+  <circle cx="180" cy="30" r="14" fill="#fff"/>
+</svg>

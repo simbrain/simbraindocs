@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 182" width="380" height="182" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="none" stroke="#222" stroke-width="1.5">
+  <line x1="54.9" y1="109.8" x2="36.6" y2="54.9" stroke="#444" stroke-width="1"/>
+  <circle cx="36.6" cy="54.9" r="5" fill="#C0392B" stroke="none"/>
+  <circle cx="30" cy="35" r="16" fill="#fff"/>
+  <line x1="65.1" y1="109.8" x2="83.4" y2="54.9" stroke="#444" stroke-width="1"/>
+  <circle cx="83.4" cy="54.9" r="5" fill="#C0392B" stroke="none"/>
+  <circle cx="90" cy="35" r="16" fill="#fff"/>
+  <circle cx="60" cy="125" r="16" fill="#fff" stroke="#D5584F" stroke-width="2.5"/>
+  <text x="60" y="172" text-anchor="middle" fill="#666" stroke="none" font-size="13">excitatory</text>
+  <line x1="184.9" y1="109.8" x2="166.6" y2="54.9" stroke="#444" stroke-width="1"/>
+  <circle cx="166.6" cy="54.9" r="5" fill="#2C6FB5" stroke="none"/>
+  <circle cx="160" cy="35" r="16" fill="#fff"/>
+  <line x1="195.1" y1="109.8" x2="213.4" y2="54.9" stroke="#444" stroke-width="1"/>
+  <circle cx="213.4" cy="54.9" r="5" fill="#2C6FB5" stroke="none"/>
+  <circle cx="220" cy="35" r="16" fill="#fff"/>
+  <circle cx="190" cy="125" r="16" fill="#fff" stroke="#5082C4" stroke-width="2.5"/>
+  <text x="190" y="172" text-anchor="middle" fill="#666" stroke="none" font-size="13">inhibitory</text>
+  <line x1="314.9" y1="109.8" x2="296.6" y2="54.9" stroke="#444" stroke-width="1"/>
+  <circle cx="296.6" cy="54.9" r="5" fill="#C0392B" stroke="none"/>
+  <circle cx="290" cy="35" r="16" fill="#fff"/>
+  <line x1="325.1" y1="109.8" x2="343.4" y2="54.9" stroke="#444" stroke-width="1"/>
+  <circle cx="343.4" cy="54.9" r="5" fill="#2C6FB5" stroke="none"/>
+  <circle cx="350" cy="35" r="16" fill="#fff"/>
+  <circle cx="320" cy="125" r="16" fill="#fff" stroke="#222"/>
+  <text x="320" y="172" text-anchor="middle" fill="#666" stroke="none" font-size="13">none</text>
+</svg>

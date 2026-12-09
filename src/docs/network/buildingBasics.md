@@ -57,7 +57,7 @@ Select the sources and press <kbd>1</kbd>. Then select the targets and press <kb
 
 The same neurons can be both sources and targets. To make a recurrent network from a set of neurons, press <kbd>n</kbd>, <kbd>1</kbd>, <kbd>Shift+2</kbd>, <kbd>a</kbd>, <kbd>r</kbd>.
 
-The same actions are in the `Connect` menu, where `Connect > Connect neurons` lets you pick a [connection strategy](connections) in a dialog. Connections respect neuron polarity. To set weights from distributions after connecting, use the [synapse adjustment dialog](synapses/synapseAdjustment).
+The same actions are in the `Connect` menu, where `Connect > Connect neurons` lets you pick a [connection strategy](connections) in a dialog. Connections respect neuron [polarity](neurons/#polarity). To set weights from distributions after connecting, use the [synapse adjustment dialog](synapses/synapseAdjustment).
 
 # Setting Properties
 

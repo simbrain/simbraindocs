@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 159" width="790" height="159" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="none" stroke="#222" stroke-width="1.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#222" stroke="none"/>
+    </marker>
+    <marker id="garrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#888" stroke="none"/>
+    </marker>
+  </defs>
+  <line x1="16" y1="85" x2="184" y2="85" stroke-width="1"/>
+  <rect x="20" y="61.7" width="34" height="23.3" fill="#555" stroke="none"/>
+  <circle cx="37" cy="109" r="16" fill="#fff"/>
+  <text x="37" y="113" text-anchor="middle" fill="#222" stroke="none" font-size="11">1</text>
+  <rect x="62" y="15" width="34" height="70" fill="#555" stroke="none"/>
+  <circle cx="79" cy="109" r="16" fill="#fff"/>
+  <text x="79" y="113" text-anchor="middle" fill="#222" stroke="none" font-size="11">3</text>
+  <rect x="104" y="38.3" width="34" height="46.7" fill="#555" stroke="none"/>
+  <circle cx="121" cy="109" r="16" fill="#fff"/>
+  <text x="121" y="113" text-anchor="middle" fill="#222" stroke="none" font-size="11">2</text>
+  <rect x="146" y="73.3" width="34" height="11.7" fill="#555" stroke="none"/>
+  <circle cx="163" cy="109" r="16" fill="#fff"/>
+  <text x="163" y="113" text-anchor="middle" fill="#222" stroke="none" font-size="11">0.5</text>
+  <text x="100" y="149" text-anchor="middle" fill="#666" stroke="none" font-size="13">logits</text>
+  <line x1="192" y1="50" x2="220" y2="50" marker-end="url(#arrow)"/>
+  <line x1="226" y1="85" x2="394" y2="85" stroke-width="1"/>
+  <rect x="230" y="83.9" width="34" height="1.1" fill="#555" stroke="none"/>
+  <circle cx="247" cy="109" r="16" fill="#fff"/>
+  <text x="247" y="113" text-anchor="middle" fill="#222" stroke="none" font-size="11">0.02</text>
+  <rect x="272" y="24.7" width="34" height="60.3" fill="#555" stroke="none"/>
+  <circle cx="289" cy="109" r="16" fill="#fff"/>
+  <text x="289" y="113" text-anchor="middle" fill="#222" stroke="none" font-size="11">0.86</text>
+  <rect x="314" y="76.8" width="34" height="8.2" fill="#555" stroke="none"/>
+  <circle cx="331" cy="109" r="16" fill="#fff"/>
+  <text x="331" y="113" text-anchor="middle" fill="#222" stroke="none" font-size="11">0.12</text>
+  <rect x="356" y="84.6" width="34" height="0.4" fill="#555" stroke="none"/>
+  <circle cx="373" cy="109" r="16" fill="#fff"/>
+  <text x="373" y="113" text-anchor="middle" fill="#222" stroke="none" font-size="11">0.01</text>
+  <text x="310" y="149" text-anchor="middle" fill="#666" stroke="none" font-size="13">T = 0.5</text>
+  <line x1="416" y1="85" x2="584" y2="85" stroke-width="1"/>
+  <rect x="420" y="79" width="34" height="6" fill="#555" stroke="none"/>
+  <circle cx="437" cy="109" r="16" fill="#fff"/>
+  <text x="437" y="113" text-anchor="middle" fill="#222" stroke="none" font-size="11">0.09</text>
+  <rect x="462" y="40.8" width="34" height="44.2" fill="#555" stroke="none"/>
+  <circle cx="479" cy="109" r="16" fill="#fff"/>
+  <text x="479" y="113" text-anchor="middle" fill="#222" stroke="none" font-size="11">0.63</text>
+  <rect x="504" y="68.8" width="34" height="16.2" fill="#555" stroke="none"/>
+  <circle cx="521" cy="109" r="16" fill="#fff"/>
+  <text x="521" y="113" text-anchor="middle" fill="#222" stroke="none" font-size="11">0.23</text>
+  <rect x="546" y="81.4" width="34" height="3.6" fill="#555" stroke="none"/>
+  <circle cx="563" cy="109" r="16" fill="#fff"/>
+  <text x="563" y="113" text-anchor="middle" fill="#222" stroke="none" font-size="11">0.05</text>
+  <text x="500" y="149" text-anchor="middle" fill="#666" stroke="none" font-size="13">T = 1</text>
+  <line x1="606" y1="85" x2="774" y2="85" stroke-width="1"/>
+  <rect x="610" y="71.5" width="34" height="13.5" fill="#555" stroke="none"/>
+  <circle cx="627" cy="109" r="16" fill="#fff"/>
+  <text x="627" y="113" text-anchor="middle" fill="#222" stroke="none" font-size="11">0.19</text>
+  <rect x="652" y="58.7" width="34" height="26.3" fill="#555" stroke="none"/>
+  <circle cx="669" cy="109" r="16" fill="#fff"/>
+  <text x="669" y="113" text-anchor="middle" fill="#222" stroke="none" font-size="11">0.38</text>
+  <rect x="694" y="66.2" width="34" height="18.8" fill="#555" stroke="none"/>
+  <circle cx="711" cy="109" r="16" fill="#fff"/>
+  <text x="711" y="113" text-anchor="middle" fill="#222" stroke="none" font-size="11">0.27</text>
+  <rect x="736" y="73.6" width="34" height="11.4" fill="#555" stroke="none"/>
+  <circle cx="753" cy="109" r="16" fill="#fff"/>
+  <text x="753" y="113" text-anchor="middle" fill="#222" stroke="none" font-size="11">0.16</text>
+  <text x="690" y="149" text-anchor="middle" fill="#666" stroke="none" font-size="13">T = 3</text>
+</svg>

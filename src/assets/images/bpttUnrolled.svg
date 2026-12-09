@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" width="420" height="260" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="none" stroke="#222" stroke-width="1.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#222" stroke="none"/>
+    </marker>
+    <marker id="garrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#888" stroke="none"/>
+    </marker>
+  </defs>
+  <rect x="35" y="30" width="70" height="30" rx="4" fill="#fff"/>
+  <text x="70" y="50" text-anchor="middle" fill="#222" stroke="none" font-size="13">output</text>
+  <rect x="35" y="110" width="70" height="30" rx="4" fill="#fff"/>
+  <text x="70" y="130" text-anchor="middle" fill="#222" stroke="none" font-size="13">hidden</text>
+  <rect x="35" y="190" width="70" height="30" rx="4" fill="#fff"/>
+  <text x="70" y="210" text-anchor="middle" fill="#222" stroke="none" font-size="13">input</text>
+  <line x1="70" y1="189" x2="70" y2="142" marker-end="url(#arrow)"/>
+  <line x1="70" y1="109" x2="70" y2="62" marker-end="url(#arrow)"/>
+  <text x="70" y="248" text-anchor="middle" fill="#666" stroke="none" font-size="13">t−2</text>
+  <rect x="175" y="30" width="70" height="30" rx="4" fill="#fff"/>
+  <text x="210" y="50" text-anchor="middle" fill="#222" stroke="none" font-size="13">output</text>
+  <rect x="175" y="110" width="70" height="30" rx="4" fill="#fff"/>
+  <text x="210" y="130" text-anchor="middle" fill="#222" stroke="none" font-size="13">hidden</text>
+  <rect x="175" y="190" width="70" height="30" rx="4" fill="#fff"/>
+  <text x="210" y="210" text-anchor="middle" fill="#222" stroke="none" font-size="13">input</text>
+  <line x1="210" y1="189" x2="210" y2="142" marker-end="url(#arrow)"/>
+  <line x1="210" y1="109" x2="210" y2="62" marker-end="url(#arrow)"/>
+  <text x="210" y="248" text-anchor="middle" fill="#666" stroke="none" font-size="13">t−1</text>
+  <rect x="315" y="30" width="70" height="30" rx="4" fill="#fff"/>
+  <text x="350" y="50" text-anchor="middle" fill="#222" stroke="none" font-size="13">output</text>
+  <rect x="315" y="110" width="70" height="30" rx="4" fill="#fff"/>
+  <text x="350" y="130" text-anchor="middle" fill="#222" stroke="none" font-size="13">hidden</text>
+  <rect x="315" y="190" width="70" height="30" rx="4" fill="#fff"/>
+  <text x="350" y="210" text-anchor="middle" fill="#222" stroke="none" font-size="13">input</text>
+  <line x1="350" y1="189" x2="350" y2="142" marker-end="url(#arrow)"/>
+  <line x1="350" y1="109" x2="350" y2="62" marker-end="url(#arrow)"/>
+  <text x="350" y="248" text-anchor="middle" fill="#666" stroke="none" font-size="13">t</text>
+  <line x1="105" y1="120" x2="173" y2="120" marker-end="url(#arrow)"/>
+  <line x1="175" y1="131" x2="107" y2="131" stroke="#888" stroke-width="1.2" marker-end="url(#garrow)"/>
+  <line x1="245" y1="120" x2="313" y2="120" marker-end="url(#arrow)"/>
+  <line x1="315" y1="131" x2="247" y2="131" stroke="#888" stroke-width="1.2" marker-end="url(#garrow)"/>
+  <text x="140" y="162" text-anchor="middle" fill="#666" stroke="none" font-size="13">error</text>
+</svg>

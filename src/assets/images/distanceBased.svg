@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 180" width="470" height="180" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="none" stroke="#222" stroke-width="1.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#222" stroke="none"/>
+    </marker>
+    <marker id="garrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#888" stroke="none"/>
+    </marker>
+  </defs>
+  <line x1="118" y1="92" x2="102" y2="92" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <line x1="134" y1="92" x2="150" y2="92" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <line x1="126" y1="84" x2="126" y2="68" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <line x1="126" y1="100" x2="126" y2="116" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <line x1="120.3" y1="86.3" x2="99.1" y2="65.1" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <line x1="131.7" y1="97.7" x2="152.9" y2="118.9" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <line x1="131.7" y1="86.3" x2="152.9" y2="65.1" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <line x1="118.8" y1="95.6" x2="66.9" y2="121.5" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <line x1="133.2" y1="95.6" x2="185.1" y2="121.5" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <line x1="133.2" y1="88.4" x2="185.1" y2="62.5" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <line x1="118.8" y1="88.4" x2="66.9" y2="62.5" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <circle cx="24" cy="24" r="8" fill="#fff"/>
+  <circle cx="24" cy="58" r="8" fill="#fff"/>
+  <circle cx="24" cy="92" r="8" fill="#fff"/>
+  <circle cx="24" cy="126" r="8" fill="#fff"/>
+  <circle cx="24" cy="160" r="8" fill="#fff"/>
+  <circle cx="58" cy="24" r="8" fill="#fff"/>
+  <circle cx="58" cy="58" r="8" fill="#fff"/>
+  <circle cx="58" cy="92" r="8" fill="#fff"/>
+  <circle cx="58" cy="126" r="8" fill="#fff"/>
+  <circle cx="58" cy="160" r="8" fill="#fff"/>
+  <circle cx="92" cy="24" r="8" fill="#fff"/>
+  <circle cx="92" cy="58" r="8" fill="#fff"/>
+  <circle cx="92" cy="92" r="8" fill="#fff"/>
+  <circle cx="92" cy="126" r="8" fill="#fff"/>
+  <circle cx="92" cy="160" r="8" fill="#fff"/>
+  <circle cx="126" cy="24" r="8" fill="#fff"/>
+  <circle cx="126" cy="58" r="8" fill="#fff"/>
+  <circle cx="126" cy="92" r="8" fill="#fff" stroke-width="3"/>
+  <circle cx="126" cy="126" r="8" fill="#fff"/>
+  <circle cx="126" cy="160" r="8" fill="#fff"/>
+  <circle cx="160" cy="24" r="8" fill="#fff"/>
+  <circle cx="160" cy="58" r="8" fill="#fff"/>
+  <circle cx="160" cy="92" r="8" fill="#fff"/>
+  <circle cx="160" cy="126" r="8" fill="#fff"/>
+  <circle cx="160" cy="160" r="8" fill="#fff"/>
+  <circle cx="194" cy="24" r="8" fill="#fff"/>
+  <circle cx="194" cy="58" r="8" fill="#fff"/>
+  <circle cx="194" cy="92" r="8" fill="#fff"/>
+  <circle cx="194" cy="126" r="8" fill="#fff"/>
+  <circle cx="194" cy="160" r="8" fill="#fff"/>
+  <circle cx="228" cy="24" r="8" fill="#fff"/>
+  <circle cx="228" cy="58" r="8" fill="#fff"/>
+  <circle cx="228" cy="92" r="8" fill="#fff"/>
+  <circle cx="228" cy="126" r="8" fill="#fff"/>
+  <circle cx="228" cy="160" r="8" fill="#fff"/>
+  <line x1="345" y1="150" x2="455" y2="150"/>
+  <line x1="345" y1="150" x2="345" y2="50"/>
+  <polyline points="345,60 349,60.7 353,62.8 357,66.2 361,70.7 365,76.1 369,82.3 373,88.9 377,95.7 381,102.5 385,109.2 389,115.4 393,121.2 397,126.3 401,130.9 405,134.8 409,138.1 413,140.8 417,143 421,144.8 425,146.2 429,147.2 433,148 437,148.6 441,149.1 445,149.4 449,149.6 453,149.7"/>
+  <text x="400" y="168" text-anchor="middle" fill="#666" stroke="none" font-size="13">distance</text>
+  <text x="339" y="56" text-anchor="end" fill="#666" stroke="none" font-size="13">probability</text>
+</svg>

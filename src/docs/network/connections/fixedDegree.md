@@ -11,6 +11,8 @@ nav_order: 30
 
 Gives each neuron a fixed number of connections, in or out, to randomly chosen neurons, optionally only within a radius.
 
+<img src="/assets/images/fixedDegree.svg" alt="With a fixed outdegree of 2, each of three sources connects to exactly two randomly chosen targets. With a fixed indegree of 3, each of three targets receives connections from exactly three sources" style="width:440px;"/>
+
 ## Parameters
 
 - **Degree**: The number of connections allowed to or from each neuron.

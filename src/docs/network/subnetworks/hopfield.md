@@ -11,7 +11,10 @@ nav_order: 60
 
 A discrete [Hopfield network](http://www.scholarpedia.org/article/Hopfield_network) is a set of binary neurons recurrently connected to each other. It stores memories, such as patterns representing letters, and retrieves them from partial patterns, a task called pattern completion. It illustrates the concept of an attractor: each memory is an attractor and a partial cue is an initial condition. The network can also be understood as minimizing an energy function, whose value decreases as it settles into a stored pattern.
 
-<img src="/assets/images/hopfieldNetwork.png" alt="A Hopfield network's grid of neurons and its recurrent weight matrix, with the network's energy shown in its interaction box" style="width: 49%;" />
+<div style="display:flex; gap:24px; align-items:center;">
+<img src="/assets/images/hopfield.svg" alt="Six neurons, each connected to every other by symmetric weights and none to itself" style="width:28%;"/>
+<img src="/assets/images/hopfieldNetwork.png" alt="A Hopfield network's grid of neurons and its recurrent weight matrix, with the network's energy shown in its interaction box" style="width:62%;" />
+</div>
 
 The interaction box shows the network's current energy.
 

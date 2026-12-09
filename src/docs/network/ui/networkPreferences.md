@@ -14,7 +14,7 @@ Network preferences apply to all networks. Open them from `File > Preferences > 
 ## Colors
 
 - **Network background color**: Background color of the network canvas
-- **Node hot color**: Color for neurons with high positive activation or excitatory polarity  
+- **Node hot color**: Color for neurons with high positive activation or excitatory [polarity](../neurons/#polarity)  
 - **Node cool color**: Color for neurons with low/negative activation or inhibitory polarity
 - **Connection line color**: Color for connections between neurons
 - **Spiking color**: Color used to highlight neurons and connections when spiking

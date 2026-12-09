@@ -13,7 +13,10 @@ A simple recurrent network (SRN), or [Elman network](https://en.wikipedia.org/wi
 
 To get a feel for this, use `Simulations > Language > Next-word prediction (SRN)`.
 
-<img src="/assets/images/srn.png" alt="An SRN with input, hidden, context, and output layers, the context layer feeding back into the hidden layer" style="width:400px;"/>
+<div style="display:flex; gap:24px; align-items:center;">
+<img src="/assets/images/srn.svg" alt="Input, hidden, and output layers, with a context layer beside the input. The hidden layer is copied into the context layer, which feeds back into the hidden layer on the next step" style="width:38%;"/>
+<img src="/assets/images/srn.png" alt="An SRN with input, hidden, context, and output layers, the context layer feeding back into the hidden layer" style="width:52%;"/>
+</div>
 
 A new SRN, made with `Insert > Add subnetwork > SRN (simple recurrent network)`, comes with a "bouncing" dataset to train on. A single active unit bounces back and forth across the input, as in (1,0,0) > (0,1,0) > (0,0,1) > (0,1,0) > (1,0,0), and the network learns to predict the next pattern. The same input (0,1,0) must produce different outputs depending on what came before, and the network resolves this using its context layer, whose state depends on the history. This kind of auto-regressive learning is common in machine learning, and it needs no labeled data, since the target at each step is simply the next item in the sequence.
 

@@ -89,7 +89,7 @@ Connections go from source neurons to target neurons. Mark the source neurons fi
 - **Create sparse connection**: Connect source to target neurons sparsely, given a sparsity
 - **Decay selected weights based on axon length**: Weaken selected weights according to the distance between their neurons, using a [decay function](../../utilities/decayFunctions)
 - **Prune selected weights**: Remove selected weights whose absolute strength is below a threshold
-- **Randomize polarity of selected neurons**: Randomly make selected neurons excitatory or inhibitory
+- **Randomize polarity of selected neurons**: Randomly make selected neurons excitatory or inhibitory. See [polarity](../neurons/#polarity)
 - **Export Simbrain web format**: Export the network to a JSON file
 - **Show network debug info**: Show debug information about every model in the network, useful when iterating on [simulations](../../simulations/) with an AI assistant.
 

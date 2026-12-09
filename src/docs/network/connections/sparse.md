@@ -11,7 +11,7 @@ nav_order: 100
 
 Creates a subset of all possible connections between source and target neurons, controlled by a density parameter.
 
-## Dynamic Behavior
+<img src="/assets/images/sparse.svg" alt="The same source and target neurons connected at density 0.25 and at density 0.5" style="width:360px;"/>
 
 Unlike other strategies, Sparse keeps existing connections and adjusts them to reach the target density, adding connections when the density is too low and randomly removing them when it is too high. Going from 10% to 20% density adds only the missing 10%, and applying the same density again changes nothing. This makes it possible to tune connectivity without losing carefully set weights.
 

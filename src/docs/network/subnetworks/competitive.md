@@ -13,7 +13,7 @@ A competitive network is a layer of neurons that compete to represent clusters o
 
 <img src="/assets/images/competitiveNetwork.png" alt="A trained competitive network: pattern 1 is on the inputs and the output unit labeled P1 wins, with each of the five patterns labeled on its own unit" style="width:380px;"/>
 
-From the `Simulations > Competitive > Competitive network (simple)` simulation. This network has been trained on patterns P1-P5 and currently cannot distinguish P1-P3.
+From the `Simulations > Competitive > Competitive network (simple)` simulation. This network has been trained on patterns P1-P5, and each is won by its own unit.
 
 The network has a clamped input layer connected all to all to the competitive layer, a [neuron collection](../neuroncollections).
 

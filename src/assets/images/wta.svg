@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 426 159" width="426" height="159" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="none" stroke="#222" stroke-width="1.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#222" stroke="none"/>
+    </marker>
+    <marker id="garrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#888" stroke="none"/>
+    </marker>
+  </defs>
+  <line x1="16" y1="85" x2="184" y2="85" stroke-width="1"/>
+  <rect x="20" y="64" width="34" height="21" fill="#555" stroke="none"/>
+  <circle cx="37" cy="109" r="16" fill="#fff"/>
+  <text x="37" y="113" text-anchor="middle" fill="#222" stroke="none" font-size="11">0.3</text>
+  <rect x="62" y="29" width="34" height="56" fill="#555" stroke="none"/>
+  <circle cx="79" cy="109" r="16" fill="#fff"/>
+  <text x="79" y="113" text-anchor="middle" fill="#222" stroke="none" font-size="11">0.8</text>
+  <rect x="104" y="46.5" width="34" height="38.5" fill="#555" stroke="none"/>
+  <circle cx="121" cy="109" r="16" fill="#fff"/>
+  <text x="121" y="113" text-anchor="middle" fill="#222" stroke="none" font-size="11">0.55</text>
+  <rect x="146" y="71" width="34" height="14" fill="#555" stroke="none"/>
+  <circle cx="163" cy="109" r="16" fill="#fff"/>
+  <text x="163" y="113" text-anchor="middle" fill="#222" stroke="none" font-size="11">0.2</text>
+  <line x1="194" y1="50" x2="230" y2="50" marker-end="url(#arrow)"/>
+  <line x1="242" y1="85" x2="410" y2="85" stroke-width="1"/>
+  <rect x="246" y="85" width="34" height="0" fill="#555" stroke="none"/>
+  <circle cx="263" cy="109" r="16" fill="#fff"/>
+  <text x="263" y="113" text-anchor="middle" fill="#222" stroke="none" font-size="11">0</text>
+  <rect x="288" y="15" width="34" height="70" fill="#555" stroke="none"/>
+  <circle cx="305" cy="109" r="16" fill="#fff"/>
+  <text x="305" y="113" text-anchor="middle" fill="#222" stroke="none" font-size="11">1</text>
+  <rect x="330" y="85" width="34" height="0" fill="#555" stroke="none"/>
+  <circle cx="347" cy="109" r="16" fill="#fff"/>
+  <text x="347" y="113" text-anchor="middle" fill="#222" stroke="none" font-size="11">0</text>
+  <rect x="372" y="85" width="34" height="0" fill="#555" stroke="none"/>
+  <circle cx="389" cy="109" r="16" fill="#fff"/>
+  <text x="389" y="113" text-anchor="middle" fill="#222" stroke="none" font-size="11">0</text>
+  <text x="100" y="149" text-anchor="middle" fill="#666" stroke="none" font-size="13">net input</text>
+  <text x="326" y="149" text-anchor="middle" fill="#666" stroke="none" font-size="13">activation</text>
+</svg>

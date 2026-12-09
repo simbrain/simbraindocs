@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 258" width="470" height="258" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="none" stroke="#222" stroke-width="1.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#222" stroke="none"/>
+    </marker>
+    <marker id="garrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#888" stroke="none"/>
+    </marker>
+  </defs>
+  <path d="M110,162 C82,119 110,122 110,82" stroke-width="5"/>
+  <path d="M101,82 L110,68 L119,82 z" fill="#222" stroke="none"/>
+  <rect x="88" y="104" width="44" height="22" rx="3" fill="#fff" stroke="#888"/>
+  <text x="140" y="120" text-anchor="start" fill="#666" stroke="none" font-size="13">interaction box</text>
+  <rect x="38" y="14" width="144" height="52" rx="12" fill="#fff" stroke="#888"/>
+  <circle cx="64" cy="40" r="16" fill="#fff"/>
+  <circle cx="110" cy="40" r="16" fill="#fff"/>
+  <circle cx="156" cy="40" r="16" fill="#fff"/>
+  <rect x="38" y="164" width="144" height="52" rx="12" fill="#fff" stroke="#888"/>
+  <circle cx="64" cy="190" r="16" fill="#fff"/>
+  <circle cx="110" cy="190" r="16" fill="#fff"/>
+  <circle cx="156" cy="190" r="16" fill="#fff"/>
+  <text x="110" y="248" text-anchor="middle" fill="#666" stroke="none" font-size="13">synapses hidden</text>
+  <line x1="314" y1="174" x2="314" y2="58" stroke-width="1" marker-end="url(#arrow)"/>
+  <line x1="318.7" y1="174.7" x2="354.7" y2="57.2" stroke-width="1" marker-end="url(#arrow)"/>
+  <line x1="322.4" y1="176.4" x2="396.6" y2="55.3" stroke-width="1" marker-end="url(#arrow)"/>
+  <line x1="355.3" y1="174.7" x2="319.3" y2="57.2" stroke-width="1" marker-end="url(#arrow)"/>
+  <line x1="360" y1="174" x2="360" y2="58" stroke-width="1" marker-end="url(#arrow)"/>
+  <line x1="364.7" y1="174.7" x2="400.7" y2="57.2" stroke-width="1" marker-end="url(#arrow)"/>
+  <line x1="397.6" y1="176.4" x2="323.4" y2="55.3" stroke-width="1" marker-end="url(#arrow)"/>
+  <line x1="401.3" y1="174.7" x2="365.3" y2="57.2" stroke-width="1" marker-end="url(#arrow)"/>
+  <line x1="406" y1="174" x2="406" y2="58" stroke-width="1" marker-end="url(#arrow)"/>
+  <rect x="338" y="104" width="44" height="22" rx="3" fill="#fff" stroke="#888"/>
+  <rect x="288" y="14" width="144" height="52" rx="12" fill="#fff" stroke="#888"/>
+  <circle cx="314" cy="40" r="16" fill="#fff"/>
+  <circle cx="360" cy="40" r="16" fill="#fff"/>
+  <circle cx="406" cy="40" r="16" fill="#fff"/>
+  <rect x="288" y="164" width="144" height="52" rx="12" fill="#fff" stroke="#888"/>
+  <circle cx="314" cy="190" r="16" fill="#fff"/>
+  <circle cx="360" cy="190" r="16" fill="#fff"/>
+  <circle cx="406" cy="190" r="16" fill="#fff"/>
+  <text x="360" y="248" text-anchor="middle" fill="#666" stroke="none" font-size="13">synapses showing</text>
+</svg>

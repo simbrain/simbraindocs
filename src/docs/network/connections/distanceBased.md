@@ -11,7 +11,9 @@ nav_order: 20
 
 Creates connections probabilistically based on the spatial distance between neurons, using configurable [decay functions](../../utilities/decayFunctions).
 
-The connection probability between two neurons falls off with distance according to a decay function. In polarity mode, there is a separate decay function for each combination of source and target polarity, so that, for example, excitatory neurons can connect over long distances while inhibitory neurons connect locally. Each decay function's base multiplier scales the overall probability.
+<img src="/assets/images/distanceBased.svg" alt="One neuron in a sheet connects mostly to its near neighbors and rarely to distant ones, because connection probability falls off with distance" style="width:420px;"/>
+
+The connection probability between two neurons falls off with distance according to a decay function. In polarity mode, there is a separate decay function for each combination of source and target [polarity](../neurons/#polarity), so that, for example, excitatory neurons can connect over long distances while inhibitory neurons connect locally. Each decay function's base multiplier scales the overall probability.
 
 ## Parameters
 

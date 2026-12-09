@@ -10,6 +10,8 @@ nav_order: 90
 
 A connection strategy creates a pattern of connections from source neurons to target neurons, such as all to all, sparse, or distance-based. It works in two stages: the strategy decides which neurons to connect, and a [weight initializer](#weight-initializers) sets the new weights' strengths. So topology and weights can be controlled separately. Every strategy also sets an [excitatory/inhibitory ratio](#excitatoryinhibitory-ratio).
 
+<img src="/assets/images/connectionStages.svg" alt="A strategy first picks which source and target neurons to connect, then a weight initializer sets each new synapse's strength, shown by disc size" style="width:380px;"/>
+
 Strategies are used in three places:
 
 - The [1-3 trick](../buildingBasics#quick-connect-1-2-and-1-3-tricks), which uses the strategy set in [network preferences](../ui/networkPreferences)

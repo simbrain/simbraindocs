@@ -10,6 +10,13 @@
 package org.simbrain.util.uisnapshot
 
 import kotlinx.coroutines.runBlocking
+import kotlin.math.sin
+import kotlin.math.cos
+import org.simbrain.util.stats.distributions.UniformRealDistribution
+import org.simbrain.plot.timeseries.TimeSeriesPlotComponent
+import org.simbrain.plot.timeseries.RecurrenceView
+import org.simbrain.network.updaterules.LinearRule
+import org.simbrain.network.core.connect
 import org.simbrain.network.NetworkComponent
 import org.simbrain.network.core.Network
 import org.simbrain.network.core.Neuron
@@ -166,6 +173,44 @@ class DocsTimeSeriesSnapshot : UiSnapshotDef {
     }
 }
 
+/**
+ * Two series with recurrence plots below: an oscillator (two linear neurons whose weights rotate their state), whose
+ * recurrence plot shows diagonal lines, and a neuron driven only by noise, whose recurrence plot is scattered.
+ */
+class DocsTimeSeriesRecurrenceSnapshot : UiSnapshotDef {
+    override val name = "timeSeriesRecurrence"
+    override fun build(): Component {
+        val network = Network()
+        val a = Neuron().apply { updateRule = LinearRule(); activation = 1.0 }
+        val b = Neuron().apply { updateRule = LinearRule() }
+        val noisy = Neuron().apply {
+            updateRule = LinearRule().apply { addNoise = true; noiseGenerator = UniformRealDistribution(-1.0, 1.0) }
+        }
+        val t = 2 * Math.PI / 30
+        runBlocking {
+            listOf(a, b, noisy).forEach { network.addNetworkModel(it) }
+            with(network) {
+                listOf(connect(a, a, cos(t)), connect(b, a, -sin(t)), connect(a, b, sin(t)), connect(b, b, cos(t)))
+            }.forEach { it.lowerBound = -1.0; it.upperBound = 1.0; network.addNetworkModel(it) }
+        }
+        val workspace = Workspace()
+        val plot = TimeSeriesPlotComponent("Time series").also { workspace.addWorkspaceComponent(it) }
+        plot.model.timeSeriesList.clear()
+        plot.model.addTimeSeries("Oscillator")
+        plot.model.addTimeSeries("Noise")
+        plot.model.fixedWidth = true
+        plot.model.windowSize = 120
+        plot.model.recurrenceView = RecurrenceView.BOTH
+        repeat(120) { i ->
+            network.update()
+            plot.model.addData(0, i.toDouble(), a.activation)
+            plot.model.addData(1, i.toDouble(), noisy.activation)
+        }
+        Thread.sleep(1500)
+        return docsFrame(workspace, plot, 520, 640)
+    }
+}
+
 /** Forty neurons whose firing probability follows a shared oscillation, so spikes line up in vertical bands. */
 class DocsRasterSnapshot : UiSnapshotDef {
     override val name = "rasterPlot"
@@ -204,7 +249,7 @@ fun runSimNetworkPanel(sim: org.simbrain.custom_sims.NewSimulation, iterations: 
     return panel
 }
 
-/** The SOM smell simulation after the mouse has toured the objects a few times, shown with its world. */
+/** The SOM smell simulation trained as Auto tour trains it, until the learning rate falls to 0.001, with the mouse at the gouda. */
 class DocsSomSnapshot : UiSnapshotDef {
     override val name = "somNetwork"
     override fun build(): Component {
@@ -217,7 +262,10 @@ class DocsSomSnapshot : UiSnapshotDef {
         val objects = world.entityList.filter { it !== mouse }
         val rnd = Random(3)
         runBlocking {
-            repeat(8) {
+            val som = scope.workspace.componentList.filterIsInstance<NetworkComponent>().first().network
+                .getModels<org.simbrain.network.subnetworks.Subnetwork>()
+                .filterIsInstance<org.simbrain.network.subnetworks.SOMNetwork>().first()
+            while (som.somLearningRate > 0.001) {
                 objects.shuffled(rnd).forEach { target ->
                     while (mouse.location.distance(target.location) > 3.0) {
                         val dx = target.location.x - mouse.location.x
@@ -231,14 +279,15 @@ class DocsSomSnapshot : UiSnapshotDef {
             }
             val gouda = objects.first { it.entityType == org.simbrain.world.odorworld.entities.EntityType.Gouda }
             mouse.location = point(gouda.location.x + 20, gouda.location.y + 20)
-            scope.workspace.iterateSuspend()
+            // The coupling delivers the smell sensed on the previous update, so update twice
+            scope.workspace.iterateSuspend(2)
         }
         Thread.sleep(500)
         val net = scope.workspace.componentList.filterIsInstance<NetworkComponent>().first()
         val oc = scope.workspace.componentList.filterIsInstance<org.simbrain.world.odorworld.OdorWorldComponent>().first()
         return docsDesktop(scope.workspace, listOf(
-            net to java.awt.Rectangle(8, 8, 370, 520),
-            oc to java.awt.Rectangle(386, 8, 420, 520)
+            net to java.awt.Rectangle(8, 8, 450, 560),
+            oc to java.awt.Rectangle(466, 8, 450, 560)
         ))
     }
 }

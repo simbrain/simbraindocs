@@ -50,6 +50,8 @@ Polarity is a property of a neuron that constrains the sign of all its outgoing 
 - **Inhibitory**: Blue border. Outgoing weights are always negative, so 5 becomes −5.
 - **None**: Black border. Outgoing weights can have either sign.
 
+<img src="/assets/images/polarity.svg" alt="An excitatory neuron with a red border sends only positive (red) weights, an inhibitory neuron with a blue border only negative (blue) weights, and a neuron without polarity weights of either sign" style="width:340px;"/>
+
 The excitatory/inhibitory ratio of a [connection strategy](../connections) sets weight signs only for neurons without polarity. Polar neurons always keep their constraint.
 
 ## Time Step

@@ -10,6 +10,8 @@ has_children: false
 
 The softmax rule converts a vector of values (logits) into a probability distribution. It is primarily used in classification tasks where outputs represent class probabilities.
 
+<img src="/assets/images/softmax.svg" alt="The same logits turned into probabilities at three temperatures: at 0.5 the largest dominates, at 3 the distribution is nearly flat" style="max-width: 100%;"/>
+
 It is available only for [neuron arrays](.), since it needs all the inputs in a layer at once.
 
 ## Algorithm
