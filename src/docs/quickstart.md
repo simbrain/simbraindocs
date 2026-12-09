@@ -7,17 +7,17 @@ nav_order: 7
 
 # Quick Start
 
+For a conceptual picture of how Simbrain runs, see [Workspace Update](workspace/workspaceUpdate) and [Network Update](network/updateLogic).
+
 The best way to learn Simbrain is to run its pre-built [simulations](simulations/). Most come with a guide that walks you through them.
 
 1. Choose a simulation from the `Simulations` menu.
 2. Read the guide in the sidebar panel that opens beside the workspace. If it is hidden, click the info panel button in the toolbar or use `View > Show/hide info panel`.
 3. Scroll down to the Activities section of the guide and follow the steps. Many simulations start with pressing play in the workspace toolbar, but some are driven by buttons or other controls instead.
 
+Hints point to these steps the first time you open Simbrain.
+
 Throughout these docs, simulations are shown as menu paths like `Simulations > Backprop > Three object detector`. Look for them to find a simulation that demonstrates the topic of a page.
-
-Hints point to each of these steps the first time you see them. Check *Do not show again* to hide a hint, and use `File > Reset hints` to see hidden hints again. To keep the sidebar closed until you open it, uncheck *Show info dock by default* in `File > Preferences > Workspace preferences`.
-
-For a conceptual picture of how Simbrain runs, see [Workspace Update](workspace/workspaceUpdate) and [Network Update](network/updateLogic).
 
 The rest of this page covers building and running networks by hand. For more on that, see [Building Basics](network/buildingBasics). If you are going to invest time in learning one thing, we suggest the [keyboard shortcuts](shortcuts). They are extremely useful and a preferred way to do things in Simbrain.
 
@@ -111,9 +111,7 @@ Each network update creates a point in the projection plot. If you couple more t
 
 ## Useful Key Sequences
 
-- <kbd>n</kbd> then <kbd>c</kbd>: Clear all neurons (set them to 0)
 - <kbd>n</kbd> then <kbd>r</kbd>: Randomize all neurons
 - <kbd>w</kbd> then <kbd>r</kbd>: Randomize all weights
 - <kbd>a</kbd> then <kbd>r</kbd>: Randomize everything (neurons and weights)
-- <kbd>k</kbd> then <kbd>r</kbd>: Clear then randomize neurons (quick reset)
 - <kbd>n</kbd> then <kbd>1</kbd> then <kbd>2</kbd>: Quick recurrent network (select all neurons, mark as sources, connect all-to-all)

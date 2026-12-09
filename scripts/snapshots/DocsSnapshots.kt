@@ -419,3 +419,118 @@ class DocsImageWorldPipelinesSnapshot : UiSnapshotDef {
         return panel
     }
 }
+
+/**
+ * A simulation run on the real Simbrain desktop, so its control panel and plots appear, then [drive]n. The returned
+ * frame holds the desktop's internal frames, cropped to their union; the sidebar is not included.
+ */
+fun docsSimDesktop(sim: org.simbrain.custom_sims.NewSimulation, drive: suspend (Workspace) -> Unit): JFrame {
+    val desktop = org.simbrain.workspace.gui.SimbrainDesktop
+    runBlocking {
+        sim.run(desktop)
+        drive(desktop.workspace)
+    }
+    Thread.sleep(800)
+    lateinit var host: JFrame
+    SwingUtilities.invokeAndWait {
+        val pane = desktop.desktopPane
+        val frames = pane.allFrames.filter { it.isVisible }
+        val union = frames.map { it.bounds }.reduce { a, b -> a.union(b) }
+        pane.parent?.remove(pane)
+        frames.forEach { it.setLocation(it.x - union.x + 8, it.y - union.y + 8) }
+        pane.preferredSize = Dimension(union.width + 16, union.height + 16)
+        host = JFrame().apply { contentPane = pane; pack() }
+    }
+    return host
+}
+
+/** Clicks a control panel button and waits until the workspace stops updating. */
+suspend fun clickAndSettle(workspace: Workspace, label: String) {
+    val button = org.simbrain.workspace.gui.SimbrainDesktop.desktopPane.allFrames
+        .filterIsInstance<org.simbrain.util.ControlPanelKt>()
+        .flatMap { frame -> generateSequence(listOf<java.awt.Component>(frame)) { level ->
+            level.flatMap { (it as? java.awt.Container)?.components?.toList() ?: emptyList() }.ifEmpty { null }
+        }.flatten() }
+        .filterIsInstance<javax.swing.JButton>()
+        .first { it.text == label }
+    SwingUtilities.invokeAndWait { button.doClick() }
+    var last = -1
+    var stableSince = System.currentTimeMillis()
+    val start = workspace.time
+    while (workspace.time == start || System.currentTimeMillis() - stableSince < 500) {
+        if (workspace.time != last) { last = workspace.time; stableSince = System.currentTimeMillis() }
+        kotlinx.coroutines.delay(50)
+    }
+}
+
+/** The Agent trails simulation after the mouse has taken all five excursions, then the cheese-to-flower one again. */
+class DocsSampleSimSnapshot : UiSnapshotDef {
+    override val name = "sample_sim"
+    override fun build(): Component = docsSimDesktop(org.simbrain.custom_sims.simulations.kAgentTrails) { ws ->
+        listOf("Cheese", "Fish", "Flower", "Cheese > flower", "Cheese > fish", "Cheese > flower").forEach {
+            clickAndSettle(ws, it)
+        }
+        val world = ws.componentList.filterIsInstance<org.simbrain.world.odorworld.OdorWorldComponent>().first()
+        val worldDesktop = org.simbrain.workspace.gui.SimbrainDesktop.getDesktopComponent(world)
+            as org.simbrain.world.odorworld.OdorWorldDesktopComponent
+        SwingUtilities.invokeAndWait { worldDesktop.worldPanel.clearSelection() }
+    }
+}
+
+/** The first button in [root] whose text or action name is [label]. */
+fun findButton(root: java.awt.Component, label: String): javax.swing.JButton =
+    generateSequence(listOf(root)) { level ->
+        level.flatMap { (it as? java.awt.Container)?.components?.toList() ?: emptyList() }.ifEmpty { null }
+    }.flatten().filterIsInstance<javax.swing.JButton>()
+        .first { it.text == label || it.action?.getValue(javax.swing.Action.NAME) == label }
+
+/**
+ * The Evolve resource pursuer simulation after its trainer has run evolution (seed 42) and expressed the best agent:
+ * the trainer's controls and fitness plot, shown as a desktop window, beside the evolved agent's network and the agent
+ * in its world after 400 updates, with its trail.
+ */
+class DocsEvolveResourcePursuerSnapshot : UiSnapshotDef {
+    override val name = "evolveResourcePursuer"
+    override fun build(): Component = docsSimDesktop(org.simbrain.custom_sims.simulations.evolveResourcePursuer) { ws ->
+        val desktop = org.simbrain.workspace.gui.SimbrainDesktop
+        val controlPanel = desktop.desktopPane.allFrames.filterIsInstance<org.simbrain.util.ControlPanelKt>().first()
+        SwingUtilities.invokeAndWait { findButton(controlPanel, "Open trainer").doClick() }
+        var trainer: org.simbrain.util.StandardDialog? = null
+        while (trainer == null) {
+            kotlinx.coroutines.delay(100)
+            trainer = java.awt.Window.getWindows().filterIsInstance<org.simbrain.util.StandardDialog>().firstOrNull { it.isVisible }
+        }
+        SwingUtilities.invokeAndWait { findButton(trainer, "Run").doClick() }
+        val start = System.currentTimeMillis()
+        while (ws.componentList.none { it is NetworkComponent }) {
+            kotlinx.coroutines.delay(1000)
+            if (System.currentTimeMillis() - start > 20 * 60 * 1000) break
+        }
+        if (ws.componentList.none { it is NetworkComponent }) {
+            SwingUtilities.invokeAndWait { findButton(trainer, "Express current best").doClick() }
+            while (ws.componentList.none { it is NetworkComponent }) kotlinx.coroutines.delay(200)
+        }
+        kotlinx.coroutines.delay(1500)
+        val worldComponent = ws.componentList.filterIsInstance<org.simbrain.world.odorworld.OdorWorldComponent>().first()
+        worldComponent.world.entityList.forEach { it.isShowTrail = true }
+        ws.iterateSuspend(400)
+        val worldDesktop = desktop.getDesktopComponent(worldComponent) as org.simbrain.world.odorworld.OdorWorldDesktopComponent
+        SwingUtilities.invokeAndWait {
+            worldDesktop.worldPanel.clearSelection()
+            controlPanel.isVisible = false
+            val controls = trainer.contentPane.components.first()
+            trainer.isVisible = false
+            trainer.contentPane.remove(controls)
+            val frame = GenericJInternalFrame(trainer.title, true, true, true, true)
+            frame.contentPane.add(controls)
+            frame.pack()
+            val size = frame.size
+            frame.setLocation(10, 10)
+            frame.isVisible = true
+            desktop.desktopPane.add(frame)
+            val others = desktop.desktopPane.allFrames.filter { it.isVisible && it !== frame }
+            var x = 10 + size.width + 10
+            others.sortedBy { it.x }.forEach { it.setLocation(x, 10); x += it.width + 10 }
+        }
+    }
+}

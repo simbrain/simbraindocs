@@ -72,4 +72,4 @@ Common right-click items are described on the [subnetwork](.) page.
 
 ## References
 
-- Kohonen, Teuvo (1990), The Self Organizing Map, *Proceedings of the IEEE*, 78:9.
+- Kohonen, Teuvo (1990), [The Self Organizing Map](https://doi.org/10.1109/5.58325), *Proceedings of the IEEE*, 78:9.
