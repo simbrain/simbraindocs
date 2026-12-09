@@ -156,7 +156,7 @@ See [Text World](worlds/textworld) for more details.
 
 ## Useful Sequences
 
-- <kbd>p</kbd>, then [1-2 trick](network/buildingBasics#1-2-trick-quick-default-connections) to connect neurons
+- <kbd>p</kbd>, then [1-2 trick](network/buildingBasics#quick-connect-1-2-and-1-3-tricks) to connect neurons
 - <kbd>n</kbd>, <kbd>1</kbd>, <kbd>Shift+2</kbd>, <kbd>a</kbd>, <kbd>r</kbd> for a quick recurrent network
 - <kbd>k</kbd> to clear all activations
 - <kbd>n</kbd> or <kbd>w</kbd>, then <kbd>r</kbd>, <kbd>c</kbd>, or arrow keys, then <kbd>Space</kbd> to test

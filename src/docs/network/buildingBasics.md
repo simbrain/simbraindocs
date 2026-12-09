@@ -8,198 +8,69 @@ nav_order: 10
 
 # Building Networks
 
-For an overview of networks and how to build them in Simbrain, see the [building networks](https://www.youtube.com/watch?v=dvJvY1zVQUE) video. This page focuses an adding nodes and configuring screen objects. Be sure to familiarize yourself with Simbrain's [key commands](../quickstart.html), which were carefully designed to allow for fast editing.
+This page covers creating, selecting, connecting, and editing objects on the network canvas. For an overview, see the [building networks](https://www.youtube.com/watch?v=dvJvY1zVQUE) video. Most editing works as in a standard drawing program, and most actions have [keyboard shortcuts](ui/networkMenu) designed for fast editing.
 
-Basic editing is straightforward, and most actions are meant to be intuitive relative to any standard draw program which involves selecting, copying, and editing with double clicks etc. For the most part you simply left click and drag the selected items (more on selection below). Network models can be lasso selected and the selection edited using the shift key to toggle selection.
+# Creating Objects
 
-One of the advantage of Simbrain is that almost any object can talk to any other object. Neurons can be connected to neurons in neuron collections, or can even communicate with synapses via [couplings](/docs/workspace/couplings.html) or [custom simulations](/docs/simulations/). Neuron arrays, neuron collections, and most subnetworks can all be linked by either weight matrices or synapse groups.
+Most objects are created from the `Insert` menu, in the menu bar or the right-click menu. Press <kbd>p</kbd> to add a neuron at the last position clicked. Pressing it repeatedly adds a line of neurons. New neurons are linear; double-click one to change its type. To create many neurons at once, with a chosen type and [layout](ui/layouts), use `Insert > Add neurons...`.
 
-# Creating and Deleting Objects
+To group existing neurons into a [neuron collection](neuroncollections), select them and press <kbd>Cmd/Ctrl+G</kbd>.
 
-Most items are created using the `Insert`  menu in the menu bar or in the right-click context menu. The `add` button in the toolbar adds nodes. The `delete` button deletes any selected objects
+# Navigating
 
-- **Creating a node**: Nodes are created by pressing <kbd>p</kbd> or by pressing the new node button in the toolbar. Any new nodes will be created at the last position clicked on-screen.
+Hold Shift and use the arrow keys to nudge selected objects. The nudge amount is set in [network preferences](ui/networkPreferences).
 
-- **Creating a line of nodes**: Repeatedly pressing <kbd>p</kbd> or the new node button results in a line of nodes being created beginning at the last clicked position.
- 
-- **Creating specific types of neurons**: By default, new nodes are linear. To change one or a group just double click on them to edit them. 
- 
-- **Add neurons dialog**: To create many nodes at once one can go to `Insert > Add neurons...` and instantly create an arbitrary number of neurons specified in the Add Neurons window. You can determine what type of neurons will be created (this part of the dialog is the same as the neuron dialog) and how they will be laid out (see [layouts](ui/layouts)).
- 
-- **Copy / Paste / Duplicate**: Create a node, set its type (as specified above), and then copy and paste or duplicate (<kbd>Cmd/Ctrl+D</kbd>) repeatedly.
- 
-- **Creating subnetworks or collections**: Subnetworks are created using `Insert > Add subnetwork`. Subnetworks and small groups of neurons can be created, copied, and repeatedly pasted to quickly create many sets of similar elements. Neuron collections can be created using the `g` command; existing free neurons can be added to a neuron collection with `Cmd/Ctrl-G`.
- 
-- **Creating synapses or synapse groups**: See [connecting items together](#connect-items).
+Zoom with the mouse wheel, a trackpad pinch, or `View > Zoom`. Auto-zoom, on by default, keeps fitting the network to the window as it changes, so turn it off before zooming in and panning around. Reset zoom sets a fixed 100% scale. When [Show numeric overlays](ui/networkPreferences#gui) is enabled, zooming in far enough shows numeric values on neuron arrays, weight matrices, and tensors.
 
-
-# Nudge, Zoom, Pan
-
-- **Nudging**: For fine tuning a selection, users can also use the arrow keys (with Shift held down) to nudge selected items. The nudge amount in pixels can be set in the network preferences dialog.
-
-- **Zooming**: To zoom use the mouse-wheel or the pinch-to-zoom gesture on trackpads, toolbar buttons, or the `View > Zoom` menu. `Reset zoom` sets a fixed 100% scale (1:1). `Auto-zoom` is different: it continuously fits the full network in the window and can be toggled from the toolbar or `View > Zoom > Auto-zoom`. When [Show numeric overlays](ui/networkPreferences#gui) is enabled, zooming in far enough also reveals numeric values on neuron arrays, weight matrices, tensors, and related connectors.
-
-- **Panning**: To pan press the Cmd/Ctrl key while left-clicking and dragging. Note that by default auto-zoom is turned on; if you plan to zoom in and pan a lot, turn it off using either the auto-zoom toolbar toggle or `View > Zoom > Auto-zoom`.
-
-# Graphical and Color Conventions
-
-Most graphical and color conventions can be customized using the [preference dialog](ui/networkPreferences). Neuron, synapse, neuron array, and other color conventions are discussed on the doc pages for those objects. The precision of displayed activation values and tooltips can be configured in [network preferences](ui/networkPreferences#gui).
+To pan, hold Cmd/Ctrl and drag, or use the pan tool (<kbd>h</kbd>).
 
 # Selecting Objects
 
-Neurons, weights, groups, and textboxes can be selected so that operations can be performed on the selected group of items (e.g., randomizing selected items, nudging them up or down, etc.). Selecting neurons and weights is important, because many Simbrain operations apply to selected sets of weights and/or nodes. Groups are selected by their [interaction boxes](#interaction-boxes). The selection interface basically works the way most computer drawing programs work. Use the left-click button to "lasso" or "rubberband" screen items. Once some items are selected, you can hold down the shift key and single-click to fine tune your selection.
+Many operations apply to the current selection. In selection mode (<kbd>s</kbd>, the default), click an object or drag a lasso around several. Hold Shift to add or remove objects. Weights are easier to select by dragging the lasso across their lines than by clicking them. Groups are selected by their [interaction boxes](#interaction-boxes).
 
-Note that most selection operations must be done in selection mode, the default mode, which is entered by pressing "S" or the selection button.
-
-- **Lasso**: Left-click and drag the lasso around screen items you want to select. As items are selected a box appears around them.
-
-- **Lassoing weights**: It can be hard to click on individual weights directly, so they can also be selected by dragging the lasso across the line associated with a weight, which is much easier.
-
-- **Single click**: Single left-click on nodes and weights to select individual screen items. Zooming in on items can facilitate this.
-
-- **Shift key**: Once some items are selected, you can hold down the shift key to add more items to your selection. Hold down Shift while lassoing to add or remove groups of items; hold down Shift while single-clicking to add or remove single items.
-
-- **Key Shortcuts**: <kbd>n</kbd> to select all nodes; <kbd>w</kbd> to select all weights; <kbd>a</kbd> or <kbd>Cmd/Ctrl+A</kbd> to select all nodes and weights. These are super useful! (Also, once selected: <kbd>r</kbd> to randomize, <kbd>c</kbd> to clear, and arrows to increment activation.)
-
-<a name="source-target"></a>
-# Source and Target Objects 
-
-One common motif used for several operations in Simbrain is a source-target operation, where one set of models is designated as source (red), and the other as target (green). This is used to connect neurons, neuron collections, and neuron arrays together, to visualize weights, and to create supervised models.
-
-Here are some source and target neurons which are about to connected in a feed-forward way.
-
-<img src="/assets/images/sourceTarget.png" alt="source-target format" style="width:400px;"/>
-
-This technique is used in connecting neurons, neuron collections, and neuron arrays together, in using immediate learning, and in other ways. It is one of the few cases where we had to come up with our own new UI innovation, but in our experience it's quite easy to learn and get used to.
-
-Generally there are three things to do, which we call the "1-2 and 1-3 tricks"
-
-1. To designate objects as source select them and press <kbd>1</kbd>. They will be surrounded by a red border. You can also use menu commands like right click and select `Connect > Set source neurons`.
-
-2. To designate objects as target select them as usual.
-
-3. Followup actions use number keys <kbd>2</kbd> or <kbd>3</kbd> to connect things (see below for the difference).
-
-4. To deselect source objects click on an empty space in the network and press <kbd>Esc</kbd> or <kbd>1</kbd>. You can also use menu commands like right click and select `Connect > Clear source neurons`.
+Press <kbd>n</kbd> to select all neurons, <kbd>w</kbd> for all weights, and <kbd>a</kbd> for everything.
 
 # Interaction Boxes
 
-Many items in Simbrain have interaction boxes, which look like this:
+Neuron collections, subnetworks, and many other objects have an interaction box. Drag it to move the object, right-click it for a menu, and double-click it to edit the object.
 
 <img src="/assets/images/interactionBoxes.png" alt="A neuron collection with its labeled interaction box above it" style="width:260px;"/>
 
-The example shows an interaction box for a [neuron collection](neuroncollections) called "NeuronCollection_3"
+The color of the box shows what deleting it does. A green box, as on neuron collections and supervised models, is a wrapper: deleting it leaves the neurons it wraps. Wrappers can therefore overlap. A yellow box, as on subnetworks, owns its contents: deleting it deletes everything inside.
 
-You can drag things by the interaction box, right-click on them for a context menu, or double-click on them to open a dialog.
+<img src="/assets/images/neuronCollections.png" alt="Two overlapping neuron collections sharing some neurons" style="width:300px;"/>
 
-# Transient Wrappers vs. Permanent Objects
+<a name="source-target"></a><a id="connect-items"></a>
+# Connecting Objects
 
-Some objects like neuron collections and supervised models are transient wrappers around other objects. When they are deleted by their interaction boxes, the objects they wrap are not deleted. They are designated by green interaction boxes.
+Connections go from source objects to target objects. Sources are marked with a red border and targets are the current selection, shown in green. The same steps connect free neurons, neuron collections, and neuron arrays, and are also used to create [supervised models](learning/supervisedModels).
 
-Subnetworks are linked to the objects they wrap. If you select their interaction boxes and delete them, all the objects they contain are also deleted. They are designated by yellow interaction boxes.
-
-Tldr: if the [interaction box](#interaction-boxes) is green, it's "temporary". If it's yellow it's more permanent.
-
-As a result of this neuron collections and supervised models can overlap one another. Shown here is an example
-
-<img src="/assets/images/neuronCollections.png" alt="neuron colletions" style="width:300px;"/>
-
-<a id="connect-items"></a>
-# Connecting Items Together 
-
-There are three main ways to connect neurons to other neurons (or to themselves) with synapses. This relies on the concept of [source and target](#source-target) nodes. The same ideas can be used to connect neuron arrays, neuron collections, and other structures together.
-
-Video instruction on connecting neurons is [here](https://www.youtube.com/watch?v=dvJvY1zVQUE) (6:36 in the building networks video).
-
-Note that these methods are designed to respect neuron polarity, if it is used. 
+<img src="/assets/images/sourceTarget.png" alt="Source neurons outlined in red above target neurons selected in green" style="width:400px;"/>
 
 ## Quick-Connect (1-2 and 1-3 tricks)
 
-The quick and easy way to connect neurons and groups is with the 1-2 and 1-3 tricks.
+Select the sources and press <kbd>1</kbd>. Then select the targets and press <kbd>2</kbd> or <kbd>3</kbd>. Press <kbd>Esc</kbd> to clear the sources when done.
 
-### 1-2 Trick: Quick Default Connections
+<kbd>2</kbd> connects free neurons all to all with excitatory weights and no self-connections. Use <kbd>Shift+2</kbd> to allow self-connections. Between neuron collections or arrays it creates a [weight matrix](arraysMatrices).
 
-To use this method: Select your desired source neuron(s), designate them as source by pressing <kbd>1</kbd>. Select your desired target neuron(s) then press <kbd>2</kbd> to connect them. Press <kbd>Esc</kbd> to clear source designations when done.
+<kbd>3</kbd> connects free neurons using the [connection strategy](connections/) set in [network preferences](ui/networkPreferences), for sparse, distance-based, or mixed excitatory and inhibitory connections. Between neuron collections it creates a [synapse group](synapsegroups).
 
-What the 1-2 trick does:
-- Free neurons: Connects with All-to-All, 100% excitatory, no self-connections. Press <kbd>Shift+2</kbd> to allow self-connections.
-- Neuron collections/arrays (Layers): Creates a [weight matrix](arraysMatrices) connection
+The same neurons can be both sources and targets. To make a recurrent network from a set of neurons, press <kbd>n</kbd>, <kbd>1</kbd>, <kbd>Shift+2</kbd>, <kbd>a</kbd>, <kbd>r</kbd>.
 
-Note that when creating recurrent connections the same neurons will be both sources and targets. A quick way to make a recurrent network is to make a bunch of nodes and use keyboard commands: <kbd>n</kbd>, <kbd>1</kbd>, <kbd>Shift+2</kbd>, <kbd>a</kbd>, <kbd>r</kbd>
-
-### 1-3 Trick: Custom Strategy Connections
-
-To use this method: Select your desired source neuron(s), designate them as source by pressing <kbd>1</kbd>. Select your desired target neuron(s) then press <kbd>3</kbd> to connect them. Press <kbd>Esc</kbd> to clear source designations when done.
-
-What the 1-3 trick does:
-- Free neurons: Uses the [connection strategy](connections/) configured in [Network Preferences](ui/networkPreferences) (default: All-to-All with 50% excitatory/inhibitory)
-- Neuron collections: Creates a [synapse group](synapsegroups) instead of a weight matrix
-
-Use the 1-3 trick when you want more control over connection patterns (e.g., sparse connections, distance-based, or mixed excitatory/inhibitory ratios).
-
-## Menu Commands
-
-To use menu commands: Select your desired source neuron(s), designate them as source by right-clicking on one of the selected neurons and selecting `Connect > Set source neurons`. Then select target neurons, right-click, and choose a connection strategy from `Connect > Connect neurons`. This opens a dialog for customizing the connection.
-
-## Connection Strategies and Custom Scripts
-
-More customized methods include application of our highly developed set of [connection strategies](connections) and even more custom approaches using [simulations](../simulations).
-
-## Editing weights
-
-Several dialogs exist for setting and polarizing weights according to our built-in distributions and visualizing the results with histograms. See [synapse adjustment dialog](synapses/synapseAdjustment).
-
+The same actions are in the `Connect` menu, where `Connect > Connect neurons` lets you pick a [connection strategy](connections) in a dialog. Connections respect neuron polarity. To set weights from distributions after connecting, use the [synapse adjustment dialog](synapses/synapseAdjustment).
 
 # Setting Properties
 
-Many properties are set using a [property dialog](../utilities/propertyEditor.html). For most items you can select in one of these ways:
+To edit properties, double-click an object, right-click and choose its edit item (such as `Edit 3 neurons...`), or press <kbd>Cmd/Ctrl+E</kbd>. Several objects of the same type can be edited at once. A field shown as `...` has different values across the selection and is left unchanged unless you edit it.
 
-1. Double-click on of the selected items
-2. Right-click and select the edit item in the popup menu, such as `Edit 3 neurons...`
-3. Press <kbd>Cmd/Ctrl+E</kbd> or select `Edit > Edit selected models`
+Some values have shortcuts. The arrow keys raise and lower the activation of selected neurons and the strength of selected weights. <kbd>c</kbd> clears selected neurons and <kbd>Shift+C</kbd> clears selected weights. <kbd>r</kbd> randomizes the selection, and <kbd>Shift+F</kbd> clamps it.
 
-This works for single or in some cases multiple objects of the same type. 
-
-When multiple objects are edited and have inconsistent properties, this is marked by a null string: `...`. If the string is left as is nothing changes. If it is edited all selected objects take that property.
-
-Examples:
-
-- Set activation values for nodes: The activation value (and hence color) of neurons and the excitatory or inhibitory strength (and hence color and size) of weights can be manually adjusted. To do so, select one or more neurons and weights (both can be adjusted at the same time), and press the arrow keys (up/right to increase, down/left to decrease). The amount changed is set by the "increment" field.
-- Clearing and randomizing values: Note that while screen items are selected, neuron values can also be set to zero by pressing "C" on the keyboard (weight values are not then set to zero, because this is equivalent to deleting them, which can be done with the delete key). Pressing "R" will randomize all selected screen items, neurons and weights.
-- To clear nodes you select them and press <kbd>c</kbd>
-- To clear weights you select them and press <kbd>Shift+C</kbd> (this prevents accidentally clearing them)
-- To clamp nodes or weights use <kbd>Shift+F</kbd>
-
-# Wand Tool
-
-The [wand tool](wand/) is an alternate interaction mode for painting activity, changing values, creating connections, and pruning weights directly on the network canvas.
+The [wand tool](wand/) is another way to change values, by painting activity, adjusting values, connecting, and pruning directly on the canvas.
 
 # Copy and Paste
 
-Selected items (including neuron collections, but not yet subnetworks) can be copied, cut, and pasted similarly to the way they are in most contemporary GUIs. Lasso select groups of items, then fine tune your selection using Shift to add or remove items.
-
-Copy, cut, and paste in one of the following ways:
-
-1. Use standard keyboard shortcuts: control-C (copy), control-X (cut), control-V (paste).
-2. Use the network menu and select copy, cut, or paste.
-3. Right-click on one of the selected items and select copy or cut.
-
-## Smart copy/paste
-
-Smart copy/paste makes it easy to build repeated structures. Copy neurons or groups, paste them, move the pasted items to set the spacing, then paste again. New pasted items follow the same offset, creating a paste trail.
-
-The default paste trail is horizontal, creating left-to-right lines of neurons, neuron collections, or other copied items.
-
-### Option-drag for custom paste trails
-
-To create a custom paste trail, paste an object, hold Option while dragging it to a new relative position, then paste again. A red line shows the offset that future pasted items will use.
-
-When not using a paste trail, new objects are created at the last position clicked on screen.
+Copy, cut, paste, and duplicate (<kbd>Cmd/Ctrl+D</kbd>) work as in other programs. Pasting repeatedly builds a paste trail: paste once, move the pasted items to set the spacing, and later pastes follow the same offset. To set the offset directly, hold Option while dragging a pasted object. A red line shows the offset.
 
 # <span id="undoredo-capabilities">Undo/Redo Capabilities</span>
 
-Network undo/redo tracks structural changes only. This includes adding and deleting network objects (neurons, synapses, neuron collections, synapse groups, subnetworks, text objects), moving objects, creating connections between neurons and collections, pasting and duplicating objects, and applying layouts to neurons.
-
-Changes to neuron activations cannot be undone. Property changes (editing update rules, polarity, labels, or other settings via property dialogs) also cannot be undone. Changes to individual components within subnetworks cannot be undone separately; the subnetwork is treated as a single unit.
-
-The Undo History dialog provides a visual list of all undoable and redoable actions, allowing you to navigate directly to any previous state without stepping through each action sequentially.
+Undo and redo cover structural changes: adding, deleting, moving, connecting, pasting, and laying out objects. Changes to activations and to properties set in dialogs cannot be undone. A subnetwork is treated as a single unit. `Edit > Undo history` lists all undoable actions and jumps directly to any of them.

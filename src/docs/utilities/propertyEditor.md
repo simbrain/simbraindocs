@@ -7,7 +7,7 @@ has_children: false
 
 # Property Editors
 
-Simbrain includes a sophisticated system for automating the process of creating dialogs to edit properties of objects. The system automatically generates appropriate widgets based on annotations in the code. These dialogs have a familiar look and feel, and certain standard behaviors when editing single objects or groups of objects in Simbrain.
+Simbrain builds its property dialogs automatically from annotations in the code. This page covers how those dialogs behave and, for writing [simulations](../simulations), how to annotate properties.
 
 ## Supported Property Types
 
@@ -68,5 +68,3 @@ The `onUpdate` feature allows widgets to interact dynamically:
 - Enable/disable widgets conditionally with `enableWidget(boolean)`
 - Show/hide widgets with `showWidget(boolean)`
 - Refresh widget values programmatically with `refreshValue(newValue)`
-
-This enables sophisticated UI behaviors like hiding irrelevant options or updating dependent fields automatically.

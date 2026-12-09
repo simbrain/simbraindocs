@@ -8,36 +8,15 @@ nav_order: 85
 
 # Histogram
 
-A [histogram](https://en.wikipedia.org/wiki/Histogram) can be used to plot a distribution of values. A histogram partitions the range of a given dataset into a number bins, and counts the number of values in the data set which fall into each bin. In Simbrain bins equally divide the range of the dataset such that each bin takes on the same width.
+A [histogram](https://en.wikipedia.org/wiki/Histogram) shows how a set of values is distributed, such as the activations of a neuron array or the strengths of a weight matrix as a network runs or trains. Bins divide the range of the data equally.
 
-Neuron arrays, weight matrices, and other array values can be coupled to a histogram to view the distribution of activations of weight strengths as a network is updated or trained.
+In this example, many neurons are at their minimum and maximum values, because bounded neurons are clipped at their bounds.
 
-In the example below, notice that 36 neurons are at their minimum value while 27 are at their max value, due to ceiling effects (when nodes are bounded, they are clipped at their minimum and maximum values.)
+<img src="../../assets/images/histogram.png" alt="Histogram of activations with tall bars at the minimum and maximum values" style="width:420px;"/>
 
-<img src="../../assets/images/histogram.png" alt="Histogram of activations with tall bars at the minimum and maximum values" style="width:420px;"/> <br />
+Several datasets can be shown at once, each in its own color, as in the [synapse adjustment dialog](../network/synapses/synapseAdjustment).
 
+# Panel Controls
 
-As with other plots, several simultaneous datasets (histograms) can be displayed. Each will be displayed in a different color. For an example along these lines see the [synapse adjustment dialog](/docs/network/synapses/synapseAdjustment.html).
-
-# Panel Buttons
-
-- **Clear**: Clear all data from the histogram.
-- **Set bins**: Apply the number of bins specified in the adjacent text field. The number of bins determines how the data range is divided for counting values.
-- **# of bins**: Text field where you can enter the desired number of bins for the histogram.
-
-# Menus
-
-## File
-
-- **Import from xml**: Load a previously saved histogram.
-- **Export to xml**: Save the current histogram.
-- **Rename**: Rename the histogram window.
-- **Close**: Close the histogram window.
-
-## Help
-
-- **Help**: Link to Simbrain Documentation
-
-## Right-Click Menu
-
-- The context menu is a [JFreeChart menu](./#jfreechart-right-click-menu).
+- **# of bins** and **Set bins**: Enter a number of bins and apply it
+- **Clear**: Remove all data

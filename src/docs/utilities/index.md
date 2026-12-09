@@ -7,4 +7,4 @@ nav_order: 300
 
 # Utilities and Other Stuff
 
-This section contains various Simbrain utilities, including a command line terminal, discussion of our fairly complex tables, property editor, and randomizers, and markdown-based document viewer.
+The terminal, tables, property editors, randomizers, decay functions, and document viewer.

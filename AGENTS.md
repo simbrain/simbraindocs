@@ -76,6 +76,17 @@ published: true  # Set to false if not available in UI
 - Implementation details
 - Specific simulations should not be documented here. The simulations/index.md page provides general info about the simulation framework. Specific simulations are documented internally in the corresponding .kt files.
 
+**How much to write:**
+Write what people look up or could not guess, and cut what the UI shows on its own.
+
+- Keep concepts, what each parameter does, surprising behavior (such as a plot that does not refresh), and where to find things
+- Cut lists of dialog panels, steps like "click Train to train", descriptions that restate an item's name, and "works like other programs" explanations
+- Fold short feature lists into a sentence or two, and say each thing once: merge sections that overlap
+- Keep a bolded list for settings, buttons, and other things to click, even short ones. Readers expect it. Consolidate obvious items within the list rather than turning it into prose
+- Keep a plain sentence saying what a feature is good for, such as watching a group of neurons' relative activations in a bar chart
+- Don't describe UI positions ("from left to right"), which change
+- Reference pages (menus, shortcuts, parameters) stay complete but terse. Walkthrough and feature pages can be cut harder
+
 ## Images
 
 Default to no image. An image costs reading time and goes stale as the UI changes, so add one only when it makes a point the text cannot make quickly: a structure, a spatial relation, how something looks on the canvas, or a visual result.

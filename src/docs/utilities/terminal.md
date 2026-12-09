@@ -57,8 +57,3 @@ Output can be filtered by adding `| grep` and some text, as in `show net1/Neuron
 - **examples**: Show examples to copy and paste.
 - **tour**: Show examples that build a small network step by step.
 - **cls**: Clear the screen.
-
-## File Menu
-
-- **Rename**: Rename the console window
-- **Close**: Close the console window

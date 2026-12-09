@@ -20,13 +20,13 @@ For more control, use the [coupling manager](#coupling-manager), which can coupl
 
 # How Couplings Work
 
-A coupling contains a *producer* and *consumer* attribute. These two attributes must be of the same type, unless [transforms](transforms) convert between them. The purpose of the coupling is to pass information from the producer to the consumer. A producer gathers information from a source object and then passes the result to a target object.
+A coupling passes values from a producer attribute to a consumer attribute, applying any [transforms](transforms) on the way. The two must be of the same type unless transforms convert between them.
 
 <img src="/assets/images/couplingDiagram.svg" alt="A producer sends values through optional transforms to a consumer" style="max-width: 70%;">
 
 ## Attributes
 
-An attribute is any property of a component that can send or receive values, the "hooks" that make couplings possible. Examples include neuron activations, synapse weight strengths, bar chart bar values, agent sensor readings in virtual worlds, and time series data points. Each attribute has one of the [coupling types](#coupling-types).
+An attribute is any property of a component that can send or receive values. Examples include neuron activations, synapse weight strengths, bar chart bar values, agent sensor readings in virtual worlds, and time series data points. Each attribute has one of the [coupling types](#coupling-types).
 
 ### Add Inputs and Set Activation
 
@@ -39,7 +39,7 @@ When coupling to a neuron or neuron array, choose the consumer based on whether 
 
 Components can have hundreds of potential attributes (consider every property of every neuron and synapse in a network), so only a subset is shown in the coupling manager and context menus by default.
 
-To change which attributes are shown, press `Set visibility` under the producer or consumer list in the coupling manager. This opens a dialog where you can check or uncheck attributes for the selected component. As you toggle visibility, attributes appear and disappear in the producer and consumer lists.
+To change which attributes are shown, press `Set visibility` under the producer or consumer list in the coupling manager.
 
 # Coupling Types
 
@@ -50,34 +50,9 @@ Simbrain has four types of attributes, each shown in its own color in the coupli
 - Matrix (a table of numbers, as used by neuron arrays), shown in orange
 - Text (a string), shown in blue
 
-A producer and consumer of different types can be coupled only through [transforms](transforms) that convert one type to the other.
+A producer and consumer of different types can be coupled only through [transforms](transforms) that convert one type to the other. Scripts and code can couple other data types.
 
-Couplings can in principle use any data type in scripts and in the code, but these are the ones currently supported in the GUI.
-
-# Number Couplings
-
-Number couplings pass a single value. For example, a coupling can take the activation of a "turn right" neuron and send it to the turn right effector of a mouse in [Odor World](../worlds/odorworld.html), so the mouse turns more as that neuron becomes more active.
-
-Here are some examples where the producer is a neuron:
-
-- A coupling from a single neuron to a single neuron in another network.
-- A coupling from a neuron's activation to a bar in a bar chart.
-- A coupling from a neuron's activation to an agent's "motor" (turn left, turn right, go straight)
-- A coupling from a neuron's activation to a specific column in a [Data World](../worlds/dataworld.html). If the data world is in iteration mode, then with each iteration of the workspace the current neuron activation is "logged" in a specific column of the dataworld.
-
-# Array Couplings
-
-Array couplings work the same way, but pass a list of numbers. For example, a coupling can send the activations of a neuron collection, one value per neuron, to a histogram, which then shows how the activations are distributed. Arrays can hold thousands of values.
-
-Here are some examples where the producer is a neuron collection:
-
-- A coupling from one neuron collection to another.
-- A coupling from a neuron collection's activations to most types of chart.
-- A coupling from a neuron collection to a data world. On each iteration of the workspace the current activations of the neuron collection are used to set the value of the current row of the data world. In this way activations can be logged and viewed in realtime.
-
-# Transforms
-
-A coupling can apply a chain of [transforms](transforms) to each value on its way from producer to consumer, for example to rescale it, filter it, or turn an array into a single number.
+A number coupling might send the activation of a "turn right" neuron to the turn right effector of a mouse in [Odor World](../worlds/odorworld), so the mouse turns more as the neuron becomes more active. An array coupling might send the activations of a neuron collection to a histogram, or to a [Data World](../worlds/dataworld), where each iteration sets the current row, logging the activations.
 
 # Coupling Manager
 

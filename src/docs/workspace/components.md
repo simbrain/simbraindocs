@@ -8,16 +8,9 @@ nav_order: 10
 
 # Workspace Components
 
-Components are the main elements of a Simbrain simulation. They are visible as windows in the Simbrain desktop. Neural networks, plots, and virtual environments are examples of components.
+Components are the windows on the Simbrain desktop, such as networks, plots, and virtual worlds. Add them from the `Insert` menu or the [toolbar](toolbars), or from [simulations](../simulations). Most are saved as human-readable XML.
 
-When default [update](workspaceUpdate) is used, at every iteration of the workspace each component is updated. Update can be manually turned off using the `Components` tab in the [bottom dock](propertyTabs.html). A component's GUI representation can also be turned off (but update left on) to speed up a simulation.
+Each component has these settings in the `Components` tab of the [bottom dock](propertyTabs):
 
-There are some generic properties that are common to most component types:
-
-- **Adding components**: To add components press the relevant button on the [toolbar](toolbars), or use the `Insert` menu. Components can also be added from [simulations](../simulations).
-
-- **Saving / Opening**: Use the save and open buttons on the toolbar or the `File` menu. Most components are saved using human-readable XML format.
-
-- **GUI Visibility** (settable in the `Components` tab of the [bottom dock](propertyTabs.html)): Whether the component window is visible in the desktop. Making a component invisible can be useful when trying to speed up a simulation.
-
-- **Update** (settable in the `Components` tab of the [bottom dock](propertyTabs.html)): Whether the component should be updated when the workspace is iterated.
+- **Update On**: Whether the component updates when the workspace iterates
+- **GuiOn**: Whether the component's window is shown. Turning it off while leaving update on speeds up a simulation

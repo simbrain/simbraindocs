@@ -8,48 +8,21 @@ nav_order: 110
 
 # Raster Plot
 
-A raster plot is a graphical representation of spiking activity across a group of neurons over time. Each dot in the plot represents a spike by a neuron at a specific moment.
-- The x-axis shows time steps.
-- The y-axis shows neuron indices (often interpreted as "neuron number").
-- A dot at position $$(t, i)$$ means neuron $$i$$ fired (spiked) at time $$t$$, or (for non-spiking neurons) that the neuron was active above a threshold.
-
-Basically each row represents a single neuron's spiking activity over time.
-
-When you see vertical alignments of dots, it means multiple neurons spiked at the same time: often a sign of synchrony or oscillations. In the example below, the neurons share a common oscillating input, so their spikes cluster in periodic vertical bands.
-
+A raster plot shows spikes across a group of neurons over time. Each row is a neuron, and a dot at time $$t$$ in row $$i$$ means neuron $$i$$ spiked at time $$t$$. Vertical bands mean many neurons spiked together, a sign of synchrony or oscillation, and their spacing gives the frequency. In this example the neurons share an oscillating input.
 
 <img src="../../assets/images/rasterPlot.png" alt="Raster plot of forty neurons whose spikes cluster in periodic vertical bands" style="width:500px;"/>
 
-
-## Continuous vs. Spiking Neurons
-
-Although raster plots are typically used with spiking neurons, Simbrain allows you to plot neuron activations too. In this case, "spikes" are inferred: if an activation value exceeds a [spike threshold](#spike-threshold), a spike is shown.
-
-When there is a vertical cluster, that means many neurons spiked at the same time, suggesting oscillations. Bands give a sense of the frequency of oscillation.
-
-# Preferences
-- **Dot size**: Size of the dots in the chart.
-- **Window size**: How many time points can be contained in the window.
-- **<span id="fixed-width">Fixed width</span>**: If true, the raster window never extends beyond the window size. If false, all data to date are plotted (which can start to consume quite a bit of memory).
-- **<span id="spike-threshold">Spike threshold</span>**: Threshold used to determine spiking with non-spiking neurons. For non-spiking neurons, activation above this value is treated as a spike.
+Non-spiking neurons can also be plotted. A dot is then shown whenever activation exceeds the [spike threshold](#spike-threshold).
 
 # Panel Controls
-- **Add**: Add a raster plot series to the plot. Multiple raster plots, shown in different colors, can be superimposed.
-- **Legend remove control**: Hover over a series in the legend and click the `✕` to remove it.
-- **Clear Graph Data**: Clear all data.
-- **Show Graph Properties** (gear icon): Open preferences dialog.
 
-# Menus
+- **Add**: Add another series, shown in its own color
+- **Legend**: Hover over a series and click `✕` to remove it
+- **Clear Graph Data**: Remove all data
 
-## File 
-- **Import from xml**: Load a previously saved raster plot.
-- **Export to xml**: Save the current raster plot.
-- **Rename**: Rename the raster plot window.
-- **Close**: Close the plot window.
+# Preferences
 
-## Edit
-- **Preferences**: See [preferences](#preferences).
-
-## Right-Click Menu
-
-- The context menu is a [JFreeChart menu](./#jfreechart-right-click-menu).
+- **Dot size**
+- **<span id="fixed-width">Fixed width</span>**: Show only the most recent time steps. Otherwise all data are kept, which can use a lot of memory.
+- **Window size**: Number of time steps shown when fixed width is on
+- **<span id="spike-threshold">Spike threshold</span>**: For non-spiking neurons, activation above this value counts as a spike

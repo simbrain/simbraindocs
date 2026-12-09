@@ -8,30 +8,26 @@ nav_order: 115
 
 # Time Series
 
-A [time series plot](https://en.wikipedia.org/wiki/Time_series) allows you to track changes in a set of variables over time. Time is represented on the x-axis. Here time corresponds to simulation time in Simbrain. For example, the spike pattern of a [spiking neuron](../network/spikingneurons.md) can be viewed by attaching the spiking neuron to a time series plot, as in this example. 
+A [time series plot](https://en.wikipedia.org/wiki/Time_series) shows how values change over simulation time, such as the membrane potential of a [spiking neuron](../network/spikingneurons).
 
-<img src="../../assets/images/timeSeries.png" alt="A spiking neuron driven by a clamped input, next to a time series of its membrane potential showing regular spikes" style="width:600px;"/> <br />
+<img src="../../assets/images/timeSeries.png" alt="A spiking neuron driven by a clamped input, next to a time series of its membrane potential showing regular spikes" style="width:600px;"/>
 
 # Panel Controls
 
-- **Add**: Add a time series to the plot.
-- **Legend**: Click a series' swatch or name to hide or show it. A hidden series is drawn with a hollow swatch and muted name. It keeps recording data, but auto range ignores it and its recurrence plot is hidden. Hover over an entry and click the `✕` to remove that series.
-- **Clear**: Clear all data from the plot.
-- **Plot properties**: Open the properties dialog for the plot.
-- **Zoom in**, **Zoom out**, **Reset view**: See [zooming and panning](.#zooming-and-panning).
-- View, mode, and threshold controls for [recurrence plots](#recurrence-plots).
+- **Add**: Add a series
+- **Legend**: Click a series to hide it. A hidden series keeps recording but is ignored by auto range, and its recurrence plot is hidden. Hover over a series and click `✕` to remove it.
+- **Clear**: Remove all data
+- **Zoom in**, **Zoom out**, **Reset view**: See [zooming and panning](.#zooming-and-panning)
+- View, mode, and threshold controls for [recurrence plots](#recurrence-plots)
 
 # Preferences
-- **Auto range**: When selected, the y-axis is automatically scaled so that the series with the greatest magnitude fits inside the window. It can be useful to turn this off to get a better sense of overall changes in magnitude, since while it is on they will fill up the window.
 
-When auto range is enabled, the y-axis continuously adjusts to fit the current data range. This can create a misleading impression that values are changing more dramatically than they actually are. For example, when tracking training error, auto-range can make it appear that error is improving significantly when in fact the scale is simply adjusting to show smaller values more prominently. This same issue can occur in [bar charts](barChart) where relative values can appear misleadingly large or small. To address this, you can use the auto range bounds settings below to constrain how much the range can adjust, or turn off auto range entirely and set fixed bounds using Range Lower Bound and Range Upper Bound.
-
-- **Range lower bound**: Minimum value of the y-axis (when auto range is off).
-- **Range upper bound**: Maximum value of the y-axis (when auto range is off).
-- **Auto range minimum upper bound**: When auto range is on and this option is enabled, if the computed maximum value is less than this bound, the range will be set to this value. This prevents the range from becoming too small and helps maintain a consistent scale for better comparison over time.
-- **Auto range maximum lower bound**: When auto range is on and this option is enabled, if the computed minimum value is greater than this bound, the range will be set to this value. This prevents the range from shifting upward too much and helps maintain a consistent scale.
-- **Fixed width**: When selected, maintains a fixed amount of time points displayed in the plot.
-- **Window size**: Width of the x-axis (number of time points to display when fixed width is enabled).
+- **Auto range**: Scale the y-axis to fit the data. Because the data always fill the window, small changes can look large. Training error, for example, can seem to keep falling when only the scale is changing. Use the bounds below, or turn auto range off, to keep a steady scale.
+- **Range lower bound** and **Range upper bound**: Range of the y-axis when auto range is off
+- **Auto range minimum upper bound**: With auto range on, the top of the range never falls below this value
+- **Auto range maximum lower bound**: With auto range on, the bottom of the range never rises above this value
+- **Fixed width**: Show only the most recent time steps
+- **Window size**: Number of time steps shown when fixed width is on
 
 # Recurrence Plots
 
@@ -46,28 +42,3 @@ These settings are on the `Recurrence` tab of the plot's properties:
 - **Color map**: How distances map to colors. Enabled in spectrum mode. The default for new plots is set in [plot preferences](plotPreferences).
 - **Embedding dimension**: Number of consecutive samples treated as one state, using [time-delay embedding](https://en.wikipedia.org/wiki/Takens%27s_theorem). A value of 1 compares raw values.
 - **Embedding delay**: Lag in samples between the components of each embedded state. Enabled when the embedding dimension is greater than 1.
-
-# Menus
-
-## File
-
-- **Import from xml**: Load a previously saved time series.
-- **Export to xml**: Save the current time series.
-- **Rename**: Rename the time series window.
-- **Close**: Close the time series window.
-
-## Edit
-
-- **Plot properties**: See [preferences](#preferences).
-
-## View
-
-Choose what the window shows: *Time series only*, *Time series and recurrence*, or *Recurrence only*.
-
-## Help
-
-- **Help**: Link to Simbrain Documentation
-
-## Right-Click Menu
-
-- The context menu is a [JFreeChart menu](./#jfreechart-right-click-menu).

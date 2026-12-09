@@ -9,27 +9,20 @@ nav_order: 10
 
 # Network Menus and Toolbars
 
-This page describes the menu items, keyboard shortcuts, and toolbar actions available in the network component. Many actions are conditionally enabled based on the current selection and network state.
+Menu items, shortcuts, and toolbar actions in the network component. Many items are enabled only when the right objects are selected.
 
 ## File Menu
 
-- **Import from xml**: Import a network file
-- **Export to xml**: Export the network to a file
-- **Rename**: Rename this network component
+- **Import from xml**, **Export to xml**, **Rename**, **Close**
 - **Edit update sequence**: Open the dialog for editing the network [update sequence](../updateLogic)
 - **[Network name] properties**: Edit properties that apply only to this network
-- **Close**: Close this network window
 
 ## Edit Menu
 
 - **Undo**: Undo the last [structural change](../buildingBasics#undoredo-capabilities) (<kbd>Cmd/Ctrl+Z</kbd>)
-- **Redo**: Redo the last undone action (<kbd>Cmd/Ctrl+Y</kbd> or <kbd>Cmd/Ctrl+Shift+Z</kbd>)
-- **Undo history**: Show all undo and redo operations, allowing you to jump to any previous state
-- **Cut**: Cut selected network elements (<kbd>Cmd/Ctrl+X</kbd>)
-- **Copy**: Copy selected network elements (<kbd>Cmd/Ctrl+C</kbd>)
-- **Paste**: Paste network elements from the clipboard (<kbd>Cmd/Ctrl+V</kbd>)
-- **Duplicate**: Duplicate selected elements (<kbd>Cmd/Ctrl+D</kbd>)
-- **Delete**: Delete selected elements (<kbd>Backspace</kbd> or <kbd>Delete</kbd>)
+- **Redo** (<kbd>Cmd/Ctrl+Y</kbd> or <kbd>Cmd/Ctrl+Shift+Z</kbd>)
+- **Undo history**: Jump to any earlier state
+- **Cut**, **Copy**, **Paste**, **Duplicate** (<kbd>Cmd/Ctrl+D</kbd>), **Delete** (<kbd>Backspace</kbd> or <kbd>Delete</kbd>)
 - **Edit selected models**: Edit properties of the current selection (<kbd>Cmd/Ctrl+E</kbd>). The menu is named for what is selected. Its submenu has **All**, which edits everything selected at once, followed by one item per type of selected object, such as 5 neurons or 2 weight matrices.
 - **Select**: Submenu with selection options
   - Select all (<kbd>a</kbd> or <kbd>Cmd/Ctrl+A</kbd>)
@@ -98,7 +91,7 @@ Connections go from source neurons to target neurons. Mark the source neurons fi
 - **Prune selected weights**: Remove selected weights whose absolute strength is below a threshold
 - **Randomize polarity of selected neurons**: Randomly make selected neurons excitatory or inhibitory
 - **Export Simbrain web format**: Export the network to a JSON file
-- **Show network debug info**: Open a dialog with debug information about all network models in the current network. This is useful for inspection and for AI-assisted simulation iteration; see the longer workflow discussion in [Simulations and Scripting](../../simulations/).
+- **Show network debug info**: Show debug information about every model in the network, useful when iterating on [simulations](../../simulations/) with an AI assistant.
 
 ## View Menu
 
@@ -109,7 +102,7 @@ Connections go from source neurons to target neurons. Mark the source neurons fi
   - Auto-zoom: Continuously fit the network to the window as objects are added, moved, or removed
 - **Toolbars**: Submenu to toggle the main toolbar and edit toolbar
 - **Toggle weight visibility**: Show or hide free weights, those not in synapse groups (5)
-- **<span id="only-show-synapses-when-spiking">Only show synapses when spiking</span>**: When enabled, synapses are hidden by default and only appear when their source neuron fires. Synapses briefly appear with a highlight color when spiking, making it easy to see which connections are actively transmitting signals. This is useful for visualizing large spiking networks where showing all connections would clutter the display. This feature is enabled by default in the spiking network simulation (`Simulations > Neuroscience > Networks > Spiking network`).
+- **<span id="only-show-synapses-when-spiking">Only show synapses when spiking</span>**: Hide synapses except for a brief highlight when their source neuron spikes. Useful for large spiking networks.
 - **Show shape captions**: Show shapes under tensors, filter banks, and weight matrices
 - **Display/edit matrix for free weights**: Show a weight matrix for the free weights connecting source neurons to selected target neurons
 - **Show priority table**: Display a table of all network models and their update priorities
@@ -124,59 +117,43 @@ Right-clicking in the network panel opens a menu that depends on what was clicke
 
 ### Empty Canvas Context Menu
 
-- The items from the [Insert menu](#insert-menu)
-- Cut, Copy, Paste, Duplicate
-- The [Connect](#connect-menu) and [Arrange](#arrange-menu) submenus
-- **[Network name] properties**: Edit properties that apply only to this network
+The [Insert](#insert-menu), [Connect](#connect-menu), and [Arrange](#arrange-menu) items, clipboard actions, and network properties.
 
 ### Neuron Context Menu
 
-- Cut, Copy, Paste, Duplicate, Delete
-- **Edit neurons**: Edit properties of the selected neurons, labeled with how many are selected (<kbd>Cmd/Ctrl+E</kbd>)
-- The [Connect](#connect-menu) and [Arrange](#arrange-menu) submenus
-- **Create neuron collection from selection**: Group the selected neurons into a new neuron collection
-- **Select**: Select incoming or outgoing weights
+Besides clipboard actions, editing, and the [Connect](#connect-menu) and [Arrange](#arrange-menu) submenus:
+
 - **Time series plot**: Create a time series plot coupled to the selected neurons' activations
 - **Create input table**: Create an [input table](testInputs) for the selected neurons
-- **Display/edit matrix for free weights**: Show the weight matrix for free weights from source neurons to the selected neurons
 - **Create Neuron coupling**: Couple this neuron to other components (shown when one neuron is selected). See [couplings](../../workspace/couplings).
-- **[Network name] properties**: Edit properties that apply only to this network
 
 ### Synapse Context Menu
 
-- Cut, Copy, Paste, Duplicate, Delete
-- **Edit synapses**: Edit properties of the selected synapses, labeled with how many are selected (<kbd>Cmd/Ctrl+E</kbd>)
+Besides clipboard actions and editing:
+
 - **Time series plot**: Create a time series plot coupled to the selected synapses' strengths
 - **Create Synapse coupling**: Couple this synapse to other components (shown when one synapse is selected)
 
 ## Toolbars
 
-Toolbars can be toggled on and off using the `View > Toolbars` menu.
+Toggle toolbars from `View > Toolbars`.
 
 ### Main Toolbar
 
-The main toolbar controls the edit mode and zoom level:
-
-- **Select**: Select nodes and weights by clicking or lassoing (<kbd>s</kbd>). This is the default mode.
-- **Pan**: Pan the view by clicking and dragging (<kbd>h</kbd>)
+- **Select** (<kbd>s</kbd>): The default mode
+- **Pan** (<kbd>h</kbd>)
 - **Wand palette**: Choose a [wand](../wand/) action. Press D to enter wand mode; press D again to cycle through wand actions.
 - **Zoom in** and **Zoom out**
-- **Auto-zoom**: Toggle continuous fit-to-window behavior. This is different from Reset zoom, which sets a fixed 100% scale. Also available from `View > Zoom > Auto-zoom`.
+- **Auto-zoom**: Keep fitting the network to the window
 
 ### Edit Toolbar
 
-The edit toolbar provides quick access to common editing operations:
+Undo, redo, add neuron, and delete, as in the menus, plus:
 
-- **Undo**: Undo the last [structural change](../buildingBasics#undoredo-capabilities) (<kbd>Cmd/Ctrl+Z</kbd>)
-- **Redo**: Redo the last undone action (<kbd>Cmd/Ctrl+Y</kbd> or <kbd>Cmd/Ctrl+Shift+Z</kbd>)
-- **Add neuron**: Create a neuron at the last clicked position (<kbd>p</kbd>)
-- **Delete**: Delete currently selected items (<kbd>Backspace</kbd> or <kbd>Delete</kbd>)
 - **Clear**: Set all selected object activations to 0 (<kbd>c</kbd>). Works on neurons, neuron collections, and subnetworks. For weights, use <kbd>Shift+C</kbd>
 - **Randomize**: Randomize selected objects (<kbd>r</kbd>). Works on neurons, weights, neuron collections, and subnetworks. Some subnetworks (like Hopfield and restricted Boltzmann machine) use their own built-in randomizers; others use the default randomizers from [network preferences](networkPreferences#randomizers)
 
 ## Additional Keyboard Shortcuts
-
-Beyond the shortcuts listed above, the following keyboard shortcuts are available:
 
 - Arrow keys: Increment or decrement selected neuron activations
 - <kbd>Shift</kbd>+arrow keys: Nudge selected objects in the arrow direction
@@ -184,4 +161,4 @@ Beyond the shortcuts listed above, the following keyboard shortcuts are availabl
 - <kbd>Shift+F</kbd>: Toggle clamping on selected neurons
 - <kbd>Alt+R</kbd>: Toggle vertical/horizontal layout for selected neuron arrays
 
-For a complete reference of all network shortcuts and shortcuts for other components, see the [Keyboard Shortcuts](../../shortcuts) page.
+See [Keyboard Shortcuts](../../shortcuts) for all shortcuts.

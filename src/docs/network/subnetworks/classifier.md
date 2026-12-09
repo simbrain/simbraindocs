@@ -9,10 +9,6 @@ nav_order: 35
 
 # Classifiers in Simbrain
 
-<!-- We can take pure machine learning stuff and put it into Simbrain where we don’t see weights, we don't see this neural analog. We just see it in machine learning terms, and we see kind of how they’re similar input output structures, but it’s just kind of framed differently. 
-
-Of course it could also be used just to study the machine learning stuff on its own using Simbrain's visualization -->
-
 The classifier object is a Simbrain front end to a machine learning library, [Smile](https://haifengl.github.io/classification.html) that allows standard [machine learning](https://en.wikipedia.org/wiki/Machine_learning) tools to be interfaced with other Simbrain components. It uses ideas and concepts from the Simbrain GUI to make it easy to use these components. However, these are not neural network implementations.
 
 To get a feel for classifiers see the simulations in `Simulations > Machine learning`
@@ -29,76 +25,21 @@ The classifier is implemented as a [subnetwork](.), with:
 
 <img src="/assets/images/SVMClassifer.png" alt="SVM Classifier in Simbrain" style="width:300px;"/>
 
-Note that the arrow between the input and output layer _cannot_ be clicked on, which is different from [weight matrices](../arraysMatrices) and [synapse groups](../synapsegroups), which allow weights to be edited. In the image above note that there is no interaction box on the arrow from the input to the output layer. Machine learning algorithms like these don't use weights directly, but apply mathematical and statistical techniques directly.
+Unlike [weight matrices](../arraysMatrices) and [synapse groups](../synapsegroups), the arrow from the input to the output layer has no interaction box, because these algorithms don't use weights.
 
 Classifiers are first-class components of Simbrain that can interact with other Simbrain components. Because inputs and outputs are just [neuron collections](../neuroncollections), classifiers can be connected to other Simbrain components. For example, the output of a neural network can be passed into a classifier, and its result sent to another network.
 
-# Training and Testing
+# Training and testing
 
-Double clicking on a classifier's interaction box opens the training dialog, which provides comprehensive training and testing functionality.
+Double-click the classifier's interaction box to open the training dialog. Edit the training and testing data in its tables, set the classifier's parameters, and click `Train`. Training and testing statistics update after each run. To classify new data, send it to the input layer and update the workspace.
 
-## Training Dialog Interface
+Output neurons are labeled "Class 1", "Class 2", and so on. To give classes meaningful names, edit the output neurons' labels. The names appear in the plot legend.
 
-The training dialog includes:
+# Visualizing the classifier
 
-- Classifier Properties: Configuration panel for algorithm-specific parameters
-- Training Statistics: Real-time display of training performance metrics
-- Testing Statistics: Performance metrics on held-out testing data
-- Training Data Panel: Table view of input features and target classes
-- Testing Data Panel: Table view of testing dataset
+Right-click the interaction box and select `Plot decision regions...` (two inputs) or `Plot data...` (otherwise). Training points are filled and testing points hollow, colored by class. With two inputs, the background is shaded by the class assigned at each point, showing the decision boundaries. New inputs appear as points while the workspace runs.
 
-## Data Management
-
-Training and testing data are displayed in interactive tables:
-
-- Input Data: Feature vectors shown as rows in the input table
-- Target Data: Class labels displayed with appropriate randomizers
-- Class Naming: Uses integer coding internally. Output neurons are labeled "Class 1", "Class 2", etc. by default. To use meaningful class names, edit the labels of the output neurons directly (right-click on a neuron, select `Edit 1 neuron...`, and set its label). These custom labels will appear in the visualization plot legend.
-- Data Editing: Tables support adding, removing, and modifying training examples
-
-## Training Process
-
-To train the classifier:
-
-1. Edit training data in the data tables as needed
-2. Adjust classifier parameters in the properties panel
-3. Click `Train` to fit the model to the current training data
-4. Monitor training and testing statistics for performance
-
-## Testing Workflow
-
-Testing can be performed in two ways:
-
-- Step through data: Use the step button to test specific inputs from the testing table
-- Live testing: Send data to the input layer and update the workspace to see real-time classification
-
-The classifier can also be tested on new data simply by passing data to the input layer and updating the workspace. 
-
-# Visualizing the Classifier
-
-Right clicking on the interaction box and selecting `Plot decision regions...` (for classifiers with two inputs) or `Plot data...` (otherwise) opens a projection plot that provides visual insight into classifier behavior.
-
-## Visualization Plot Features
-
-The visualization plot shows:
-
-- Data points: Training examples as filled dots and testing examples as hollow dots, colored by class label
-- Decision regions: With two inputs, the background is shaded by the class the classifier assigns to each point of the plane, so its decision boundaries are visible behind the data. The shading follows zooming and panning.
-- Real-time Testing: New data passed through the classifier appears as new points in the plot
-- Legend: Shows class names based on output neuron labels
-
-This visualization provides an intuitive and standard way of understanding how the classifier works and how it partitions the input space.
-
-## Plot Update Behavior
-
-The visualization plot has specific update characteristics:
-
-- **New points**: When the workspace updates and the classifier processes input data, new points are added to the plot showing the current classification
-- **Existing data**: The initial training data points shown in the plot are fixed at creation time
-- **After retraining**: Decision regions update to reflect the new model, but the plotted training and testing points do not change if you edit the data
-- **After changing class names**: If you change the labels of output neurons, the legend in the existing plot will not update
-
-To see updated training data, new classifications of existing data, or updated class names in the visualization, close the current plot window and select the plot item again from the right-click menu.
+The plot is a snapshot of the data and class names when it was opened. After editing data or renaming classes, reopen it.
 
 # Creation Parameters
 
