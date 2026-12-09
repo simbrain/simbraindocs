@@ -61,7 +61,7 @@ To create a fully connected recurrent network, press <kbd>n</kbd> to select all 
 - Use the play button to run continuously. Press stop or <kbd>Esc</kbd> to halt.
 - Press <kbd>k</kbd> to clear all neuron activations. This is useful combined with randomization: <kbd>k</kbd> then <kbd>r</kbd>.
 
-For more on how network updates work, see [Update Logic](network/updateLogic) and [Workspace Update](workspace/workspaceUpdate).
+For more on how network updates work, see [Network Update](network/updateLogic) and [Workspace Update](workspace/workspaceUpdate).
 
 ## Useful Network Examples
 

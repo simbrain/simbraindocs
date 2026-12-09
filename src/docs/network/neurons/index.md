@@ -22,7 +22,11 @@ Most rules apply to both free neurons and [neuron arrays](../arraysMatrices). A 
 
 ## Graphical Conventions
 
-The color of a neuron generally represents the activation of a neuron, with red for "hot" activation above 0, blue for "cool" activation below 0, and white for no activation. The number shown is rounded activation; functionally, however, double precision floating point values are used. This value can be seen by lingering over a neuron for a tooltip or double clicking on it. The number of decimal places displayed in the graphical display and tooltips can be configured in [network preferences](../ui/networkPreferences#gui).
+<img src="/assets/images/neuronConventions.svg" alt="Neuron fill shows activation: red for 0.8, blue for -0.5, light gray for 0. A thick border marks a clamped neuron, a red border an excitatory neuron, and a square an activity generator" style="width:320px;"/>
+
+A neuron's fill shows its activation: red above 0, blue below 0, and light gray at 0, with deeper color for larger values. The number inside is the rounded activation. Hover over a neuron or double-click it to see the exact value, and set the number of decimal places in [network preferences](../ui/networkPreferences#gui).
+
+The border shows a neuron's state: thick when it is [clamped](#clamping), and red or blue when it has excitatory or inhibitory [polarity](#polarity). Activity generators, which ignore their inputs, are drawn as squares.
 
 More detail on these conventions, in particular for more neurally realistic simulations:
 
@@ -30,20 +34,15 @@ More detail on these conventions, in particular for more neurally realistic simu
 - **Positive activation**: a neuron with positive activation can be thought of as firing at above its normal rate. In terms of voltages, this can be thought of as a neuron which is above its resting potential, e.g. -50mV. Such a neuron is sometimes said to be "excited" or "depolarized." In Simbrain this corresponds to a shade of red by default.
 - **Negative activation**: it is hard to say what a neuron with negative activation corresponds to in terms of firing rates. In terms of voltages, this can be thought of as a neuron which is below its resting potential, e.g. -50mV. Such a neuron is sometimes said to be "inhibited" or "hyperpolarized." In Simbrain this corresponds to a shade of blue by default.
 
-## Net Input 
+## Net Input
 
-The input to a neuron is generally a weighted input, but in Simbrain to accommodate both regular and spiking nodes, it is more generally a sum of PSRs.
-
-PSR is usually just weighted inputs, a weighted sum over the neuron's incoming synapses:
+The input to a neuron is usually its weighted input, the sum of its incoming activations times their weights:
 
 $$ net_{i} \;=\; \sum\limits_{j = 1}^N w_{ij}a_j$$ $$ a_i \;=\; f(net_{i})$$
 
-Where $$f$$ represents the neuron's update rule, and $$net_{i}$$ is the weighted or "net" input to neuron $$i$$. Oftentimes the connectionist literature refers to the weighted input to a neuron as its net input.
+Here $$f$$ is the neuron's update rule. More generally the input is a sum of post-synaptic responses, which lets spiking and non-spiking sources share one framework, plus bias and any input from [couplings](../../workspace/couplings). See [network update](../updateLogic) for details.
 
-Note that a sensory input term I is also added to the weighted input if the node has a [coupling](../../workspace/couplings) attached to it.
-
-To make a neuron whose activation value equals its weighted input, use a [linear neuron](linear) with slope = 1 and bias = 0. Linear neurons are great for quickly displaying unfiltered values.
-
+To make a neuron whose activation equals its weighted input, use a [linear neuron](linear) with slope 1 and bias 0. Linear neurons are useful for displaying unfiltered values.
 
 ## Polarity
 
@@ -66,9 +65,9 @@ It's important to distinguish between neuron polarity (a property of neurons) an
 
 When working with [connection strategies](../connections), the excitatory/inhibitory ratio setting controls weight signs for nonpolar neurons. Excitatory and inhibitory neurons always maintain their polarity constraint regardless of this setting.
 
-## Neuron Timing Types and the Time Step Field
+## Time Step
 
-Different neuron types are updated in different ways. See the discussion of continuous vs discrete time in [update logic](../updateLogic)
+Neurons with continuous-time rules integrate a differential equation using the network's time step. See [time](../updateLogic#time) on the network update page.
 
 ## Quick Keyboard Adjustment of Neuron Properties
 

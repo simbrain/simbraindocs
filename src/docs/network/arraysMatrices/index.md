@@ -112,22 +112,7 @@ Arrays can connect with other network components. Neuron collections can connect
 
 ## PSR Matrix
 
-The Post-Synaptic Response (PSR) matrix is a key innovation in Simbrain that extends traditional matrix-vector multiplication to support spiking neural networks.
-
-### Traditional vs PSR Computation
-
-In typical neural networks:
-- Output = Weight Matrix × Input Vector
-
-In Simbrain, this is split into two steps:
-1. **PSR Matrix Creation**: Each row of the weight matrix is element-wise multiplied by the input vector
-2. **Summation**: Row sums of the PSR matrix produce the final output
-
-This factorization allows spike responders to modify individual synaptic responses before summation, enabling more biologically realistic computation.
-
-### Spike Response Integration
-
-The PSR matrix can be processed by [spike responders](../spikeresponders.html) before summation, which allows non-linear synaptic responses, temporal dynamics at individual synapses, and more biologically plausible computation models.
+A weight matrix does not compute the usual matrix-vector product in one step. It first multiplies each row elementwise by the source activations, giving a post-synaptic response (PSR) matrix, and then sums the rows. This lets [spike responders](../spikeresponders) act on each synaptic response before the sum. See [arrays and weight matrices](../updateLogic#arrays-and-weight-matrices) on the network update page.
 
 ## Neuron Array Right Click Menu
 

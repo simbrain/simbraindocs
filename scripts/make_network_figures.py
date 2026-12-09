@@ -1,4 +1,5 @@
 """Generate feedForward.svg (network/subnetworks/feedForward.md), synapseConventions.svg (network/synapses/index.md),
+neuronConventions.svg (network/neurons/index.md),
 and oneToOneVertical/Horizontal/Bidirectional.svg (network/connections/oneToOne.md).
 """
 import math
@@ -47,6 +48,21 @@ for x, r, color, label in [(50, 10, '#C0392B', '0.8'), (150, 6.5, '#2C6FB5', 'âˆ
     body.append(f'  <circle cx="{x}" cy="{sy}" r="{R}" fill="#fff"/>')
     body.append(f'  <text x="{x+r+5:g}" y="{ty+R+15}" fill="#666" stroke="none" font-size="13">{label}</text>')
 write('synapseConventions.svg', 300, 150, body)
+
+# Neurons: fill shows activation (light-theme colors, blended from the neutral gray as Simbrain does); border width
+# shows clamping, border color polarity, and a square an activity generator
+R = 20; body = []
+for x, color, label in [(55, '#DB7770', '0.8'), (165, '#A1BADB', 'âˆ’0.5'), (275, '#F2F2F2', '0')]:
+    body.append(f'  <circle cx="{x}" cy="35" r="{R}" fill="{color}"/>')
+    body.append(f'  <text x="{x}" y="40" text-anchor="middle" fill="#222" stroke="none" font-size="14">{label}</text>')
+body.append(f'  <circle cx="55" cy="115" r="{R}" fill="#F2F2F2" stroke-width="3.5"/>')
+body.append(f'  <circle cx="165" cy="115" r="{R}" fill="#F2F2F2" stroke="#D5584F" stroke-width="2.5"/>')
+body.append(f'  <rect x="{275-R}" y="{115-R}" width="{2*R}" height="{2*R}" fill="#F2F2F2"/>')
+for x in (55, 165, 275):
+    body.append(f'  <text x="{x}" y="120" text-anchor="middle" fill="#222" stroke="none" font-size="14">0</text>')
+for x, label in [(55, 'clamped'), (165, 'excitatory'), (275, 'activity generator')]:
+    body.append(f'  <text x="{x}" y="157" text-anchor="middle" fill="#666" stroke="none" font-size="13">{label}</text>')
+write('neuronConventions.svg', 340, 170, body)
 
 # One to one
 R = 16

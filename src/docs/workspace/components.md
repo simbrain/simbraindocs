@@ -10,7 +10,7 @@ nav_order: 10
 
 Components are the main elements of a Simbrain simulation. They are visible as windows in the Simbrain desktop. Neural networks, plots, and virtual environments are examples of components.
 
-When default [update](update.html) is used, at every iteration of the workspace each component is updated. Update can be manually turned off using the `Components` tab in the [bottom dock](propertyTabs.html). A component's GUI representation can also be turned off (but update left on) to speed up a simulation.
+When default [update](workspaceUpdate) is used, at every iteration of the workspace each component is updated. Update can be manually turned off using the `Components` tab in the [bottom dock](propertyTabs.html). A component's GUI representation can also be turned off (but update left on) to speed up a simulation.
 
 There are some generic properties that are common to most component types:
 

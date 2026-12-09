@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 281" width="630" height="281" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="none" stroke="#222" stroke-width="1.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#222" stroke="none"/>
+    </marker>
+    <marker id="garrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#888" stroke="none"/>
+    </marker>
+  </defs>
+  <rect x="20" y="60" width="26" height="72" rx="4" fill="#fff"/>
+  <line x1="20" y1="78" x2="46" y2="78" stroke="#999" stroke-width="1"/>
+  <line x1="20" y1="96" x2="46" y2="96" stroke="#999" stroke-width="1"/>
+  <line x1="20" y1="114" x2="46" y2="114" stroke="#999" stroke-width="1"/>
+  <rect x="92" y="60" width="72" height="72" rx="4" fill="#fff"/>
+  <line x1="92" y1="78" x2="164" y2="78" stroke="#999" stroke-width="1"/>
+  <line x1="92" y1="96" x2="164" y2="96" stroke="#999" stroke-width="1"/>
+  <line x1="92" y1="114" x2="164" y2="114" stroke="#999" stroke-width="1"/>
+  <line x1="110" y1="60" x2="110" y2="132" stroke="#999" stroke-width="1"/>
+  <line x1="128" y1="60" x2="128" y2="132" stroke="#999" stroke-width="1"/>
+  <line x1="146" y1="60" x2="146" y2="132" stroke="#999" stroke-width="1"/>
+  <rect x="210" y="60" width="72" height="72" rx="4" fill="#fff"/>
+  <line x1="210" y1="78" x2="282" y2="78" stroke="#999" stroke-width="1"/>
+  <line x1="210" y1="96" x2="282" y2="96" stroke="#999" stroke-width="1"/>
+  <line x1="210" y1="114" x2="282" y2="114" stroke="#999" stroke-width="1"/>
+  <line x1="228" y1="60" x2="228" y2="132" stroke="#999" stroke-width="1"/>
+  <line x1="246" y1="60" x2="246" y2="132" stroke="#999" stroke-width="1"/>
+  <line x1="264" y1="60" x2="264" y2="132" stroke="#999" stroke-width="1"/>
+  <rect x="328" y="60" width="26" height="72" rx="4" fill="#fff"/>
+  <line x1="328" y1="78" x2="354" y2="78" stroke="#999" stroke-width="1"/>
+  <line x1="328" y1="96" x2="354" y2="96" stroke="#999" stroke-width="1"/>
+  <line x1="328" y1="114" x2="354" y2="114" stroke="#999" stroke-width="1"/>
+  <line x1="46" y1="96" x2="90" y2="96" marker-end="url(#arrow)"/>
+  <line x1="164" y1="96" x2="208" y2="96" marker-end="url(#arrow)"/>
+  <line x1="282" y1="96" x2="326" y2="96" marker-end="url(#arrow)"/>
+  <rect x="20" y="175" width="26" height="72" rx="4" fill="#fff"/>
+  <line x1="20" y1="193" x2="46" y2="193" stroke="#999" stroke-width="1"/>
+  <line x1="20" y1="211" x2="46" y2="211" stroke="#999" stroke-width="1"/>
+  <line x1="20" y1="229" x2="46" y2="229" stroke="#999" stroke-width="1"/>
+  <rect x="92" y="175" width="72" height="72" rx="4" fill="#fff"/>
+  <line x1="92" y1="193" x2="164" y2="193" stroke="#999" stroke-width="1"/>
+  <line x1="92" y1="211" x2="164" y2="211" stroke="#999" stroke-width="1"/>
+  <line x1="92" y1="229" x2="164" y2="229" stroke="#999" stroke-width="1"/>
+  <line x1="110" y1="175" x2="110" y2="247" stroke="#999" stroke-width="1"/>
+  <line x1="128" y1="175" x2="128" y2="247" stroke="#999" stroke-width="1"/>
+  <line x1="146" y1="175" x2="146" y2="247" stroke="#999" stroke-width="1"/>
+  <rect x="210" y="175" width="72" height="72" rx="4" fill="#fff"/>
+  <line x1="210" y1="193" x2="282" y2="193" stroke="#999" stroke-width="1"/>
+  <line x1="210" y1="211" x2="282" y2="211" stroke="#999" stroke-width="1"/>
+  <line x1="210" y1="229" x2="282" y2="229" stroke="#999" stroke-width="1"/>
+  <line x1="228" y1="175" x2="228" y2="247" stroke="#999" stroke-width="1"/>
+  <line x1="246" y1="175" x2="246" y2="247" stroke="#999" stroke-width="1"/>
+  <line x1="264" y1="175" x2="264" y2="247" stroke="#999" stroke-width="1"/>
+  <rect x="328" y="175" width="26" height="72" rx="4" fill="#fff"/>
+  <line x1="328" y1="193" x2="354" y2="193" stroke="#999" stroke-width="1"/>
+  <line x1="328" y1="211" x2="354" y2="211" stroke="#999" stroke-width="1"/>
+  <line x1="328" y1="229" x2="354" y2="229" stroke="#999" stroke-width="1"/>
+  <line x1="46" y1="211" x2="90" y2="211" marker-end="url(#arrow)"/>
+  <line x1="164" y1="211" x2="208" y2="211" marker-end="url(#arrow)"/>
+  <line x1="282" y1="211" x2="326" y2="211" marker-end="url(#arrow)"/>
+  <path d="M354,96 C390,96 380,153 404,153" marker-end="url(#arrow)"/>
+  <path d="M354,211 C390,211 380,153 404,153" marker-end="url(#arrow)"/>
+  <rect x="406" y="139" width="28" height="28" rx="4"/>
+  <text x="420" y="158" text-anchor="middle" fill="#222" stroke="none" font-size="15">+</text>
+  <line x1="434" y1="153" x2="478" y2="153" marker-end="url(#arrow)"/>
+  <rect x="480" y="117.0" width="26" height="72" rx="4" fill="#fff"/>
+  <line x1="480" y1="135" x2="506" y2="135" stroke="#999" stroke-width="1"/>
+  <line x1="480" y1="153" x2="506" y2="153" stroke="#999" stroke-width="1"/>
+  <line x1="480" y1="171" x2="506" y2="171" stroke="#999" stroke-width="1"/>
+  <line x1="506" y1="153" x2="558" y2="153" marker-end="url(#arrow)"/>
+  <rect x="560" y="117.0" width="26" height="72" rx="4" fill="#fff"/>
+  <line x1="560" y1="135" x2="586" y2="135" stroke="#999" stroke-width="1"/>
+  <line x1="560" y1="153" x2="586" y2="153" stroke="#999" stroke-width="1"/>
+  <line x1="560" y1="171" x2="586" y2="171" stroke="#999" stroke-width="1"/>
+  <text x="493" y="65" text-anchor="middle" fill="#666" stroke="none" font-size="13">coupling</text>
+  <line x1="493" y1="73" x2="493" y2="115" marker-end="url(#arrow)"/>
+  <rect x="78.8" y="11" width="98.5" height="22" rx="4" fill="#222" stroke="none"/>
+  <text x="128" y="26.5" text-anchor="middle" fill="#fff" stroke="none" font-size="12">learning rule</text>
+  <line x1="128" y1="33" x2="128" y2="56" marker-end="url(#arrow)"/>
+  <rect x="190.2" y="11" width="111.5" height="22" rx="4" fill="#222" stroke="none"/>
+  <text x="246" y="26.5" text-anchor="middle" fill="#fff" stroke="none" font-size="12">spike responder</text>
+  <line x1="246" y1="33" x2="246" y2="56" marker-end="url(#arrow)"/>
+  <rect x="530.2" y="11" width="85.5" height="22" rx="4" fill="#222" stroke="none"/>
+  <text x="573" y="26.5" text-anchor="middle" fill="#fff" stroke="none" font-size="12">update rule</text>
+  <line x1="573" y1="33" x2="573" y2="113" marker-end="url(#arrow)"/>
+  <text x="33" y="269" text-anchor="middle" fill="#666" stroke="none" font-size="13">input</text>
+  <text x="128" y="269" text-anchor="middle" fill="#666" stroke="none" font-size="13">weights</text>
+  <text x="246" y="269" text-anchor="middle" fill="#666" stroke="none" font-size="13">PSRs</text>
+  <text x="341" y="269" text-anchor="middle" fill="#666" stroke="none" font-size="13">sums</text>
+  <text x="493" y="269" text-anchor="middle" fill="#666" stroke="none" font-size="13">buffer</text>
+  <text x="573" y="269" text-anchor="middle" fill="#666" stroke="none" font-size="13">output</text>
+</svg>

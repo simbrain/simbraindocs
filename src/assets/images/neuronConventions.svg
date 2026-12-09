@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 170" width="340" height="170" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="none" stroke="#222" stroke-width="1.5">
+  <circle cx="55" cy="35" r="20" fill="#DB7770"/>
+  <text x="55" y="40" text-anchor="middle" fill="#222" stroke="none" font-size="14">0.8</text>
+  <circle cx="165" cy="35" r="20" fill="#A1BADB"/>
+  <text x="165" y="40" text-anchor="middle" fill="#222" stroke="none" font-size="14">−0.5</text>
+  <circle cx="275" cy="35" r="20" fill="#F2F2F2"/>
+  <text x="275" y="40" text-anchor="middle" fill="#222" stroke="none" font-size="14">0</text>
+  <circle cx="55" cy="115" r="20" fill="#F2F2F2" stroke-width="3.5"/>
+  <circle cx="165" cy="115" r="20" fill="#F2F2F2" stroke="#D5584F" stroke-width="2.5"/>
+  <rect x="255" y="95" width="40" height="40" fill="#F2F2F2"/>
+  <text x="55" y="120" text-anchor="middle" fill="#222" stroke="none" font-size="14">0</text>
+  <text x="165" y="120" text-anchor="middle" fill="#222" stroke="none" font-size="14">0</text>
+  <text x="275" y="120" text-anchor="middle" fill="#222" stroke="none" font-size="14">0</text>
+  <text x="55" y="157" text-anchor="middle" fill="#666" stroke="none" font-size="13">clamped</text>
+  <text x="165" y="157" text-anchor="middle" fill="#666" stroke="none" font-size="13">excitatory</text>
+  <text x="275" y="157" text-anchor="middle" fill="#666" stroke="none" font-size="13">activity generator</text>
+</svg>

@@ -8,49 +8,20 @@ nav_order: 70
 
 # Workspace Update
 
-When a simulation is run, a sequence of "update actions" occurs at each iteration. By default, all [components](components.html) and [couplings](couplings.html) in the workspace are updated each iteration. This update sequence can be customized and reordered as described below.
+Each time the workspace is iterated, using the [toolbar](toolbars) controls or `workspace.iterate(n)` in [simulations](../simulations) and the [terminal](../utilities/terminal), it runs a list of update actions. By default there is one, `Update all components and couplings`, which first updates every [coupling](couplings), moving values from producers to consumers, and then updates every [component](components).
 
-The workspace can be run interactively using the toolbar controls (see [Toolbars](toolbars.html)), or programmatically from [simulations](../simulations) or the [terminal](../utilities/terminal.html) using `workspace.iterate(n)`.
+This works like [buffered update](../network/updateLogic#buffered-update) in a network. Since all values are moved before any component updates, the result of an iteration does not depend on the order of components and couplings. The cost is a one-iteration delay: a coupling reads its producer at the start of an iteration, so a change in one component reaches the components coupled to it on the next iteration. A plot coupled to a network, for example, shows the network's state from one iteration back.
 
-## Default Update Behavior
+## Update sequence
 
-By default, workspace uses a single action called "Update All Components and Couplings". This uses a buffered update strategy similar to [network buffered update](../network/updateLogic.html#buffered-update). Values are read first, then applied. The sequence is:
+To avoid the delay, or to update things in a particular order, open `File > Edit update sequence...`, which shows the actions run at each iteration, in order. `Add` offers these actions:
 
-1. **Update all couplings** - Producer values are read and sent to consumers  
-2. **Update all components concurrently** - All components update at the same time
+- **Update all components and couplings**: The default action described above
+- **Update** *component*: Updates one component. There is one for each component in the workspace
+- **Update coupling** (*producer*>*consumer*): Updates one coupling. There is one for each coupling in the workspace
 
-This two-phase approach makes updates order-independent: it doesn't matter what order components or couplings are in, you'll always get the same result. (Technically buffering does not occur in cases where something is coupled to itself.) However, it creates a one-iteration delay. Changes in one component aren't "felt" by coupled components until the next iteration, because couplings read producer values at the start of the iteration before components update.
+Remove actions with `Remove`, and reorder them by dragging or with the arrow buttons. To make a change reach a plot in the same iteration, for example, replace the default action with actions that update the network, then the coupling to the plot, then the plot.
 
-The Performance tab in the [bottom dock](propertyTabs.html) provides monitoring information about update cycles.
+An action can appear more than once, to update a component twice per iteration. Once the default action is removed, components and couplings added later are not updated until their actions are added.
 
-## Customizing the Update Sequence
-
-When the default buffered update does not produce a desired result a custom update order can be defined that allows immediate update without one-step delays (compare [network priority update](../network/updateLogic.html#priority-based-update-of-free-neurons)). 
-
-To customize how the workspace updates, go to `File > Edit update sequence...`. This opens a dialog showing the current list of update actions that will be executed in order at each iteration.
-
-### Managing Update Actions
-
-- **Add**: Opens a dialog showing available predefined actions (one for each component and coupling in the workspace). Select actions to add them to the sequence.
-
-- **Remove**: Deletes the selected actions from the update sequence.
-
-- **Reorder**: Drag actions to reorder them, or use the arrow buttons to move them up/down in the sequence. Double arrows move to the top or bottom.
-
-### Available Update Actions
-
-The `Add` button shows these predefined actions:
-
-- **Update all components and couplings**: The default buffered update action (described above)
-- **Update Component**: Updates a single component. One action appears for each component in the workspace.
-- **Update Coupling (producer>consumer)**: Updates a single coupling. One action appears for each coupling in the workspace.
-
-By removing the default action and adding individual component and coupling updates in specific orders, you can create custom update sequences that avoid the one-iteration delay. For example, update a component, then its outgoing coupling, then the target component - this way changes propagate immediately in one iteration rather than waiting for the next iteration.
-
-Additional notes:
-- Actions can be added multiple times (e.g., update a component twice per iteration)
-- If you remove the default action, newly added components and couplings won't automatically be included in the update sequence
-
-## Advanced: Custom Update Actions
-
-For advanced use cases, custom update actions can be created through the [simulation framework](../simulations). This is not available through the GUI. Custom actions allow for highly specialized update behaviors that can bypass or extend Simbrain's built-in update features. See the simulations documentation for details.
+[Simulations](../simulations) can also add custom actions. The Performance tab in the [bottom dock](propertyTabs) shows how long each action takes.
