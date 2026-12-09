@@ -17,16 +17,12 @@ To get a feel for the component, use `Simulations > Feature demos > Speech synth
 
 # Interface
 
-The component window shows the current utterance, a history of spoken text or phoneme strings, and the most recent feature vector received by the synthesizer. The settings section can be expanded to configure voice and decoding options.
-
-- **Currently speaking**: Displays the utterance currently being played, or remains blank when the synthesizer is idle.
-- **History**: Shows the accumulated text or phoneme history sent to the synthesizer. The history can be cleared from the component.
-- **Most recent feature vector**: Shows the last articulatory feature vector received. This is useful when the component is coupled to a network output layer.
-- **Settings**: Contains voice, synthesis, and feature-vector decoding parameters.
+- **Currently speaking**: The utterance being played
+- **History**: Text or phonemes spoken so far, which can be cleared
+- **Most recent feature vector**: The last feature vector received, such as from a network's output layer
+- **Settings**: Voice, synthesis, and decoding settings, described below
 
 # Settings
-
-The following settings are available in the component's settings section.
 
 - **Voice**: Speaking voice or accent. Current options are American (en-us), Received Pronunciation (en-gb-x-rp), Scottish (en-gb-scotland), Lancastrian (en-gb-x-gbclan), West Midlands (en-gb-x-gbcwmd), Caribbean (en-029), New York City (en-us-nyc), and Shavian (en-shaw).
 - **Feature decoder**: Decoder used for articulatory feature vectors. The current decoder is Articulatory features, inspired by the NETtalk reading-aloud model.
@@ -38,15 +34,15 @@ The following settings are available in the component's settings section.
 
 # Inputs
 
-Speech Synthesizer exposes separate input methods for the three supported forms of speech input.
+The synthesizer accepts three kinds of input, each with its own [coupling](#couplings).
 
 ## Text
 
-Plain text input is sent to the synthesizer as ordinary written language. The synthesizer decides how the words should be pronounced.
+Ordinary written text. The synthesizer decides how to pronounce the words.
 
 ## Phonemes
 
-Phoneme input bypasses ordinary text-to-pronunciation conversion. This is useful when another model has already produced a phonetic representation or when a simulation needs direct control over pronunciation. The current implementation accepts phoneme strings in [Kirshenbaum notation](https://chromium.googlesource.com/chromiumos/third_party/espeak-ng/+/HEAD/docs/phonemes/kirshenbaum.md).
+A phoneme string says exactly how to pronounce something, skipping the step of working out pronunciation from spelling. Use it when another model has already produced a pronunciation, or when a simulation needs direct control over it. Phonemes are written in [Kirshenbaum notation](https://chromium.googlesource.com/chromiumos/third_party/espeak-ng/+/HEAD/docs/phonemes/kirshenbaum.md).
 
 ## Articulatory Feature Vectors
 
@@ -69,8 +65,6 @@ When a feature vector is received, the synthesizer finds the nearest known phone
 In buffered mode, each feature vector contributes one decoded phoneme to an internal buffer. The buffer can be spoken by calling the flush input or by sending a flush signal.
 
 # Couplings
-
-Speech Synthesizer can consume and produce values for coupling with other workspace components.
 
 ## Consumers
 

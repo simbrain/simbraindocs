@@ -9,20 +9,12 @@ nav_order: 20
 
 # NPC Behaviors
 
-NPC behaviors are programmatic movement rules for [Odor World](odorworld) entities. They are configured in an entity's `Behavior` tab and run once per workspace update. A behavior writes movement commands for the entity, so it can be used to create autonomous agents without building a neural controller for every moving object.
-
-These are examples of classic AI [steering behaviors](https://www.red3d.com/cwr/steer/gdc99/). Pursue and Evade are also related to the broader [pursuit-evasion](https://en.wikipedia.org/wiki/Pursuit%E2%80%93evasion) problem.
-
-Behaviors are useful for background agents, moving targets, threats, comparison policies, and demonstrations where some entities should move reliably while other entities are controlled by neural networks.
+NPC behaviors move [Odor World](odorworld) entities by fixed rules, with no network. They are useful for moving targets, threats, background agents, and comparison policies, alongside entities controlled by networks. Set one in an entity's `Behavior` tab. They are classic AI [steering behaviors](https://www.red3d.com/cwr/steer/gdc99/), and Pursue and Evade relate to the [pursuit-evasion](https://en.wikipedia.org/wiki/Pursuit%E2%80%93evasion) problem.
 
 ## Common Entity Settings
 
-- **Behavior**: Selects the behavior used by the entity. Options include None, Pursue, Evade, and Wander. None is the default.
-- **Show steering debug**: Draws the candidate headings, obstacle feeler hits, and behavior notes used by the steering behavior. This is useful for understanding why an entity chose a particular direction.
-
-## None
-
-None is the default behavior. It does not change the entity's movement, so use it when an entity should be moved manually, controlled by effectors, or left stationary.
+- **Behavior**: None, Pursue, Evade, or Wander. With None the entity is moved by hand or by its effectors.
+- **Show steering debug**: Draw the candidate headings and obstacle checks around the entity, to see why it chose a direction and to tune parameters such as vision range, feeler length, and num rays.
 
 ## Pursue
 
@@ -63,8 +55,4 @@ Wander produces coherent random motion. The entity maintains a desired heading t
 - **Num rays**: Number of candidate headings sampled each tick.
 - **Grid turn chance**: In grid movement mode, the chance per cell of turning into another open direction instead of continuing straight. See [grid movement](gridmovement#npc-behaviors-in-grid-mode).
 
-## Steering Debug
-
-When *Show steering debug* is enabled, Odor World draws the behavior's candidate directions and obstacle checks around the entity. This makes it easier to tune parameters such as vision range, feeler length, obstacle avoidance weight, and num rays.
-
-If an entity gets stuck, the steering logic temporarily samples more candidate directions and adds a small angular offset to help it escape.
+An entity that gets stuck temporarily samples more directions to escape.

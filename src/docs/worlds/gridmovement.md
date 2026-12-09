@@ -53,10 +53,4 @@ When the tile map does not already hold the chosen number of cells, it is resize
 
 Maze walls block entities in both movement modes. In grid mode they refuse steps across them, and in continuous mode they collide like any other obstacle.
 
-### Mazes in the 3D View
-
-The [3D view sensor](3dworld) renders maze walls, along with the world boundary when the world does not wrap. Three of its settings control how walls look:
-
-- **Wall height**: Height of walls relative to camera height
-- **Textured walls**: Draw a brick pattern with a seam at every cell boundary, so distance along a wall is visible
-- **Wall color**: Base color of walls. Walls facing north or south get a darker shade.
+The [3D view sensor](3dworld) renders maze walls, and its *Wall height*, *Textured walls*, and *Wall color* settings control how they look.

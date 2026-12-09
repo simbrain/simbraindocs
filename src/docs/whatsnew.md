@@ -66,7 +66,7 @@ This page highlights some of the most important additions and changes, with an e
 
 [Image World](worlds/imageworld) was completely rewritten (formerly Vision World) with an [image processing pipeline](worlds/imageworld#pipelines-and-couplings) architecture.
 
-* [Image album](worlds/imageworld#image-album-and-image-management) system allows loading and cycling through multiple images for training and testing
+* [Image album](worlds/imageworld#image-album) system allows loading and cycling through multiple images for training and testing
 * [Live image editor](worlds/imageworld#drawing-tools) for on-the-fly modification and experimentation
 * Image processing [operations](worlds/imagepipelines#available-operations) including [edge detection](worlds/imagepipelines#edge-detection), [Gabor filters](worlds/imagepipelines#gabor-filter), [grayscale conversion](worlds/imagepipelines#grayscale), [thresholding](worlds/imagepipelines#threshold), and [resizing](worlds/imagepipelines#resize) for preprocessing visual inputs
 * Pipeline system enables chaining multiple operations for complex image transformations
@@ -76,7 +76,7 @@ This page highlights some of the most important additions and changes, with an e
 [Text World](worlds/textworld) was completely rewritten with improved NLP capabilities (merged from separate Display and Reader components).
 
 * [Token embeddings](worlds/textworld#token-embeddings) management with support for custom embeddings and pre-trained models
-* Multiple [tokenization methods](worlds/textworld#tokenizers) (simple word-based and [byte-pair encoding](worlds/textworld#tokenizers)) and [embedding types](worlds/textworld#embedding-types) ([one-hot](worlds/textworld#one-hot-encoding), [co-occurrence](worlds/textworld#co-occurrence) with sliding window, [custom](worlds/textworld#custom) pre-trained)
+* Multiple [tokenization methods](worlds/textworld#tokenizers) (simple word-based and [byte-pair encoding](worlds/textworld#tokenizers)) and [embedding types](worlds/textworld#embedding-types) ([one-hot](worlds/textworld#one-hot-encoding), [co-occurrence](worlds/textworld#co-occurrence) with sliding window, [custom](worlds/textworld#token-embedding-editor) pre-trained)
 * Bytepair encoding visualization for understanding subword tokenization using the "show token boundaries" feature
 * Integration with language model workflows through token embeddings
 

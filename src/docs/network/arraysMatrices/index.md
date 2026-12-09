@@ -270,4 +270,4 @@ The weight matrix viewer allows you to view and edit weight values in a tabular 
 - **Update rule**: Neuron update function (Linear, Sigmoidal, etc.)
 - **State variables**: Rule-specific state variables (depends on selected update rule)
 
-Update rule parameters vary by rule type. For more information on specific update rules, see [neuron update rules](../neurons.html#update-rules).
+Update rule parameters vary by rule type. For more information on specific update rules, see [neuron update rules](../neurons/#neuron-update-rules).
