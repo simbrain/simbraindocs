@@ -42,10 +42,11 @@ published: true  # Set to false if not available in UI
 **Formatting:**
 - Minimize bolding: only for parameter names and other list labels
 - Don't bold first-use technical terms, algorithm steps, or descriptive prose
-- Use backticks for menu paths and for single commands the reader clicks, such as menu items and buttons: `` `File > Open` ``, `` `Train...` ``
+- Mark menu paths and menu items, including right-click items, as UI chips: `` `File > Open`{: .ui} ``, `` `Show unrolled view`{: .ui} ``. Give the full menu path when there is one
+- Mark buttons in dialogs and panels with `{: .button}`: `` `Add coupling(s)`{: .button} ``. Italicize tab names, as in the *Recurrence* tab
 - Write simulation references as full menu paths starting with `Simulations >`. The site styles these automatically, so a path missing the prefix is not styled
 - Write keyboard shortcuts with `<kbd>`, one per key combination, joining modifiers with `+`: `<kbd>r</kbd>`, `<kbd>Shift+C</kbd>`, `<kbd>Cmd/Ctrl+E</kbd>`, `<kbd>Esc</kbd>`. Write letter keys lowercase and name Shift explicitly when it is part of the shortcut
-- Inline code is styled automatically: menu paths and capitalized command names (`` `Train...` ``) render as UI chips. If a capitalized literal is not a command, as with a value typed at the terminal, write `` `Neuron`{: .literal} `` to keep it as code
+- Chips are rendered at build time by `src/_plugins/ui_chips.rb`, which turns ` > ` into separators only in code marked `{: .ui}` or `{: .sim}`, or starting with `Simulations >`. Menu and simulation chips look the same. Unmarked inline code stays code
 - Write math with MathJax (`$$...$$`), not backticks. Write sizes and shapes in plain text with ×, as in 3×28×28
 - Avoid backticks for entity names in prose, including class names, component names, and model names. Prefer plain text or a link. Reserve inline code for commands, menu paths, file paths, code snippets, URLs, and text that must be copied exactly.
 - Refer to a specific simulation by its full menu path in backticks, which renders as a pill. When the page already gives the folder path, the name alone can be a pill: "the `` `Scalar transforms`{: .sim} `` simulation"

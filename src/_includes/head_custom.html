@@ -22,8 +22,9 @@
         }
     }
 
-    /* Simulation references (inline code starting with "Simulations >") */
-    code.sim {
+    /* UI chips: menu paths, clicked commands, and simulations.
+       Classes and separators are added by _plugins/ui_chips.rb */
+    code.ui, code.sim {
         font-family: inherit;
         font-size: 0.85em;
         background: #f5f6fa;
@@ -32,26 +33,26 @@
         padding: 0.1em 0.6em;
         color: #27262b;
     }
-    code.sim::before {
+    code.ui::before, code.sim::before {
         content: "\25B6\FE0E";
         font-size: 0.75em;
         margin-right: 0.4em;
         color: #5c5962;
     }
+    code.ui .sep, code.sim .sep {
+        color: #959396;
+        margin: 0 0.3em;
+    }
 
-    /* Menu paths and clicked commands */
-    code.ui {
+    /* Dialog and panel buttons, marked {: .button}: a chip without the arrow */
+    code.button {
         font-family: inherit;
         font-size: 0.85em;
         background: #f5f6fa;
         border: 1px solid #d5d3d8;
-        border-radius: 3px;
-        padding: 0.1em 0.45em;
+        border-radius: 1em;
+        padding: 0.1em 0.6em;
         color: #27262b;
-    }
-    code.ui .sep {
-        color: #959396;
-        margin: 0 0.3em;
     }
 
     /* Keyboard keys */
@@ -67,36 +68,3 @@
         white-space: nowrap;
     }
 </style>
-<script>
-    /* Style inline code by what it refers to: simulation paths get a pill,
-       menu paths and clicked commands (capitalized words, no code characters)
-       get a chip. Everything else stays as code. Mark a span {: .literal} in
-       Markdown to keep it as code. Use only block comments here: the theme
-       compresses pages onto one line, so a line comment would swallow the
-       rest of the script. */
-    document.addEventListener("DOMContentLoaded", function () {
-        var command = /^[A-Z][a-z]*(?:[ (][A-Za-z0-9(),\/×'>-]*)*(?:\.\.\.)?$/;
-        document.querySelectorAll(":not(pre) > code").forEach(function (el) {
-            var text = el.textContent.trim();
-            if (el.classList.contains("literal") || el.classList.contains("sim")) {
-                return;
-            } else if (text.startsWith("Simulations >")) {
-                el.classList.add("sim");
-            } else if (text.indexOf(" > ") !== -1) {
-                el.classList.add("ui");
-                el.textContent = "";
-                text.split(" > ").forEach(function (part, i) {
-                    if (i > 0) {
-                        var sep = document.createElement("span");
-                        sep.className = "sep";
-                        sep.textContent = "\u203A";
-                        el.appendChild(sep);
-                    }
-                    el.appendChild(document.createTextNode(part));
-                });
-            } else if (text.length > 1 && command.test(text) && !/[a-z][A-Z]/.test(text)) {
-                el.classList.add("ui");
-            }
-        });
-    });
-</script>

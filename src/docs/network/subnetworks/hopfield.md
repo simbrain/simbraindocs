@@ -40,10 +40,10 @@ The classical learning rate is $$1/N$$, where $$N$$ is the number of patterns. T
 The general process is covered in [unsupervised learning](../learning/unsupervisedLearning). A common way to build a training set:
 
 1. Set the network to a pattern, for example by setting activations by hand
-2. Right-click the network and select `Add current pattern to training data`
+2. Right-click the network and select `Add current pattern to training data`{: .ui}
 3. Repeat for each pattern to store
 4. Double-click the interaction box to open the training dialog
-5. Press `Show matrix plot` to see how the patterns correlate
+5. Press `Show matrix plot`{: .button} to see how the patterns correlate
 
 In the [matrix plot](../../utilities/tables#matrix-plot), each pattern should correlate strongly with itself, on the diagonal, and weakly with the others. The more correlation off the diagonal, the more the stored patterns interfere and the less reliably they are retrieved.
 

@@ -40,4 +40,4 @@ Lists the available [simulations](../simulations).
 
 ## Help
 
-Links to the documentation, [quick start](../quickstart), [keyboard shortcuts](../shortcuts), and credits, and a toggle for the info panel. On Windows and Linux, **About Simbrain** shows version information; on macOS it is in the application menu.
+Links to the documentation, [quick start](../quickstart), [keyboard shortcuts](../shortcuts), and credits, and a toggle for the info panel. On Windows and Linux, `Help > About Simbrain`{: .ui} shows version information; on macOS it is in the application menu.

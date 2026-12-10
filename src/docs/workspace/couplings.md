@@ -14,7 +14,7 @@ To get a feel for couplings, use the simulations in `Simulations > Feature demos
 
 ## Creating Couplings
 
-The quickest way to make a coupling is from a context menu. Right-click a neuron, neuron array, or neuron collection and use its plot submenu, such as Plot activations, to create a plot that is already coupled to it. Many context menus also have a Create coupling submenu that lists the attributes the object can be coupled to.
+The quickest way to make a coupling is from a context menu. Right-click a neuron, neuron array, or neuron collection and use its plot submenu, such as `Plot activations`{: .ui}, to create a plot that is already coupled to it. Many context menus also have a Create coupling submenu that lists the attributes the object can be coupled to.
 
 For more control, use the [coupling manager](#coupling-manager), which can couple any compatible attributes, create many couplings at once, and add [transforms](transforms). Couplings can also be made programmatically in [simulations](../simulations).
 
@@ -39,7 +39,7 @@ When coupling to a neuron or neuron array, choose the consumer based on whether 
 
 Components can have hundreds of potential attributes (consider every property of every neuron and synapse in a network), so only a subset is shown in the coupling manager and context menus by default.
 
-To change which attributes are shown, press `Set visibility` under the producer or consumer list in the coupling manager.
+To change which attributes are shown, press `Set visibility`{: .button} under the producer or consumer list in the coupling manager.
 
 # Coupling Types
 
@@ -56,7 +56,7 @@ A number coupling might send the activation of a "turn right" neuron to the turn
 
 # Coupling Manager
 
-The coupling manager shows every coupling in the workspace and can create, edit, and delete them. To open it, use `View > Open coupling manager...` or the coupling manager button on the [toolbar](toolbars.html).
+The coupling manager shows every coupling in the workspace and can create, edit, and delete them. To open it, use `View > Open coupling manager...`{: .ui} or the coupling manager button on the [toolbar](toolbars.html).
 
 The manager has three columns. Producers are on the left and consumers on the right. The dropdown at the top of each column selects a workspace component, and the list below it shows that component's visible attributes. The middle column lists all couplings in the workspace, color coded by [type](#coupling-types), with any transforms shown between producer and consumer. The same list is available in the coupling tab of the [property tabs](propertyTabs.html). To select several items in a column, hold Shift or Cmd/Ctrl while clicking.
 

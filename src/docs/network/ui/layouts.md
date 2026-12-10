@@ -9,7 +9,7 @@ nav_order: 30
 
 # Neuron Layouts
 
-Layouts arrange neurons in a line or grid. Apply one to selected free neurons from the right-click menu or `Arrange > Layout neurons...`, choose one when creating a [neuron collection](../neuroncollections), or change one in a collection's properties. A layout starts at the last position clicked, or at the center of the selected neurons.
+Layouts arrange neurons in a line or grid. Apply one to selected free neurons from the right-click menu or `Arrange > Layout neurons...`{: .ui}, choose one when creating a [neuron collection](../neuroncollections), or change one in a collection's properties. A layout starts at the last position clicked, or at the center of the selected neurons.
 
 ## Grid Layout
 

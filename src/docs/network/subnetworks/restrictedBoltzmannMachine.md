@@ -39,10 +39,10 @@ Double-click the interaction box to open the training dialog. The general proces
 
 A random dataset is generated when the network is created. To train on your own patterns, an [Image World](../../worlds/imageworld) is a convenient way to make them:
 
-1. Right-click the visible layer and select `Add Image World`. This creates and couples an Image World and clamps the layer. If you later remove the Image World, you may need to unclamp the layer. The coupling can also be made by hand with [Add inputs](../../workspace/couplings#add-inputs-and-set-activation).
+1. Right-click the visible layer and select `Add Image World`{: .ui}. This creates and couples an Image World and clamps the layer. If you later remove the Image World, you may need to unclamp the layer. The coupling can also be made by hand with [Add inputs](../../workspace/couplings#add-inputs-and-set-activation).
 2. Load or draw patterns in the Image World.
-3. Show each pattern in turn, right-click the RBM, and select `Add current pattern to training data`.
-4. Open the training dialog and press `Show matrix plot` to see how the patterns correlate. See [matrix plots](../../utilities/tables#matrix-plot). RBMs cope with correlated patterns better than Hopfield networks do.
+3. Show each pattern in turn, right-click the RBM, and select `Add current pattern to training data`{: .ui}.
+4. Open the training dialog and press `Show matrix plot`{: .button} to see how the patterns correlate. See [matrix plots](../../utilities/tables#matrix-plot). RBMs cope with correlated patterns better than Hopfield networks do.
 
 To use a trained RBM for pattern completion, set some visible units and let the network fill in the rest. Because it is stochastic, the same input can give slightly different outputs. Inputs work best scaled between 0 and 1.
 

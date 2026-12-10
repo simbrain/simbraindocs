@@ -18,7 +18,7 @@ To see spike responders in action, try `Simulations > Feature demos > Network > 
 
 ## Visualizing Spikes
 
-When a neuron spikes, it and its outgoing synapses turn the spiking color, yellow by default, so you can watch signals spread through the network. Drawing many synapses slows a simulation, so in large networks you can press <kbd>5</kbd> or use `View > Toggle weight visibility` to hide them, or use [Only show synapses when spiking](ui/networkMenu#only-show-synapses-when-spiking) to show each one only briefly as it carries a spike.
+When a neuron spikes, it and its outgoing synapses turn the spiking color, yellow by default, so you can watch signals spread through the network. Drawing many synapses slows a simulation, so in large networks you can press <kbd>5</kbd> or use `View > Toggle weight visibility`{: .ui} to hide them, or use [Only show synapses when spiking](ui/networkMenu#only-show-synapses-when-spiking) to show each one only briefly as it carries a spike.
 
 ## Spike Times
 

@@ -7,9 +7,9 @@ has_children: false
 
 # Terminal
 
-The Simbrain terminal is a command line for inspecting, building, and running simulations. It is available in the `Terminal` tab of the bottom dock, and as a Console component using the console button in the toolbar. Each console window keeps its own location in the workspace.
+The Simbrain terminal is a command line for inspecting, building, and running simulations. It is available in the *Terminal* tab of the bottom dock, and as a Console component using the console button in the toolbar. Each console window keeps its own location in the workspace.
 
-A Console window is part of the workspace, so it would close when a simulation is opened. Opening one from a Console window therefore runs in the `Terminal` tab instead, which stays open.
+A Console window is part of the workspace, so it would close when a simulation is opened. Opening one from a Console window therefore runs in the *Terminal* tab instead, which stays open.
 
 Enter `help` for a list of commands and `help <command>` for details. In the usage shown, `<x>` must be given and `[x]` is optional. Enter `examples` for a short walkthrough of building a network followed by an example of each command, `examples <command>` for all of a command's examples, or `tour` for examples that build a small network step by step. Examples are plain command lines, so they can be copied and pasted back in to run them. In the tour, each step is preceded by a comment saying what it does. The up and down arrows move through previous commands, Tab completes commands, paths, property names, and values, including in a `where` condition, and pasting several lines runs them in order. A command that takes a while shows its progress above the prompt, and Ctrl+C or Esc cancels it. With nothing running, Ctrl+C clears what has been typed, or copies selected text. Ctrl+U, or Cmd+Backspace on a Mac, deletes what has been typed before the cursor.
 
@@ -30,7 +30,7 @@ A name by itself is looked for in the current location first and then everywhere
 
 A path can match several things using `*` and `?`, as in `set net1/Neuron_* activation=0`. These match only within the current location, and `**` matches at any depth, as in `ls **/Neuron_*`. A range in braces stands for each of its values, as in `set net1/Neuron_{1..10} activation=1`, and so does a list, as in `get Neuron_{1,5} activation`. The path `@` refers to what is selected in the GUI, as in `show @`.
 
-Ending a line with `where` and a condition makes a command act only on the objects that meet it, as in `ls net1 where activation>0.5` or `set net1/* strength=0 where type=Synapse`. Conditions compare properties with `>`, `<`, `>=`, `<=`, `=`, and `!=`, and combine with `and`, `or`, and `not`. The property `type` is the kind of object, such as `Neuron`{: .literal} or `Synapse`{: .literal}.
+Ending a line with `where` and a condition makes a command act only on the objects that meet it, as in `ls net1 where activation>0.5` or `set net1/* strength=0 where type=Synapse`. Conditions compare properties with `>`, `<`, `>=`, `<=`, `=`, and `!=`, and combine with `and`, `or`, and `not`. The property `type` is the kind of object, such as `Neuron` or `Synapse`.
 
 A number can be given as an expression, which is worked out separately for each object. For example, `set Neuron_{1..10} activation=rand()*10` gives each neuron its own random value, and `set net1/Neuron_* activation=activation*2` doubles each one. Expressions can use `+ - * / ^`, parentheses, the object's own properties, `i` for its position among the objects being changed (counting from 0), `n` for how many there are, and the functions `rand()`, `rand(a,b)`, `randn(mean,sd)`, `abs`, `sqrt`, `exp`, `log`, `sin`, `cos`, `tanh`, `round`, `floor`, `ceil`, `min`, and `max`. Leave out spaces, or put the expression in quotes.
 

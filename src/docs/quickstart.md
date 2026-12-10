@@ -11,8 +11,8 @@ For a conceptual picture of how Simbrain runs, see [Workspace Update](workspace/
 
 The best way to learn Simbrain is to run its pre-built [simulations](simulations/). Most come with a guide that walks you through them.
 
-1. Choose a simulation from the `Simulations` menu.
-2. Read the guide in the sidebar panel that opens beside the workspace. If it is hidden, click the info panel button in the toolbar or use `View > Show/hide info panel`.
+1. Choose a simulation from the `Simulations`{: .ui} menu.
+2. Read the guide in the sidebar panel that opens beside the workspace. If it is hidden, click the info panel button in the toolbar or use `View > Show/hide info panel`{: .ui}.
 3. Scroll down to the Activities section of the guide and follow the steps. Many simulations start with pressing play in the workspace toolbar, but some are driven by buttons or other controls instead.
 
 Hints point to these steps the first time you open Simbrain.
@@ -28,7 +28,7 @@ Most of these operations require a [network](network/) window to be in focus (cl
 ### Creating and selecting objects
 
 - Press <kbd>p</kbd> to add [neurons](network/neurons/) one at a time. They appear where you last clicked.
-- Use `Insert > Add neurons...` to add multiple neurons at once via dialog.
+- Use `Insert > Add neurons...`{: .ui} to add multiple neurons at once via dialog.
 - Press <kbd>n</kbd> to select all neurons. Selected objects show green halos.
 - Press <kbd>w</kbd> to select all [weights](network/synapses/) (synapses).
 - Press <kbd>a</kbd> to select all objects (neurons and weights).
@@ -53,7 +53,7 @@ This is one of the most useful techniques for building networks quickly. See [Bu
 4. Press <kbd>2</kbd> to connect all sources to all targets
 5. Press <kbd>Esc</kbd> to clear source designations when done
 
-To create a fully connected recurrent network, press <kbd>n</kbd> to select all neurons, then <kbd>1</kbd>, then <kbd>2</kbd>. This connects all neurons to all others (including themselves). Try it with 9 neurons: create them with `Insert > Add neurons...`, press <kbd>n</kbd>, <kbd>1</kbd>, <kbd>2</kbd>, then <kbd>w</kbd>, <kbd>r</kbd> to randomize weights and <kbd>n</kbd>, <kbd>r</kbd> to randomize activations. Press <kbd>Space</kbd> repeatedly to see the dynamics.
+To create a fully connected recurrent network, press <kbd>n</kbd> to select all neurons, then <kbd>1</kbd>, then <kbd>2</kbd>. This connects all neurons to all others (including themselves). Try it with 9 neurons: create them with `Insert > Add neurons...`{: .ui}, press <kbd>n</kbd>, <kbd>1</kbd>, <kbd>2</kbd>, then <kbd>w</kbd>, <kbd>r</kbd> to randomize weights and <kbd>n</kbd>, <kbd>r</kbd> to randomize activations. Press <kbd>Space</kbd> repeatedly to see the dynamics.
 
 ### Running networks
 
@@ -85,27 +85,27 @@ To create a fully connected recurrent network, press <kbd>n</kbd> to select all 
 ### Plotting neuron activation over time
 
 1. Create a network and add some neurons
-2. Select the neurons, right-click one, and select `Time series plot of ...`. This creates a [time series plot](plots/timeSeries) coupled to the neurons.
+2. Select the neurons, right-click one, and select `Time series plot of ...`{: .ui}. This creates a [time series plot](plots/timeSeries) coupled to the neurons.
 3. Run the network and watch the plot track the neuron's activation
 
 ### Visualizing network state in a bar chart
 
 1. Create a network with several neurons
-2. Create a [bar chart](plots/barChart) from `Insert > New plot > Bar chart`
-3. Open the [coupling manager](workspace/couplings) with `View > Open coupling manager`
+2. Create a [bar chart](plots/barChart) from `Insert > New plot > Bar chart`{: .ui}
+3. Open the [coupling manager](workspace/couplings) with `View > Open coupling manager...`{: .ui}
 4. On the left, select your network and highlight the neurons
 5. On the right, select your bar chart and highlight the bars
-6. Click `Add coupling(s)`
+6. Click `Add coupling(s)`{: .button}
 7. Run the workspace and observe the bar chart update with neuron activations
 
 ### Using projection plots
 
 [Projection plots](plots/projectionPlot) visualize high-dimensional network state in 2D or 3D. To set one up:
 
-1. Create a projection plot from `Insert > New plot > Projection plot`
+1. Create a projection plot from `Insert > New plot > Projection plot`{: .ui}
 2. Open the coupling manager
 3. Select neurons on the left and dimensions on the right
-4. Click `Add coupling(s)`
+4. Click `Add coupling(s)`{: .button}
 
 Each network update creates a point in the projection plot. If you couple more than 25 neurons, use the add dimension button in the projection plot first.
 

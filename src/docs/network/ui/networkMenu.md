@@ -136,7 +136,7 @@ Besides clipboard actions and editing:
 
 ## Toolbars
 
-Toggle toolbars from `View > Toolbars`.
+Toggle toolbars from `View > Toolbars`{: .ui}.
 
 ### Main Toolbar
 

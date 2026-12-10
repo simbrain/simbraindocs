@@ -14,13 +14,13 @@ To see Text World in use, try the language model simulations in `Simulations > L
 
 <img src="/assets/images/textWorld.png" alt="Text World reading a short corpus next to a projection plot of the word vectors it has read" style="width:600px;"/>
 
-Create one with `Insert > New world > Text World` or the world button in the toolbar. Load text with `File > Load text...` or type it in.
+Create one with `Insert > New world > Text World`{: .ui} or the world button in the toolbar. Load text with `File > Load text...`{: .ui} or type it in.
 
 # Token Embeddings
 
 A [token embedding](https://en.wikipedia.org/wiki/Word_embedding) maps each token (a word, character, or subword) to a vector, which can be sent to a network. It also works in reverse: a vector from a network is turned into the nearest token. Tokens are lowercased, which can affect special characters and emoji.
 
-To make an embedding, use `View > Extract embedding from current text` or the toolbar button, and choose an embedding type and tokenizer. The embedding is built from the unique tokens in the current text, so the text should represent the vocabulary you want to model. Co-occurrence embeddings in particular improve with more text.
+To make an embedding, use `View > Extract embedding from current text`{: .ui} or the toolbar button, and choose an embedding type and tokenizer. The embedding is built from the unique tokens in the current text, so the text should represent the vocabulary you want to model. Co-occurrence embeddings in particular improve with more text.
 
 ## Embedding Types
 
@@ -70,7 +70,7 @@ An experimental tokenizer that learns subword units by repeatedly merging freque
 
 # Preferences
 
-Open with `Edit > Preferences`.
+Open with `Edit > Preferences`{: .ui}.
 
 - **Auto advance**: Move to the next token on each workspace update, so the text is read in sequence
 - **Highlight current token**: Highlight the token being sent through couplings
@@ -87,7 +87,7 @@ Text World can send and receive both vectors and text:
 - **currentToken**: The current token as text
 - **addTextAtCursor** and **addTextAtEnd**: Receive text and add it
 
-The `Edit` menu has shortcuts for common couplings:
+The `Edit`{: .ui} menu has shortcuts for common couplings:
 
 - **Create TextWorld coupling**: Couple Text World to another component
 - **Record token embeddings**: Record the sequence of vectors in a [Data World](dataworld)
@@ -95,11 +95,11 @@ The `Edit` menu has shortcuts for common couplings:
 
 # Menus
 
-- **<span id="load-text">Load text...</span>** (`File` menu): Load a `.txt` file
-- **<span id="find-replace">Find / replace...</span>** (<kbd>Cmd/Ctrl+F</kbd>, `Edit` menu)
-- <span id="preferences"></span>**Preferences** (`Edit` menu): See [preferences](#preferences)
-- **Extract embedding from current text** (`View` menu and toolbar)
-- **<span id="word-embedding-editor">Token embedding editor...</span>** (`View` menu and toolbar): See below
+- <span id="load-text"></span>`File > Load text...`{: .ui}: Load a `.txt` file
+- <span id="find-replace"></span>`Edit > Find / replace...`{: .ui} (<kbd>Cmd/Ctrl+F</kbd>)
+- <span id="preferences"></span>`Edit > Preferences`{: .ui}: See [preferences](#preferences)
+- `View > Extract embedding from current text`{: .ui} (also in the toolbar)
+- <span id="word-embedding-editor"></span>`View > Token embedding editor...`{: .ui} (also in the toolbar): See below
 
 ## Token Embedding Editor
 

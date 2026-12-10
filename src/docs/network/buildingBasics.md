@@ -12,7 +12,7 @@ This page covers creating, selecting, connecting, and editing objects on the net
 
 # Creating Objects
 
-Most objects are created from the `Insert` menu, in the menu bar or the right-click menu. Press <kbd>p</kbd> to add a neuron at the last position clicked. Pressing it repeatedly adds a line of neurons. New neurons are linear; double-click one to change its type. To create many neurons at once, with a chosen type and [layout](ui/layouts), use `Insert > Add neurons...`.
+Most objects are created from the `Insert`{: .ui} menu, in the menu bar or the right-click menu. Press <kbd>p</kbd> to add a neuron at the last position clicked. Pressing it repeatedly adds a line of neurons. New neurons are linear; double-click one to change its type. To create many neurons at once, with a chosen type and [layout](ui/layouts), use `Insert > Add neurons...`{: .ui}.
 
 To group existing neurons into a [neuron collection](neuroncollections), select them and press <kbd>Cmd/Ctrl+G</kbd>.
 
@@ -20,7 +20,7 @@ To group existing neurons into a [neuron collection](neuroncollections), select 
 
 Hold Shift and use the arrow keys to nudge selected objects. The nudge amount is set in [network preferences](ui/networkPreferences).
 
-Zoom with the mouse wheel, a trackpad pinch, or `View > Zoom`. Auto-zoom, on by default, keeps fitting the network to the window as it changes, so turn it off before zooming in and panning around. Reset zoom sets a fixed 100% scale. When [Show numeric overlays](ui/networkPreferences#gui) is enabled, zooming in far enough shows numeric values on neuron arrays, weight matrices, and tensors.
+Zoom with the mouse wheel, a trackpad pinch, or `View > Zoom`{: .ui}. Auto-zoom, on by default, keeps fitting the network to the window as it changes, so turn it off before zooming in and panning around. Reset zoom sets a fixed 100% scale. When [Show numeric overlays](ui/networkPreferences#gui) is enabled, zooming in far enough shows numeric values on neuron arrays, weight matrices, and tensors.
 
 To pan, hold Cmd/Ctrl and drag, or use the pan tool (<kbd>h</kbd>).
 
@@ -57,11 +57,11 @@ Select the sources and press <kbd>1</kbd>. Then select the targets and press <kb
 
 The same neurons can be both sources and targets. To make a recurrent network from a set of neurons, press <kbd>n</kbd>, <kbd>1</kbd>, <kbd>Shift+2</kbd>, <kbd>a</kbd>, <kbd>r</kbd>.
 
-The same actions are in the `Connect` menu, where `Connect > Connect neurons` lets you pick a [connection strategy](connections) in a dialog. Connections respect neuron [polarity](neurons/#polarity). To set weights from distributions after connecting, use the [synapse adjustment dialog](synapses/synapseAdjustment).
+The same actions are in the `Connect`{: .ui} menu, where `Connect > Connect neurons`{: .ui} lets you pick a [connection strategy](connections) in a dialog. Connections respect neuron [polarity](neurons/#polarity). To set weights from distributions after connecting, use the [synapse adjustment dialog](synapses/synapseAdjustment).
 
 # Setting Properties
 
-To edit properties, double-click an object, right-click and choose its edit item (such as `Edit 3 neurons...`), or press <kbd>Cmd/Ctrl+E</kbd>. Several objects of the same type can be edited at once. A field shown as `...` has different values across the selection and is left unchanged unless you edit it.
+To edit properties, double-click an object, right-click and choose its edit item (such as `Edit 3 neurons...`{: .ui}), or press <kbd>Cmd/Ctrl+E</kbd>. Several objects of the same type can be edited at once. A field shown as `...` has different values across the selection and is left unchanged unless you edit it.
 
 Some values have shortcuts. The arrow keys raise and lower the activation of selected neurons and the strength of selected weights. <kbd>c</kbd> clears selected neurons and <kbd>Shift+C</kbd> clears selected weights. <kbd>r</kbd> randomizes the selection, and <kbd>Shift+F</kbd> clamps it.
 
@@ -73,4 +73,4 @@ Copy, cut, paste, and duplicate (<kbd>Cmd/Ctrl+D</kbd>) work as in other program
 
 # <span id="undoredo-capabilities">Undo/Redo Capabilities</span>
 
-Undo and redo cover structural changes: adding, deleting, moving, connecting, pasting, and laying out objects. Changes to activations and to properties set in dialogs cannot be undone. A subnetwork is treated as a single unit. `Edit > Undo history` lists all undoable actions and jumps directly to any of them.
+Undo and redo cover structural changes: adding, deleting, moving, connecting, pasting, and laying out objects. Changes to activations and to properties set in dialogs cannot be undone. A subnetwork is treated as a single unit. `Edit > Undo history`{: .ui} lists all undoable actions and jumps directly to any of them.

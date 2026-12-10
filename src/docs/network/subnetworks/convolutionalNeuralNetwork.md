@@ -13,9 +13,9 @@ A convolutional neural network subnetwork wraps a CNN, so one network update run
 
 ## Creating a CNN
 
-`Insert > Add subnetwork > Convolutional neural network` opens a dialog that builds the network from top to bottom. Set the input tensor shape, add convolution and pooling stages and any dense layers, and set the number of outputs. The dialog shows the shape after each stage, so it is usually the simplest way to build a CNN from scratch.
+`Insert > Add subnetwork > Convolutional neural network`{: .ui} opens a dialog that builds the network from top to bottom. Set the input tensor shape, add convolution and pooling stages and any dense layers, and set the number of outputs. The dialog shows the shape after each stage, so it is usually the simplest way to build a CNN from scratch.
 
-A CNN can also be built by hand on the canvas. Start with a tensor layer, use its right-click menu to add convolution, pooling, and flatten layers, then wrap the finished pipeline with `Create convolutional neural network`.
+A CNN can also be built by hand on the canvas. Start with a tensor layer, use its right-click menu to add convolution, pooling, and flatten layers, then wrap the finished pipeline with `Create convolutional neural network`{: .ui}.
 
 ## Right Click Menu
 

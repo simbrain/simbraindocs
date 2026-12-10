@@ -15,7 +15,7 @@ To get a feel for this, use `Simulations > Reinforcement learning > Actor critic
 
 ## Grid Cells
 
-The cell size is the world property **Grid cell size (tiles)**, set in `File > Properties...` and also by the [Add maze](#mazes) dialog. Cells should be at least as large as the entities that move through them. Changing the cell size removes any maze, since its walls were laid out for the old size.
+The cell size is the world property **Grid cell size (tiles)**, set in `File > Properties...`{: .ui} and also by the [Add maze](#mazes) dialog. Cells should be at least as large as the entities that move through them. Changing the cell size removes any maze, since its walls were laid out for the old size.
 
 Switching an entity to grid mode moves it to the center of its cell and turns it to face the nearest of the four cardinal directions.
 
@@ -39,7 +39,7 @@ In continuous mode the behaviors instead treat walls as obstacles to steer aroun
 
 ## Mazes
 
-Use `Insert > Add maze...` to lay a randomly generated maze over the world, and `Edit > Clear maze` to remove it. The maze is a perfect maze, made by [recursive backtracking](https://en.wikipedia.org/wiki/Maze_generation_algorithm#Randomized_depth-first_search), so there is exactly one path between any two cells and no loops. Walls have no thickness and sit on the boundaries between cells, so they never occupy tiles and the [tile map](tilemaps) underneath is left as it is. The outer border is always walled.
+Use `Insert > Add maze...`{: .ui} to lay a randomly generated maze over the world, and `Edit > Clear maze`{: .ui} to remove it. The maze is a perfect maze, made by [recursive backtracking](https://en.wikipedia.org/wiki/Maze_generation_algorithm#Randomized_depth-first_search), so there is exactly one path between any two cells and no loops. Walls have no thickness and sit on the boundaries between cells, so they never occupy tiles and the [tile map](tilemaps) underneath is left as it is. The outer border is always walled.
 
 The Add maze dialog has these settings, which start from the world's current grid:
 

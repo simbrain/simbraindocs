@@ -31,13 +31,13 @@ Classifiers are first-class components of Simbrain that can interact with other 
 
 # Training and testing
 
-Double-click the classifier's interaction box to open the training dialog. Edit the training and testing data in its tables, set the classifier's parameters, and click `Train`. Training and testing statistics update after each run. To classify new data, send it to the input layer and update the workspace.
+Double-click the classifier's interaction box to open the training dialog. Edit the training and testing data in its tables, set the classifier's parameters, and click `Train`{: .button}. Training and testing statistics update after each run. To classify new data, send it to the input layer and update the workspace.
 
 Output neurons are labeled "Class 1", "Class 2", and so on. To give classes meaningful names, edit the output neurons' labels. The names appear in the plot legend.
 
 # Visualizing the classifier
 
-Right-click the interaction box and select `Plot decision regions...` (two inputs) or `Plot data...` (otherwise). Training points are filled and testing points hollow, colored by class. With two inputs, the background is shaded by the class assigned at each point, showing the decision boundaries. New inputs appear as points while the workspace runs.
+Right-click the interaction box and select `Plot decision regions...`{: .ui} (two inputs) or `Plot data...`{: .ui} (otherwise). Training points are filled and testing points hollow, colored by class. With two inputs, the background is shaded by the class assigned at each point, showing the decision boundaries. New inputs appear as points while the workspace runs.
 
 The plot is a snapshot of the data and class names when it was opened. After editing data or renaming classes, reopen it.
 
@@ -96,7 +96,7 @@ The figure shows one tree and the decision regions it produces. Each split cuts 
 
 <img src="/assets/images/decisionTree.svg" alt="A tree that tests input 1 and then input 2, with leaves Class 1, Class 2, and Class 1, next to the rectangular decision regions those tests produce" style="width:460px;"/>
 
-To see how the forest decides, right-click it and select `Show trees...`. This shows one tree at a time as nested if/then/else rules, using the input and output neuron labels as names. Arrow buttons step through the trees. **Show leaf counts** shows, after each prediction, how many training points that reach it have each class.
+To see how the forest decides, right-click it and select `Show trees...`{: .ui}. This shows one tree at a time as nested if/then/else rules, using the input and output neuron labels as names. Arrow buttons step through the trees. **Show leaf counts** shows, after each prediction, how many training points that reach it have each class.
 
 ## Parameters
 

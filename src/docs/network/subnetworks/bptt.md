@@ -19,7 +19,7 @@ BPTT is closely related to the [simple recurrent network](simpleRecurrentNetwork
 
 ## Unrolled View
 
-Right-click the network and select `Show unrolled view` to see it unrolled over time. Copies of the network for the preceding steps are drawn to the left of the live network, labeled t-1, t-2, and so on, so time reads left to right and the live network is the newest step. These copies are only drawn: there is one of each weight matrix however many columns are shown.
+Right-click the network and select `Show unrolled view`{: .ui} to see it unrolled over time. Copies of the network for the preceding steps are drawn to the left of the live network, labeled t-1, t-2, and so on, so time reads left to right and the live network is the newest step. These copies are only drawn: there is one of each weight matrix however many columns are shown.
 
 ## Training
 

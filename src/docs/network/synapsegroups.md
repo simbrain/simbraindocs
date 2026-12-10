@@ -29,7 +29,7 @@ Double-click the group's interaction box to edit it. Each tab applies its change
 - **Weights**: Adjust the synapse strengths with the [synapse adjustment dialog](synapses/synapseAdjustment)
 - **Update rule**: Set the learning rule of every synapse in the group. To use several rules, make the synapses visible and edit them directly, or use a [custom simulation](../simulations)
 - **Connection strategy**: See [connection strategies](connections)
-- **Weight matrix**: View and edit the strengths in a table, with source neurons as rows and targets as columns. Values can be randomized or loaded from and saved to .csv files. Also opened with `Show weight matrix...` in the right-click menu
+- **Weight matrix**: View and edit the strengths in a table, with source neurons as rows and targets as columns. Values can be randomized or loaded from and saved to .csv files. Also opened with `Show weight matrix...`{: .ui} in the right-click menu
 
 ## Right Click Menu
 

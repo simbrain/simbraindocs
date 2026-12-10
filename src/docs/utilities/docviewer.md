@@ -7,7 +7,7 @@ has_children: false
 
 # Document Viewer
 
-A document viewer holds notes or instructions saved with a workspace. Add one with `Insert > Document viewer`. It has two tabs:
+A document viewer holds notes or instructions saved with a workspace. Add one with `Insert > Document viewer`{: .ui}. It has two tabs:
 
 - **Edit**: Write [GitHub Flavored Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet), with simple HTML
 - **View**: See it rendered

@@ -29,14 +29,14 @@ These controls are in the top toolbar:
 - **Delete pipeline (-)**: Remove the displayed pipeline
 - **Edit pipeline (wrench icon)**: Open the pipeline dialog
 
-The pipeline dialog can stay open while you work, and changes show in Image World right away. It lists the available operations on the left and the pipeline's operations, in order, on the right. Double-click an operation, or select it and press `Add >>`, to add it to the end of the pipeline. Order matters: resizing before thresholding gives a different result than after. For the selected operation:
+The pipeline dialog can stay open while you work, and changes show in Image World right away. It lists the available operations on the left and the pipeline's operations, in order, on the right. Double-click an operation, or select it and press `Add >>`{: .button}, to add it to the end of the pipeline. Order matters: resizing before thresholding gives a different result than after. For the selected operation:
 
 - **Edit**: Change its parameters. Double-clicking it does the same
 - **Enable/disable**: Turn it off without removing it. Disabled operations are shown in gray
 - **▲** and **▼**: Move it earlier or later
 - **Remove**: Delete it
 
-`Clear all` removes every operation. The pipeline's name is edited at the top of the dialog.
+`Clear all`{: .button} removes every operation. The pipeline's name is edited at the top of the dialog.
 
 ## Available Operations
 

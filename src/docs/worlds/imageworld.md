@@ -14,7 +14,7 @@ To get a quick sense of how Image World works, try `Simulations > Vision > Simpl
 
 # Pipelines and Couplings
 
-A pipeline is a chain of operations, such as resizing, grayscale conversion, thresholding, and edge detection, that turns the raw image into a given resolution and format, so it can be [coupled](../workspace/couplings) to a [neuron array](../network/arraysMatrices) or [neuron collection](../network/neuroncollections) of the right size. Pipelines are named for what they do, as in `Gray 100x100` or `Threshold 10x10`. These are the pipelines of the `Image pipelines`{: .sim} simulation:
+A pipeline is a chain of operations, such as resizing, grayscale conversion, thresholding, and edge detection, that turns the raw image into a given resolution and format, so it can be [coupled](../workspace/couplings) to a [neuron array](../network/arraysMatrices) or [neuron collection](../network/neuroncollections) of the right size. Pipelines are named for what they do, as in Gray 100x100 or Threshold 10x10. These are the pipelines of the `Image pipelines`{: .sim} simulation:
 
 <img src="/assets/images/imageWorldPipelineDiagram.svg" alt="One image feeding four pipelines in parallel, each a chain of zero to three operations: Unfiltered has none, Edges resizes, converts to grayscale, and detects edges, Vertical lines resizes and applies a Gabor filter, and Threshold resizes and thresholds" style="width:600px;"/>
 
@@ -28,7 +28,7 @@ Here is one frame from that simulation, an agent's view of Odor World shown thro
 
 # Image Album
 
-Load images with `File > Load images...`, several at a time, or draw them. An album can hold a sequence for an animation or a dataset for training. The bottom toolbar shows which image is displayed, as in "1/5", and has these controls:
+Load images with `File > Load images...`{: .ui}, several at a time, or draw them. An album can hold a sequence for an animation or a dataset for training. The bottom toolbar shows which image is displayed, as in "1/5", and has these controls:
 
 - **Previous image** (<kbd>a</kbd>) and **Next image** (<kbd>d</kbd>)
 - **Take snapshot** (<kbd>s</kbd>): Add a copy of the current image to the album

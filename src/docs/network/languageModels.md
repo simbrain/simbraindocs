@@ -20,7 +20,7 @@ This page is still being developed. If you have corrections or comments, please 
 
 Each simulation has a sidebar with fuller instructions.
 
-For the tiny language model, train it from the control panel's `Train...` button, then run the workspace to generate text. To watch the computation in detail, right-click the model and choose `Step forward pass one op` or `Step training one op`. The active operation glows, tiles not yet computed are dimmed, and a training step continues backward through the gradients.
+For the tiny language model, train it from the control panel's `Train...`{: .button} button, then run the workspace to generate text. To watch the computation in detail, right-click the model and choose `Step forward pass one op`{: .ui} or `Step training one op`{: .ui}. The active operation glows, tiles not yet computed are dimmed, and a training step continues backward through the gradients.
 
 For LFM2, type a prompt in the coupled Text World and run the workspace. The model processes the prompt and then generates text one token at a time. The weights are downloaded the first time the simulation runs.
 
@@ -96,7 +96,7 @@ This is the convolutional-layer view. Its [convolution](convolutionalNeuralNetwo
 
 ## Menus and Dialogs
 
-Right-click a language model's header to open its context menu. Both models provide the standard `Cut`, `Copy`, `Paste`, `Duplicate`, and `Delete` commands, plus `Rename...` to change the header label and a `Couplings` submenu for connecting the model to other workspace components.
+Right-click a language model's header to open its context menu. Both models provide the standard `Cut`{: .ui}, `Copy`{: .ui}, `Paste`{: .ui}, `Duplicate`{: .ui}, and `Delete`{: .ui} commands, plus `Rename...`{: .ui} to change the header label and a `Couplings`{: .ui} submenu for connecting the model to other workspace components.
 
 ### Tiny Language Model
 

@@ -17,7 +17,7 @@ To create one:
 
 1. Connect two neuron arrays or collections, for example with the [1-2 or 1-3 trick](../buildingBasics#quick-connect-1-2-and-1-3-tricks)
 2. Select the source's interaction box and press <kbd>1</kbd>
-3. Select the target's interaction box and press <kbd>Cmd/Ctrl+M</kbd>, or right-click and select `Create supervised model`
+3. Select the target's interaction box and press <kbd>Cmd/Ctrl+M</kbd>, or right-click and select `Create supervised model`{: .ui}
 
 # Immediate Learning
 
@@ -34,7 +34,7 @@ Right-click a supervised model's interaction box for these items:
 
 # Data Import and Export
 
-The `File` menu contains commands for importing and exporting training data:
+The `File`{: .ui} menu contains commands for importing and exporting training data:
 
 - **Export Data to CSV**: Export the input and target data to a CSV file
 - **Import Data from CSV**: Import data from a CSV file
@@ -43,4 +43,4 @@ The ARFF file format (Attribute-Relation File Format) is also supported for impo
 
 # Training
 
-`Train...` opens the [training dialog](supervisedLearning#training-dialog). Running it feeds each row of the input table to the source, in order or at random depending on the [update type](trainingParameters#update-type), compares the target's activations with the target table, and updates the weights by [backpropagation](https://en.wikipedia.org/wiki/Backpropagation), until a stopping condition is met or you stop it. See [training parameters](trainingParameters) for the settings.
+`Train...`{: .ui} opens the [training dialog](supervisedLearning#training-dialog). Running it feeds each row of the input table to the source, in order or at random depending on the [update type](trainingParameters#update-type), compares the target's activations with the target table, and updates the weights by [backpropagation](https://en.wikipedia.org/wiki/Backpropagation), until a stopping condition is met or you stop it. See [training parameters](trainingParameters) for the settings.

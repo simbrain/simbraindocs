@@ -8,7 +8,7 @@ nav_order: 50
 
 # Property Tabs
 
-The bottom dock, shown with `View > Bottom dock` or the toolbar button, has tabs for monitoring and controlling the workspace.
+The bottom dock, shown with `View > Bottom dock`{: .ui} or the toolbar button, has tabs for monitoring and controlling the workspace.
 
 ## Terminal
 

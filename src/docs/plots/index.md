@@ -7,11 +7,11 @@ nav_order: 65
 
 # Plots
 
-Plots show values from other components, usually network activations, as they change. Add one from `Insert > New plot` or the plot button in the toolbar.
+Plots show values from other components, usually network activations, as they change. Add one from `Insert > New plot`{: .ui} or the plot button in the toolbar.
 
-A plot shows nothing until it is [coupled](../workspace/couplings) to something. The easiest way is from a network object's right-click menu, which can create a plot that is already coupled, such as `Plot activations`. Some plots take a single number per series and some an array.
+A plot shows nothing until it is [coupled](../workspace/couplings) to something. The easiest way is from a network object's right-click menu, which can create a plot that is already coupled, such as `Plot activations`{: .ui}. Some plots take a single number per series and some an array.
 
-Because of [workspace update](../workspace/workspaceUpdate), a plot shows its source one iteration late. To show it in the same iteration, use `File > Edit update sequence...` to replace the default action with actions that update the network, then the coupling, then the plot.
+Because of [workspace update](../workspace/workspaceUpdate), a plot shows its source one iteration late. To show it in the same iteration, use `File > Edit update sequence...`{: .ui} to replace the default action with actions that update the network, then the coupling, then the plot.
 
 Series colors across all plots are set in [plot preferences](plotPreferences).
 
@@ -28,6 +28,6 @@ A plot can hold more values than its window has pixels, as when a heat map has m
 
 # Common Menus
 
-Every plot's `File` menu can import and export the plot as XML. Its `Edit` menu opens the plot's preferences.
+Every plot's `File`{: .ui} menu can import and export the plot as XML. Its `Edit`{: .ui} menu opens the plot's preferences.
 
 <span id="jfreechart-right-click-menu"></span>Right-clicking most plots, other than pixel plots, opens a menu for copying the chart, saving it as a PNG, printing it, zooming, and editing its titles, axes, fonts, and colors.

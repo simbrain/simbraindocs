@@ -8,9 +8,9 @@ nav_order: 102
 
 # Plot Preferences
 
-Plot preferences set the colors used across charts and the defaults for new plots. Open them from `File > Preferences > Plot preferences...` in the Simbrain desktop.
+Plot preferences set the colors used across charts and the defaults for new plots. Open them from `File > Preferences > Plot preferences...`{: .ui} in the Simbrain desktop.
 
-Most of these are defaults: a new plot copies them when it is created and saves its own values with the workspace, so changing a preference does not alter plots that already exist. Each plot's own settings are in its `Edit` menu. The series palette and line width are the exception: they apply whenever a chart is drawn.
+Most of these are defaults: a new plot copies them when it is created and saves its own values with the workspace, so changing a preference does not alter plots that already exist. Each plot's own settings are in its `Edit`{: .ui} menu. The series palette and line width are the exception: they apply whenever a chart is drawn.
 
 ## General
 

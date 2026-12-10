@@ -12,7 +12,7 @@ A neuron collection is a lightweight grouping of free neurons. The term "collect
 
 <img src="/assets/images/neuronCollections.png" alt="Two overlapping neuron collections, each with a green interaction box" style="width:300px;"/>
 
-A neuron can belong to several collections, and the neurons in a collection can use different update rules. Create a collection with `Insert > Add neuron collection...`, or select neurons and press <kbd>Cmd/Ctrl+G</kbd>. Collections have a green interaction box, and deleting one leaves its neurons.
+A neuron can belong to several collections, and the neurons in a collection can use different update rules. Create a collection with `Insert > Add neuron collection...`{: .ui}, or select neurons and press <kbd>Cmd/Ctrl+G</kbd>. Collections have a green interaction box, and deleting one leaves its neurons.
 
 Collections connect to other collections, neuron arrays, and subnetworks by [weight matrices](../arraysMatrices), which are faster, or [synapse groups](../synapsegroups), made of individual synapses. The [1-2 trick](../buildingBasics#quick-connect-1-2-and-1-3-tricks) makes a weight matrix and the 1-3 trick a synapse group.
 

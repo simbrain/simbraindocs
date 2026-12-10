@@ -8,7 +8,7 @@ nav_order: 70
 
 # Synapse Adjustment Dialog
 
-The synapse adjustment dialog adjusts many weights at once. Open it by selecting weights and pressing <kbd>Cmd/Ctrl+R</kbd>, or from a [synapse group](../synapsegroups). The top shows [statistics](#statistics-panel) for the weights. Each tab below adjusts them in one way when you press `Apply`, and the statistics update right away.
+The synapse adjustment dialog adjusts many weights at once. Open it by selecting weights and pressing <kbd>Cmd/Ctrl+R</kbd>, or from a [synapse group](../synapsegroups). The top shows [statistics](#statistics-panel) for the weights. Each tab below adjusts them in one way when you press `Apply`{: .button}, and the statistics update right away.
 
 If applied to weights whose source neuron is excitatory or inhibitory and thus shows up with a red or blue border (see [polarity](../neurons/#polarity)), changes made in the panel can be "flipped" to respect that neuron's polarity constraint. Thus, for example, if you set the weights on a fully connected set of inhibitory neurons to a distribution with mean 1, the result will be a distribution of weights with mean -1. 
 

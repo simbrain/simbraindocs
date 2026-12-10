@@ -46,9 +46,9 @@ Click the arrow next to the wand button in the toolbar to open the palette.
 
 ## Selecting Actions
 
-The palette has two tabs at the top, `Primary` and `Secondary (Shift)`. Select a tab, then click an action in the list to make it the primary or secondary action. The button between the tabs swaps them. A secondary action is optional; with none chosen, Shift does nothing.
+The palette has two tabs at the top, *Primary* and *Secondary (Shift)*. Select a tab, then click an action in the list to make it the primary or secondary action. The button between the tabs swaps them. A secondary action is optional; with none chosen, Shift does nothing.
 
-When the highlighted action has a natural opposite, such as set to zero for activate, its row offers a `Use for Shift` button that makes the opposite the secondary action, adding it to the palette if needed. The secondary action never changes on its own.
+When the highlighted action has a natural opposite, such as set to zero for activate, its row offers a `Use for Shift`{: .button} button that makes the opposite the secondary action, adding it to the palette if needed. The secondary action never changes on its own.
 
 ## Adding Actions
 
@@ -56,12 +56,12 @@ Click `+` and choose the action type, its parameters, and its letter and color.
 
 ## Editing Actions
 
-Double-click an action, or choose `Edit...` from its row's menu. Everything can be changed, including the action type.
+Double-click an action, or choose `Edit...`{: .ui} from its row's menu. Everything can be changed, including the action type.
 
 ## Deleting Actions
 
-Choose `Delete` from the action's row menu. The last action cannot be deleted.
+Choose `Delete`{: .ui} from the action's row menu. The last action cannot be deleted.
 
 ## Importing and Exporting Palettes
 
-`Import` and `Export` load and save palettes as XML files, to share or back them up. `Revert to default` restores the default actions.
+`Import...`{: .button} and `Export...`{: .button} load and save palettes as XML files, to share or back them up. `Revert to default`{: .button} restores the default actions.

@@ -15,7 +15,7 @@ To get a feel for this, use the simulations in `Simulations > Feature demos > Co
 
 <img src="/assets/images/transformChain.svg" alt="A producer's array passes through Element, which picks out one number, then Scale, then to the consumer" style="max-width: 80%;">
 
-To edit a chain, open the [coupling manager](couplings#coupling-manager) and double-click a coupling, or select it and press `Edit transforms...`. To create a coupling with transforms, select one producer and one consumer and press `Add with transforms...`. In the editor, available transforms are listed on the left and the chain on the right. Add a transform to the chain, then select it to edit its parameters, move it up or down, or remove it. The editor checks that each transform accepts what the previous one produces, marks the first one that does not, and keeps OK disabled until the whole chain fits.
+To edit a chain, open the [coupling manager](couplings#coupling-manager) and double-click a coupling, or select it and press `Edit transforms...`{: .button}. To create a coupling with transforms, select one producer and one consumer and press `Add with transforms...`{: .button}. In the editor, available transforms are listed on the left and the chain on the right. Add a transform to the chain, then select it to edit its parameters, move it up or down, or remove it. The editor checks that each transform accepts what the previous one produces, marks the first one that does not, and keeps OK disabled until the whole chain fits.
 
 The available transforms are:
 

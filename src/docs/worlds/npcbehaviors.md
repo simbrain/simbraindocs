@@ -9,7 +9,7 @@ nav_order: 20
 
 # NPC Behaviors
 
-NPC behaviors move [Odor World](odorworld) entities by fixed rules, with no network. They are useful for moving targets, threats, background agents, and comparison policies, alongside entities controlled by networks. Set one in an entity's `Behavior` tab. They are classic AI [steering behaviors](https://www.red3d.com/cwr/steer/gdc99/), and Pursue and Evade relate to the [pursuit-evasion](https://en.wikipedia.org/wiki/Pursuit%E2%80%93evasion) problem.
+NPC behaviors move [Odor World](odorworld) entities by fixed rules, with no network. They are useful for moving targets, threats, background agents, and comparison policies, alongside entities controlled by networks. Set one in an entity's *Behavior* tab. They are classic AI [steering behaviors](https://www.red3d.com/cwr/steer/gdc99/), and Pursue and Evade relate to the [pursuit-evasion](https://en.wikipedia.org/wiki/Pursuit%E2%80%93evasion) problem.
 
 ## Common Entity Settings
 

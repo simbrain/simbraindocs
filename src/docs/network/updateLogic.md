@@ -63,14 +63,14 @@ for model in prioritySortedNetworkModels:
     model.update()
 ```
 
-To use it, open `File > Edit update sequence...`, remove `Buffered update`, and add `Priority update`. Then set each model's *Update priority*, either in the property editor or in the table opened by `View > Show priority table...`. Lower numbers update first. In a three-layer network, for example, give the input neurons priority 0, the hidden neurons 1, and the output neurons 2. In practice this is rarely needed, since subnetworks like feed-forward networks already update this way.
+To use it, open `File > Edit update sequence...`{: .ui}, remove Buffered update, and add Priority update. Then set each model's *Update priority*, either in the property editor or in the table opened by `View > Show priority table...`{: .ui}. Lower numbers update first. In a three-layer network, for example, give the input neurons priority 0, the hidden neurons 1, and the output neurons 2. In practice this is rarely needed, since subnetworks like feed-forward networks already update this way.
 
 ## Update sequence
 
-`File > Edit update sequence...` shows the actions run at each iteration, in order. `Add action` offers `Buffered update`, `Priority update`, and an action to update any single neuron collection, neuron array, weight matrix, synapse group, or subnetwork. Remove actions with `Remove action(s)`, and reorder them by dragging or with the arrow buttons.
+`File > Edit update sequence...`{: .ui} shows the actions run at each iteration, in order. `Add action`{: .button} offers Buffered update, Priority update, and an action to update any single neuron collection, neuron array, weight matrix, synapse group, or subnetwork. Remove actions with `Remove action(s)`{: .button}, and reorder them by dragging or with the arrow buttons.
 
-[Simulations](../simulations) can add their own actions. `Simulations > Cognitive maps > Agent trails`, for example, adds an action after `Buffered update` that trains a prediction network.
+[Simulations](../simulations) can add their own actions. `Simulations > Cognitive maps > Agent trails`, for example, adds an action after Buffered update that trains a prediction network.
 
 ## Time
 
-Each iteration advances the network's time by its time step, set in the network's properties, opened from the bottom of its `File` menu. The *Time type* setting only changes how time is shown: in iterations when discrete, in milliseconds when continuous. A network that contains a neuron with a continuous-time rule, one that integrates a differential equation, switches to continuous when it runs. For these rules a smaller time step gives more accurate integration. The default time step for new networks is set in [network preferences](ui/networkPreferences).
+Each iteration advances the network's time by its time step, set in the network's properties, opened from the bottom of its `File`{: .ui} menu. The *Time type* setting only changes how time is shown: in iterations when discrete, in milliseconds when continuous. A network that contains a neuron with a continuous-time rule, one that integrates a differential equation, switches to continuous when it runs. For these rules a smaller time step gives more accurate integration. The default time step for new networks is set in [network preferences](ui/networkPreferences).

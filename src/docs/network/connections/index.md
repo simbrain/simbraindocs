@@ -15,7 +15,7 @@ A connection strategy creates a pattern of connections from source neurons to ta
 Strategies are used in three places:
 
 - The [1-3 trick](../buildingBasics#quick-connect-1-2-and-1-3-tricks), which uses the strategy set in [network preferences](../ui/networkPreferences)
-- `Connect > Connect neurons` in the right-click menu, which offers each strategy
+- `Connect > Connect neurons`{: .ui} in the right-click menu, which offers each strategy
 - [Synapse groups](../synapsegroups), which each have a strategy
 
 New synapses stay selected, so you can edit them right away with <kbd>Cmd/Ctrl+E</kbd>, randomize them with <kbd>r</kbd>, or open the [synapse adjustment dialog](../synapses/synapseAdjustment) with <kbd>Cmd/Ctrl+R</kbd>.

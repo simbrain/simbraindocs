@@ -9,7 +9,7 @@ published: false
 
 # Sound World
 
-Sound World is an experimental component that plays tones in response to [couplings](../workspace/couplings), to sonify network activity or give simple auditory feedback. Create it with `Insert > New World > Sound World` or the world button in the toolbar.
+Sound World is an experimental component that plays tones in response to [couplings](../workspace/couplings), to sonify network activity or give simple auditory feedback. Create it with `Insert > New world > Sound World`{: .ui} or the world button in the toolbar.
 
 It has one sound generator, a beeper that plays sine wave tones.
 

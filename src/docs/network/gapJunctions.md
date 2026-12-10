@@ -28,13 +28,13 @@ In Simbrain a gap junction is always open, with a fixed conductance. Real gap ju
 
 ## Creating Gap Junctions
 
-Select exactly two neurons and use `Connect > Connect selected neurons with gap junction`. The command is disabled unless both neurons use an update rule that exposes a membrane potential, such as [Sigmoidal (continuous)](neurons/sigmoidal), and the two neurons are not already joined by a gap junction. Hover over the menu item to see why it is disabled.
+Select exactly two neurons and use `Connect > Connect selected neurons with gap junction`{: .ui}. The command is disabled unless both neurons use an update rule that exposes a membrane potential, such as [Sigmoidal (continuous)](neurons/sigmoidal), and the two neurons are not already joined by a gap junction. Hover over the menu item to see why it is disabled.
 
 ## Display
 
 A gap junction is drawn as a line between its neurons with no arrowheads, broken at its midpoint by a pair of bars. The bars grow as the conductance approaches the junction's upper bound. When a synapse also connects the same two neurons, the junction bows into a slight curve so both stay visible. The line is dashed when the junction is inert because one of its neurons no longer exposes a membrane potential. When zoomed in, the conductance is shown below the bars.
 
-Double-click a junction or right-click it and select `Edit...` to change its properties. The up and down arrow keys change the conductance of selected junctions.
+Double-click a junction or right-click it and select `Edit...`{: .ui} to change its properties. The up and down arrow keys change the conductance of selected junctions.
 
 ## Parameters
 

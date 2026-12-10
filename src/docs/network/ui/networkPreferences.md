@@ -9,7 +9,7 @@ nav_order: 20
 
 # Network Preferences
 
-Network preferences apply to all networks. Open them from `File > Preferences > Network preferences...` in the Simbrain desktop, or with <kbd>Cmd/Ctrl+,</kbd> in a network window.
+Network preferences apply to all networks. Open them from `File > Preferences > Network preferences...`{: .ui} in the Simbrain desktop, or with <kbd>Cmd/Ctrl+,</kbd> in a network window.
 
 ## Colors
 
@@ -56,7 +56,7 @@ Network preferences apply to all networks. Open them from `File > Preferences > 
 
 The [randomizers](../../utilities/randomizers) used when randomizing network elements:
 
-- **Weight randomizer**: Used to randomize free weights and [weight matrices](../arraysMatrices), as with <kbd>r</kbd> and `Randomize symmetric`. It can produce positive and negative values, so it can change the sign of weights. For weight matrices, the [weight matrix histogram dialog](../arraysMatrices#weight-matrix-histogram-dialog) offers more initialization strategies.
+- **Weight randomizer**: Used to randomize free weights and [weight matrices](../arraysMatrices), as with <kbd>r</kbd> and `Randomize symmetric`{: .ui}. It can produce positive and negative values, so it can change the sign of weights. For weight matrices, the [weight matrix histogram dialog](../arraysMatrices#weight-matrix-histogram-dialog) offers more initialization strategies.
 
 - **Excitatory randomizer** and **Inhibitory randomizer**: Used for weights from excitatory and inhibitory neurons, keeping their sign
 - **Activation randomizer**: Used for neuron activations

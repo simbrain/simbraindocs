@@ -11,7 +11,7 @@ nav_order: 40
 
 An input table holds a set of input patterns for [neurons](../buildingBasics), [neuron collections](../neuroncollections/), or [neuron arrays](../arraysMatrices), one pattern per row and one column per neuron, to apply one at a time. It is a quick way to test how a network responds to different inputs, to debug it, and to check a trained network against known patterns.
 
-To create one, right-click neurons and choose `Create input table`, or right-click a layer and choose `Input data`. The table starts as an identity matrix, which you can edit. To capture an interesting pattern, right-click a layer and choose `Add current pattern to input data`, which adds the current activations as a row.
+To create one, right-click neurons and choose `Create input table`{: .ui}, or right-click a layer and choose `Input data`{: .ui}. The table starts as an identity matrix, which you can edit. To capture an interesting pattern, right-click a layer and choose `Add current pattern to input data`{: .ui}, which adds the current activations as a row.
 
 ## Toolbar
 

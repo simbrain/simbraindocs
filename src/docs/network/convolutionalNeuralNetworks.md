@@ -26,7 +26,7 @@ Shapes are labeled channels first, as in PyTorch:
 
 There are two ways to build a CNN. The [Convolutional Neural Network subnetwork](subnetworks/convolutionalNeuralNetwork) creation dialog steps through the whole architecture in one place: input shape, convolution and pooling stages, dense layers, and output size.
 
-You can also build a CNN outward from an initial tensor layer. Add a tensor layer, right-click it, and use `Add conv layer...`, `Add pool layer...`, or `Add flatten layer` to add the next stage. After flattening to a neuron array, add dense layers with `Add outgoing neuron array...`. Then make the input tensor the source and the output array the target, and use `Create convolutional neural network` to wrap the pipeline in a subnetwork.
+You can also build a CNN outward from an initial tensor layer. Add a tensor layer, right-click it, and use `Add conv layer...`{: .ui}, `Add pool layer...`{: .ui}, or `Add flatten layer`{: .ui} to add the next stage. After flattening to a neuron array, add dense layers with `Add outgoing neuron array...`{: .ui}. Then make the input tensor the source and the output array the target, and use `Create convolutional neural network`{: .ui} to wrap the pipeline in a subnetwork.
 
 The dialog lists each stage with its resulting shape. The stages' parameters are described under [convolution filters](#convolution-filters) and [pooling](#pooling).
 
@@ -127,7 +127,7 @@ Trace colors and the *Receptive field trace mode*, which sets whether tracing sw
 
 ## Training
 
-Right-click the CNN and select `Train...`. The dialog works like the [supervised learning](learning/supervisedLearning) dialog, and most parameters are described under [training parameters](learning/trainingParameters). Training updates the filters, tensor biases, and dense weights using Adam.
+Right-click the CNN and select `Train...`{: .ui}. The dialog works like the [supervised learning](learning/supervisedLearning) dialog, and most parameters are described under [training parameters](learning/trainingParameters). Training updates the filters, tensor biases, and dense weights using Adam.
 
 - **Learning rate**
 - **Beta1** and **Beta2**: Decay rates for Adam's first- and second-moment estimates

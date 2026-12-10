@@ -11,7 +11,7 @@ nav_order: 30
 
 Sensors and effectors connect an Odor World entity to networks. Sensors detect smells, objects, collisions, tiles, location, temperature, and other agents' speech, and are usually [coupled](../workspace/couplings) to input neurons. Effectors move the agent and make it speak, and are usually coupled from output neurons.
 
-To add, edit, or delete them, double-click an entity and open its *Sensors* or *Effectors* tab. `Add` asks for a type and its parameters. To edit one, double-click its row or right-click it and choose `Edit`. `Delete` removes the selected rows.
+To add, edit, or delete them, double-click an entity and open its *Sensors* or *Effectors* tab. `Add`{: .button} asks for a type and its parameters. To edit one, double-click its row or right-click it and choose `Edit`{: .ui}. `Delete`{: .button} removes the selected rows.
 
 # Sensors
 

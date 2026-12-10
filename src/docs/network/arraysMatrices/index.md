@@ -12,7 +12,7 @@ Simbrain began as a way to build intuition with loose, "free" neurons and their 
 
 <img src="/assets/images/neuronArrayWeightMatrix.png" alt="A neuron array connected to another by a weight matrix, each drawn as a block of colored cells" style="width:400px;"/>
 
-Add a neuron array with `Insert > Add neuron array...` or <kbd>y</kbd>. Connect arrays or neuron collections with a weight matrix, most simply with the [1-2 trick](../buildingBasics#quick-connect-1-2-and-1-3-tricks).
+Add a neuron array with `Insert > Add neuron array...`{: .ui} or <kbd>y</kbd>. Connect arrays or neuron collections with a weight matrix, most simply with the [1-2 trick](../buildingBasics#quick-connect-1-2-and-1-3-tricks).
 
 ## Neuron Arrays
 
@@ -37,13 +37,13 @@ Decimal places are set in [network preferences](../ui/networkPreferences#gui). I
 
 When an array, weight matrix, activation sequence, [tensor layer, or convolution filter](../convolutionalNeuralNetworks) is displayed as cells, click a cell to select it. <kbd>Shift</kbd>+click to add or remove cells from the selection. Clicking the node outside its cells selects the whole node and drops the cell selection. Opening the selected object's edit dialog then edits the selected values together instead of the whole object.
 
-Selected cells can also be randomized with `Randomize selection`. The [wand](../wand/) can adjust selected array activations, matrix weights, or activation-sequence values directly on the canvas. These actions support undo and redo.
+Selected cells can also be randomized with `Actions > Randomize selection`{: .ui}. The [wand](../wand/) can adjust selected array activations, matrix weights, or activation-sequence values directly on the canvas. These actions support undo and redo.
 
 Hover over a cell to see its index and value. The readout is hidden while the workspace runs or while cells are selected. Hovering also traces the cell through connected arrays and matrices. The resulting highlights make it easier to see the source and target values associated with a particular activation or weight.
 
 ## Activation Sequences
 
-An activation sequence is a matrix of activations, one row per position in a sequence, where a neuron array holds a single vector. This lets a sequence be processed at all its positions in parallel, as in a language model. Add one with `Insert > Add activation sequence...`, or see `Simulations > Language > Tiny language model`.
+An activation sequence is a matrix of activations, one row per position in a sequence, where a neuron array holds a single vector. This lets a sequence be processed at all its positions in parallel, as in a language model. Add one with `Insert > Add activation sequence...`{: .ui}, or see `Simulations > Language > Tiny language model`.
 
 ## Weight Matrices
 
@@ -93,7 +93,7 @@ A weight matrix does not compute the usual matrix-vector product in one step. It
 
 ## Weight Matrix Histogram Dialog
 
-The histogram dialog shows the distribution of a weight matrix's values and applies initialization strategies. Open it by right-clicking a weight matrix and selecting `Histogram and custom randomization...`.
+The histogram dialog shows the distribution of a weight matrix's values and applies initialization strategies. Open it by right-clicking a weight matrix and selecting `Histogram and custom randomization...`{: .ui}.
 
 The top shows the matrix's shape, mean, median, standard deviation, and its numbers of excitatory and inhibitory weights. The histogram shows positive weights in red and negative weights in blue.
 

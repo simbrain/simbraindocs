@@ -76,7 +76,7 @@ To edit neurons, double-click them or see [setting properties](../buildingBasics
 - **Clamped**: See [clamping](#clamping)
 - **Clipping**: Keep activation between the lower and upper bounds
 - **Upper bound** and **Lower bound**: Roles vary by rule, but generally the most and least activity a neuron can have. They also set the range of colors and of randomization
-- **Priority**: Order of update in priority-based update. Lower numbers update first. See `View > Show priority table...`
+- **Priority**: Order of update in priority-based update. Lower numbers update first. See `View > Show priority table...`{: .ui}
 - **Increment**: Amount the arrow keys change activation. Has no effect while the network runs
 - **Polarity**: See [polarity](#polarity)
 - **Add noise**: Add noise from a [randomizer](/docs/utilities/randomizers) to the activation after each update, to simulate stochastic activity

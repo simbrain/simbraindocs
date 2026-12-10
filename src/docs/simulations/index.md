@@ -15,7 +15,7 @@ Custom simulations in Simbrain allow you to create sophisticated setups with cus
 - Custom logging and analysis
 - Interactive demonstrations and experiments
 
-The best way to understand what's possible is to explore existing simulations using the `Simulations` menu. Run several to see different capabilities, then examine their Kotlin source code and modify simple parameters to understand how they work.
+The best way to understand what's possible is to explore existing simulations using the `Simulations`{: .ui} menu. Run several to see different capabilities, then examine their Kotlin source code and modify simple parameters to understand how they work.
 
 Here is an example of a custom simulation built using the framework: `Simulations > Cognitive maps > Agent trails`. It was built using many of the tools and techniques described on this page, including a custom control panel, sidebar documentation, explicit GUI component placement, a network connected to an Odor World and projection plot, couplings between components, and a custom network update action for training the predictor.
 
@@ -39,12 +39,12 @@ For example, you might prompt: "Create a simulation with a feedforward network t
 
 The AI can reference existing patterns from similar simulations and generate appropriate Kotlin code using Simbrain's API.
 
-The new `Desktop: View > Show component bounds...` command at the workspace level and `Network: Actions > Show network debug info...` in network windows are especially useful in this workflow. A practical pattern is:
+The new `Desktop: View > Show component bounds...`{: .ui} command at the workspace level and `Network: Actions > Show network debug info...`{: .ui} in network windows are especially useful in this workflow. A practical pattern is:
 
 1. Ask the AI to generate a first-pass simulation
 2. Open and visually refine the resulting workspace and network layouts in the GUI
-3. Use `Desktop: View > Show component bounds...` to capture the current workspace component positions and sizes
-4. Use `Network: Actions > Show network debug info...` to inspect the current network state
+3. Use `Desktop: View > Show component bounds...`{: .ui} to capture the current workspace component positions and sizes
+4. Use `Network: Actions > Show network debug info...`{: .ui} to inspect the current network state
 5. Copy-paste that output back into the AI chat and ask for a revised version
 
 This gives the AI a structured snapshot of the actual workspace and network after GUI-based adjustments, which is often more useful than describing the layout in prose.
@@ -107,7 +107,7 @@ Simulations can be marked as beta while they are still in progress:
 item("My Experimental Simulation", beta = true) { myExperimentalSimulation }
 ```
 
-Beta simulations are hidden by default. Enable *Show beta simulations* in [Workspace Preferences](../workspace/preferences) to show them in the `Simulations` menu with "(beta)" appended to their names.
+Beta simulations are hidden by default. Enable *Show beta simulations* in [Workspace Preferences](../workspace/preferences) to show them in the `Simulations`{: .ui} menu with "(beta)" appended to their names.
 
 ## Adding Documentation
 

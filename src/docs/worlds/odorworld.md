@@ -14,7 +14,7 @@ Odor World is a two-dimensional world where neural networks control simulated cr
 
 # Agents and Objects
 
-Agents, like mice and people, and objects, like cheese, are all entities and are edited the same way: double-click one, or right-click it and choose `Edit entity...`. Entities can be dragged, and can be given a velocity so they drift across the world, wrapping around its edges.
+Agents, like mice and people, and objects, like cheese, are all entities and are edited the same way: double-click one, or right-click it and choose `Edit entity...`{: .ui}. Entities can be dragged, and can be given a velocity so they drift across the world, wrapping around its edges.
 
 Each sensor and effector is described in [Sensors and Effectors](sensorseffectors). Entities can also be given [NPC behaviors](npcbehaviors), such as pursue, evade, and wander, which move them without a network.
 
@@ -64,14 +64,14 @@ Although Odor World is built around smell, the same idea applies to other senses
 
 ## Global Preferences
 
-These apply to all odor worlds. Open them from `File > Preferences > Odor World preferences...` in the Simbrain desktop.
+These apply to all odor worlds. Open them from `File > Preferences > Odor World preferences...`{: .ui} in the Simbrain desktop.
 
 - **Tile map directory**: Default directory for loading tile maps
 - **Always show resize handles**: Show [resize handles](#resizing-entities) on selected entities without holding Alt
 
 ## World Properties
 
-Set these for one world with `File > Properties...` in its menu. They include map boundaries wrapping, object blocking behavior, camera centering, and the [grid cell size](gridmovement#grid-cells) used by grid movement and mazes.
+Set these for one world with `File > Properties...`{: .ui} in its menu. They include map boundaries wrapping, object blocking behavior, camera centering, and the [grid cell size](gridmovement#grid-cells) used by grid movement and mazes.
 
 # Menu Commands
 
@@ -109,7 +109,7 @@ Set these for one world with `File > Properties...` in its menu. They include ma
 
 ## Context Menus
 
-Right-clicking an empty part of the world shows `Add agent`, `Add entity`, the tile and layer items from the `Edit` menu, and `Properties`.
+Right-clicking an empty part of the world shows `Add agent`{: .ui}, `Add entity`{: .ui}, the tile and layer items from the `Edit`{: .ui} menu, and `Properties`{: .ui}.
 
 Right-clicking an entity shows:
 
