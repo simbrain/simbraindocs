@@ -2,6 +2,7 @@
 title: What's New in Simbrain 4
 layout: default
 has_children: false
+published: false
 nav_order: 5
 ---
 

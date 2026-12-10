@@ -444,39 +444,6 @@ fun docsSimDesktop(sim: org.simbrain.custom_sims.NewSimulation, drive: suspend (
     return host
 }
 
-/** Clicks a control panel button and waits until the workspace stops updating. */
-suspend fun clickAndSettle(workspace: Workspace, label: String) {
-    val button = org.simbrain.workspace.gui.SimbrainDesktop.desktopPane.allFrames
-        .filterIsInstance<org.simbrain.util.ControlPanelKt>()
-        .flatMap { frame -> generateSequence(listOf<java.awt.Component>(frame)) { level ->
-            level.flatMap { (it as? java.awt.Container)?.components?.toList() ?: emptyList() }.ifEmpty { null }
-        }.flatten() }
-        .filterIsInstance<javax.swing.JButton>()
-        .first { it.text == label }
-    SwingUtilities.invokeAndWait { button.doClick() }
-    var last = -1
-    var stableSince = System.currentTimeMillis()
-    val start = workspace.time
-    while (workspace.time == start || System.currentTimeMillis() - stableSince < 500) {
-        if (workspace.time != last) { last = workspace.time; stableSince = System.currentTimeMillis() }
-        kotlinx.coroutines.delay(50)
-    }
-}
-
-/** The Agent trails simulation after the mouse has taken all five excursions, then the cheese-to-flower one again. */
-class DocsSampleSimSnapshot : UiSnapshotDef {
-    override val name = "sample_sim"
-    override fun build(): Component = docsSimDesktop(org.simbrain.custom_sims.simulations.kAgentTrails) { ws ->
-        listOf("Cheese", "Fish", "Flower", "Cheese > flower", "Cheese > fish", "Cheese > flower").forEach {
-            clickAndSettle(ws, it)
-        }
-        val world = ws.componentList.filterIsInstance<org.simbrain.world.odorworld.OdorWorldComponent>().first()
-        val worldDesktop = org.simbrain.workspace.gui.SimbrainDesktop.getDesktopComponent(world)
-            as org.simbrain.world.odorworld.OdorWorldDesktopComponent
-        SwingUtilities.invokeAndWait { worldDesktop.worldPanel.clearSelection() }
-    }
-}
-
 /** The first button in [root] whose text or action name is [label]. */
 fun findButton(root: java.awt.Component, label: String): javax.swing.JButton =
     generateSequence(listOf(root)) { level ->

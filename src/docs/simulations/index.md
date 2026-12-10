@@ -17,9 +17,7 @@ Custom simulations in Simbrain allow you to create sophisticated setups with cus
 
 The best way to understand what's possible is to explore existing simulations using the `Simulations`{: .ui} menu. Run several to see different capabilities, then examine their Kotlin source code and modify simple parameters to understand how they work.
 
-Here is an example of a custom simulation built using the framework: `Simulations > Cognitive maps > Agent trails`. It was built using many of the tools and techniques described on this page, including a custom control panel, sidebar documentation, explicit GUI component placement, a network connected to an Odor World and projection plot, couplings between components, and a custom network update action for training the predictor.
-
-<img src="/assets/images/sample_sim.png" alt="Agent Trails simulation with a control panel, network, world, and projection plot" style="width:800px;"/>
+`Simulations > Reinforcement learning > Braitenberg RL`, shown in [Getting Started](../quickstart), was built using many of the tools described on this page: sidebar documentation, a custom control panel, explicit component placement, couplings between a network, an Odor World, and a time series plot, and custom update code for actor-critic learning.
 
 ## The Basic Workflow
 
@@ -33,7 +31,7 @@ Both steps are straightforward when following existing examples in the codebase.
 
 ## AI-Assisted Development
 
-Modern AI coding assistants like [Cursor](https://cursor.sh/), [GitHub Copilot](https://github.com/features/copilot), or [Claude](https://www.anthropic.com/claude) can significantly accelerate simulation development. With access to the Simbrain codebase and existing simulations, you can simply describe what you want to create in natural language and have the AI generate much of the boilerplate code.
+Modern AI coding assistants like [Claude Code](https://claude.com/claude-code), [Codex](https://openai.com/codex/), or [GitHub Copilot](https://github.com/features/copilot) can significantly accelerate simulation development. With access to the Simbrain codebase and existing simulations, you can simply describe what you want to create in natural language and have the AI generate much of the boilerplate code.
 
 For example, you might prompt: "Create a simulation with a feedforward network that learns XOR, display it with a time series plot showing error over time, and add a control panel to adjust learning rate."
 

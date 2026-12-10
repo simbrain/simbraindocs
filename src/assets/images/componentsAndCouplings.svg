@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="892" height="368" viewBox="0 0 892 368" version="1.1">
+  <defs>
+    <style>
+      .label { font: 700 15px Helvetica, Arial, sans-serif; fill: #222222; }
+      .small { font: 13px Helvetica, Arial, sans-serif; fill: #444444; }
+      .outer { fill: none; stroke: #222222; stroke-width: 2.4; }
+      .card { fill: #ffffff; stroke: #222222; stroke-width: 2.4; }
+      .line { fill: none; stroke: #222222; stroke-width: 2; }
+      .edge { fill: none; stroke: #222222; stroke-width: 1.4; }
+      .thin { fill: none; stroke: #777777; stroke-width: 1.6; }
+      .node { fill: #ffffff; stroke: #222222; stroke-width: 2; }
+      .cell { fill: #e6e6e6; stroke: #222222; stroke-width: 1.6; }
+      .dot { fill: #555555; }
+    </style>
+  </defs>
+
+  <!-- Workspace -->
+  <rect class="outer" x="8" y="8" width="876" height="352" rx="16" />
+  <text class="label" x="446" y="36" text-anchor="middle">Workspace</text>
+
+  <!-- Connectors to the couplings box -->
+  <path class="thin" d="M 314,124 L 376,190" />
+  <path class="thin" d="M 314,276 L 376,218" />
+  <path class="thin" d="M 578,124 L 516,190" />
+  <path class="thin" d="M 578,276 L 516,218" />
+
+  <!-- Couplings -->
+  <rect class="card" x="376" y="172" width="140" height="64" rx="8" />
+  <text class="label" x="446" y="209" text-anchor="middle">Couplings</text>
+
+  <!-- Networks -->
+  <rect class="card" x="34" y="60" width="280" height="128" rx="8" />
+  <text class="label" x="174" y="88" text-anchor="middle">Networks</text>
+  <path class="edge" d="M 120,115 L 174,106" />
+  <path class="edge" d="M 120,115 L 174,124" />
+  <path class="edge" d="M 120,115 L 174,142" />
+  <path class="edge" d="M 120,115 L 174,160" />
+  <path class="edge" d="M 120,133 L 174,106" />
+  <path class="edge" d="M 120,133 L 174,124" />
+  <path class="edge" d="M 120,133 L 174,142" />
+  <path class="edge" d="M 120,133 L 174,160" />
+  <path class="edge" d="M 120,151 L 174,106" />
+  <path class="edge" d="M 120,151 L 174,124" />
+  <path class="edge" d="M 120,151 L 174,142" />
+  <path class="edge" d="M 120,151 L 174,160" />
+  <path class="edge" d="M 174,106 L 228,124" />
+  <path class="edge" d="M 174,106 L 228,142" />
+  <path class="edge" d="M 174,124 L 228,124" />
+  <path class="edge" d="M 174,124 L 228,142" />
+  <path class="edge" d="M 174,142 L 228,124" />
+  <path class="edge" d="M 174,142 L 228,142" />
+  <path class="edge" d="M 174,160 L 228,124" />
+  <path class="edge" d="M 174,160 L 228,142" />
+  <circle class="node" cx="120" cy="115" r="6" />
+  <circle class="node" cx="120" cy="133" r="6" />
+  <circle class="node" cx="120" cy="151" r="6" />
+  <circle class="node" cx="174" cy="106" r="6" />
+  <circle class="node" cx="174" cy="124" r="6" />
+  <circle class="node" cx="174" cy="142" r="6" />
+  <circle class="node" cx="174" cy="160" r="6" />
+  <circle class="node" cx="228" cy="124" r="6" />
+  <circle class="node" cx="228" cy="142" r="6" />
+
+  <!-- Plots -->
+  <rect class="card" x="34" y="212" width="280" height="128" rx="8" />
+  <text class="label" x="174" y="240" text-anchor="middle">Plots</text>
+  <circle class="dot" cx="54" cy="261.5" r="2.5" />
+  <text class="small" x="64" y="266">Bar chart</text>
+  <circle class="dot" cx="54" cy="281.5" r="2.5" />
+  <text class="small" x="64" y="286">Heat map</text>
+  <circle class="dot" cx="54" cy="301.5" r="2.5" />
+  <text class="small" x="64" y="306">Histogram</text>
+  <circle class="dot" cx="54" cy="321.5" r="2.5" />
+  <text class="small" x="64" y="326">Pie chart</text>
+  <circle class="dot" cx="154" cy="261.5" r="2.5" />
+  <text class="small" x="164" y="266">Pixel plot</text>
+  <circle class="dot" cx="154" cy="281.5" r="2.5" />
+  <text class="small" x="164" y="286">Projection</text>
+  <circle class="dot" cx="154" cy="301.5" r="2.5" />
+  <text class="small" x="164" y="306">Raster</text>
+  <circle class="dot" cx="154" cy="321.5" r="2.5" />
+  <text class="small" x="164" y="326">Time series</text>
+  <path class="line" d="M 252,272 L 252,316 L 294,316" />
+  <path class="line" d="M 257,308 L 268,292 L 278,300 L 290,280" />
+
+  <!-- Worlds -->
+  <rect class="card" x="578" y="60" width="280" height="128" rx="8" />
+  <text class="label" x="718" y="88" text-anchor="middle">Worlds</text>
+  <circle class="dot" cx="598" cy="109.5" r="2.5" />
+  <text class="small" x="608" y="114">Odor world (2D and 3D)</text>
+  <circle class="dot" cx="598" cy="129.5" r="2.5" />
+  <text class="small" x="608" y="134">Image world</text>
+  <circle class="dot" cx="598" cy="149.5" r="2.5" />
+  <text class="small" x="608" y="154">Text world</text>
+  <circle class="dot" cx="598" cy="169.5" r="2.5" />
+  <text class="small" x="608" y="174">Sound world</text>
+  <rect class="node" x="792" y="116" width="48" height="40" />
+  <circle class="node" cx="828" cy="127" r="4" />
+  <path class="line" d="M 796,152 L 809,136 L 820,147 L 827,140 L 836,152" />
+
+  <!-- Tables -->
+  <rect class="card" x="578" y="212" width="280" height="128" rx="8" />
+  <text class="label" x="718" y="240" text-anchor="middle">Tables</text>
+  <rect class="cell" x="670" y="256" width="96" height="16" />
+  <rect class="node" x="670" y="272" width="96" height="48" />
+  <path class="line" d="M 670,288 L 766,288" />
+  <path class="line" d="M 670,304 L 766,304" />
+  <path class="line" d="M 694,256 L 694,320" />
+  <path class="line" d="M 718,256 L 718,320" />
+  <path class="line" d="M 742,256 L 742,320" />
+</svg>
