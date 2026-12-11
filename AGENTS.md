@@ -95,8 +95,8 @@ Write what people look up or could not guess, and cut what the UI shows on its o
 
 Default to no image. An image costs reading time and goes stale as the UI changes, so add one only when it makes a point the text cannot make quickly: a structure, a spatial relation, how something looks on the canvas, or a visual result.
 
-- The best spot is a single image under the introductory paragraph that shows what the page is about, as on the neuron collections page. Put an image further down only when one passage needs it
-- Prefer a small schematic SVG in the style of `assets/images/couplingDiagram.svg`: dark gray strokes, sans-serif labels, few words, white background. Avoid color unless it encodes something
+- The best spot is a single image under the introductory paragraph that shows what the page is about, as on the wand tool and distance-based connections pages. Where a page's subject can be drawn, open with a schematic there. Put an image further down only when one passage needs it
+- Prefer a small schematic SVG to a screenshot, in the style of `assets/images/couplingDiagram.svg`: dark gray strokes, sans-serif labels, few words, white background. Avoid color unless it encodes something
 - A cropped canvas screenshot is fine when the point is what Simbrain draws, such as a neuron collection or a gap junction. Crop to the object and keep it current
 - Use an animated GIF only when motion is the point, as with agent sensors
 - Do not screenshot dialogs or property panels the text already describes, especially one whose Help button leads to the page

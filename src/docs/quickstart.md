@@ -7,11 +7,9 @@ nav_order: 3
 
 # Getting Started
 
-Simbrain opens to a desktop, the [workspace](workspace/). A workspace holds [networks](network/), [worlds](worlds/), and [plots](plots/), connected by [couplings](workspace/couplings) that pass values between them. A [simulation](simulations/) sets up a workspace for you, often with a sidebar guide and a custom control panel.
+Simbrain opens to a desktop, the [workspace](workspace/). A workspace holds [networks](network/), [worlds](worlds/), and [plots](plots/), connected by [couplings](workspace/couplings) that pass values between them. A [simulation](simulations/) sets up a workspace for you, often with a sidebar guide and a custom control panel. For a conceptual picture of how Simbrain runs, see [Workspace Update](workspace/workspaceUpdate) and [Network Update](network/updateLogic).
 
 <img src="/assets/images/desktopAnnotated.png" alt="The Braitenberg RL simulation, with its sidebar guide, custom control panel, network, Odor World, and time series plot labeled, along with the desktop controls" style="width:800px;"/>
-
-For a conceptual picture of how Simbrain runs, see [Workspace Update](workspace/workspaceUpdate) and [Network Update](network/updateLogic).
 
 ## Quick Start
 

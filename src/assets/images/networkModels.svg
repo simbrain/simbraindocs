@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 216" width="600" height="216" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="none" stroke="#222" stroke-width="1.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#222" stroke="none"/>
+    </marker>
+    <marker id="garrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#888" stroke="none"/>
+    </marker>
+  </defs>
+  <line x1="64" y1="110" x2="130" y2="150" stroke="#888"/>
+  <rect x="11" y="10" width="106" height="100" rx="6" fill="#fff"/>
+  <text x="64" y="36" text-anchor="middle" fill="#222" stroke="none" font-size="14">Free neurons</text>
+  <line x1="64" y1="70" x2="64" y2="86"/>
+  <circle cx="64" cy="62" r="8" fill="#fff"/>
+  <circle cx="64" cy="94" r="8" fill="#fff"/>
+  <line x1="182" y1="110" x2="182" y2="150" stroke="#888"/>
+  <rect x="129" y="10" width="106" height="100" rx="6" fill="#fff"/>
+  <text x="182" y="36" text-anchor="middle" fill="#222" stroke="none" font-size="14">Collections</text>
+  <rect x="150" y="68" width="64" height="24" rx="12" fill="#fff"/>
+  <circle cx="164" cy="80" r="4.5" fill="#fff"/>
+  <circle cx="176" cy="80" r="4.5" fill="#fff"/>
+  <circle cx="188" cy="80" r="4.5" fill="#fff"/>
+  <circle cx="200" cy="80" r="4.5" fill="#fff"/>
+  <line x1="300" y1="110" x2="300" y2="150" stroke="#888"/>
+  <rect x="247" y="10" width="106" height="100" rx="6" fill="#fff"/>
+  <text x="300" y="30" text-anchor="middle" fill="#222" stroke="none" font-size="14">Arrays and</text>
+  <text x="300" y="47" text-anchor="middle" fill="#222" stroke="none" font-size="14">matrices</text>
+  <line x1="278" y1="80" x2="286" y2="80"/>
+  <line x1="314" y1="80" x2="322" y2="80"/>
+  <rect x="268" y="66" width="10" height="28" rx="0" fill="#E6E6E6" stroke-width="1.2"/>
+  <line x1="268" y1="75.3" x2="278" y2="75.3" stroke-width="1.2"/>
+  <line x1="268" y1="84.7" x2="278" y2="84.7" stroke-width="1.2"/>
+  <rect x="322" y="66" width="10" height="28" rx="0" fill="#E6E6E6" stroke-width="1.2"/>
+  <line x1="322" y1="75.3" x2="332" y2="75.3" stroke-width="1.2"/>
+  <line x1="322" y1="84.7" x2="332" y2="84.7" stroke-width="1.2"/>
+  <rect x="286" y="66" width="28" height="28" rx="0" fill="#fff"/>
+  <line x1="295.3" y1="66" x2="295.3" y2="94" stroke-width="1.2"/>
+  <line x1="286" y1="75.3" x2="314" y2="75.3" stroke-width="1.2"/>
+  <line x1="304.7" y1="66" x2="304.7" y2="94" stroke-width="1.2"/>
+  <line x1="286" y1="84.7" x2="314" y2="84.7" stroke-width="1.2"/>
+  <line x1="418" y1="110" x2="418" y2="150" stroke="#888"/>
+  <rect x="365" y="10" width="106" height="100" rx="6" fill="#fff"/>
+  <text x="418" y="36" text-anchor="middle" fill="#222" stroke="none" font-size="14">Tensor layers</text>
+  <rect x="406" y="60" width="36" height="24" rx="0" fill="#fff"/>
+  <rect x="400" y="66" width="36" height="24" rx="0" fill="#fff"/>
+  <rect x="394" y="72" width="36" height="24" rx="0" fill="#fff"/>
+  <line x1="536" y1="110" x2="470" y2="150" stroke="#888"/>
+  <rect x="483" y="10" width="106" height="100" rx="6" fill="#fff"/>
+  <text x="536" y="36" text-anchor="middle" fill="#222" stroke="none" font-size="14">Subnetworks</text>
+  <rect x="504" y="57" width="64" height="46" rx="6" fill="#fff" stroke="#888"/>
+  <rect x="512" y="64" width="48" height="9" rx="3" fill="#E6E6E6" stroke-width="1.2"/>
+  <rect x="512" y="76" width="48" height="9" rx="3" fill="#E6E6E6" stroke-width="1.2"/>
+  <rect x="512" y="88" width="48" height="9" rx="3" fill="#E6E6E6" stroke-width="1.2"/>
+  <rect x="110" y="150" width="380" height="56" rx="6" fill="#fff"/>
+  <text x="300" y="174" text-anchor="middle" fill="#222" stroke="none" font-size="15">Network model</text>
+  <text x="300" y="194" text-anchor="middle" fill="#666" stroke="none" font-size="13">select, edit, connect, randomize, copy, save</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 180" width="470" height="180" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="none" stroke="#222" stroke-width="1.5">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#222" stroke="none"/>
+    </marker>
+    <marker id="garrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#888" stroke="none"/>
+    </marker>
+  </defs>
+  <path d="M70,150 L130,90 Q150,70 178,70 L270,70" stroke="#E4E4E4" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M30,110 L270,110" stroke="#E4E4E4" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M70,150 L130,90 Q150,70 178,70 L300,70" stroke="#888" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#garrow)"/>
+  <path d="M30,110 L300,110" stroke="#888" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#garrow)"/>
+  <circle cx="30" cy="30" r="10" fill="#F2F2F2"/>
+  <circle cx="70" cy="30" r="10" fill="#F2F2F2"/>
+  <circle cx="110" cy="30" r="10" fill="#F2F2F2"/>
+  <circle cx="150" cy="30" r="10" fill="#F2F2F2"/>
+  <circle cx="190" cy="30" r="10" fill="#F2F2F2"/>
+  <circle cx="230" cy="30" r="10" fill="#F2F2F2"/>
+  <circle cx="270" cy="30" r="10" fill="#F2F2F2"/>
+  <circle cx="30" cy="70" r="10" fill="#F2F2F2"/>
+  <circle cx="70" cy="70" r="10" fill="#F2F2F2"/>
+  <circle cx="110" cy="70" r="10" fill="#F2F2F2"/>
+  <circle cx="150" cy="70" r="10" fill="#DB7770"/>
+  <circle cx="190" cy="70" r="10" fill="#DB7770"/>
+  <circle cx="230" cy="70" r="10" fill="#DB7770"/>
+  <circle cx="270" cy="70" r="10" fill="#DB7770"/>
+  <circle cx="30" cy="110" r="10" fill="#F2F2F2"/>
+  <circle cx="70" cy="110" r="10" fill="#F2F2F2"/>
+  <circle cx="110" cy="110" r="10" fill="#F2F2F2"/>
+  <circle cx="150" cy="110" r="10" fill="#F2F2F2"/>
+  <circle cx="190" cy="110" r="10" fill="#F2F2F2"/>
+  <circle cx="230" cy="110" r="10" fill="#F2F2F2"/>
+  <circle cx="270" cy="110" r="10" fill="#F2F2F2"/>
+  <circle cx="30" cy="150" r="10" fill="#F2F2F2"/>
+  <circle cx="70" cy="150" r="10" fill="#DB7770"/>
+  <circle cx="110" cy="150" r="10" fill="#F2F2F2"/>
+  <circle cx="150" cy="150" r="10" fill="#F2F2F2"/>
+  <circle cx="190" cy="150" r="10" fill="#F2F2F2"/>
+  <circle cx="230" cy="150" r="10" fill="#F2F2F2"/>
+  <circle cx="270" cy="150" r="10" fill="#F2F2F2"/>
+  <text x="308" y="67" text-anchor="start" fill="#222" stroke="none" font-size="14">Primary action</text>
+  <text x="308" y="83" text-anchor="start" fill="#666" stroke="none" font-size="13">(max activation)</text>
+  <text x="308" y="107" text-anchor="start" fill="#222" stroke="none" font-size="14">Secondary action</text>
+  <text x="308" y="123" text-anchor="start" fill="#666" stroke="none" font-size="13">(Shift held, set to 0)</text>
+</svg>

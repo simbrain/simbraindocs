@@ -3,7 +3,7 @@ title: Wand Tool
 layout: default
 parent: Networks
 has_children: true
-nav_order: 15
+nav_order: 35
 ---
 
 # Wand Tool
@@ -12,9 +12,13 @@ The wand lets you paint activity directly onto neurons and synapses. Think of it
 
 Press <kbd>d</kbd> or click the wand button in the toolbar to enter wand mode. The cursor becomes a circle in the current action's color and size. Click and drag, and everything within the circle is affected by the action.
 
+<img src="/assets/images/wandStroke.svg" alt="A wand stroke sweeps a circle across a grid of neurons, and the neurons it passes over are activated" style="width:340px;"/>
+
 # Primary and Secondary Actions
 
 The palette holds two chosen actions. Dragging applies the primary action, and dragging with Shift held applies the secondary action. By default the primary action sets neurons to their upper bound and the secondary sets them to zero, so you can paint activation into a bank of neurons and erase it with Shift held. The action is fixed when a stroke starts, so pressing or releasing Shift mid-stroke does not change it. The toolbar button shows both actions, and the cursor shows the one in use.
+
+<img src="/assets/images/wandShiftErase.svg" alt="A primary stroke activates the neurons it passes over, and a secondary stroke with Shift held crosses it and sets the activated neuron it passes over back to zero" style="width:470px;"/>
 
 To swap the primary and secondary actions, press the X key while in wand mode, or use the swap button in the palette.
 

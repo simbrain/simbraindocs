@@ -11,6 +11,8 @@ A network is a simulated neural circuit. For a quick start, see the [quick start
 
 A network can contain several kinds of objects, or network models, from free neurons and synapses to neuron arrays, weight matrices, and more complex structures. The Simbrain philosophy is to allow arbitrary combinations of them, linked by synapses, synapse groups, or weight matrices. This page gives a brief overview of the main kinds. To start building, see [building networks](buildingBasics).
 
+<img src="/assets/images/networkModels.svg" alt="Free neurons, collections, arrays and matrices, tensor layers, and subnetworks are all network models, which can be selected, edited, connected, randomized, copied, and saved in the same way" style="width:600px;"/>
+
 # Main Object Types
 
 ## Free Neurons and Synapses
